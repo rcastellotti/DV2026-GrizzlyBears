@@ -6,7 +6,7 @@ export function About() {
   return (
     <section
       aria-labelledby="about-title"
-      class="page-pad flex-1 py-8 sm:py-10"
+      class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10"
     >
       <div class="mb-4 border-b border-ink/25 pb-2 sm:mb-6">
         <h1 id="about-title" class="text-2xl font-bold">

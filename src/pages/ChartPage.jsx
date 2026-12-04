@@ -22,7 +22,7 @@ export function ChartPage({ slug }) {
   const SelectedChart = charts.get(slug);
 
   return (
-    <div class="page-pad flex-1 py-8 sm:py-10">
+    <div class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10">
       <SelectedChart class="w-full" detailed />
     </div>
   );

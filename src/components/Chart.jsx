@@ -46,13 +46,13 @@ export function Chart({
   return (
     <article
       id={id}
-      class={`chart flex min-w-0 flex-col overflow-hidden ${className}`}
+      class={`flex min-w-0 flex-col overflow-hidden border border-ink bg-paper p-0 shadow-[4px_4px_0_rgba(24,24,24,0.12)] ${className}`}
       aria-labelledby={`${id}-title`}
     >
-      <div class="chart-titlebar">
+      <div class="flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite bg-ink px-2.5 py-1 text-base font-normal tracking-[0.04em] text-paper uppercase">
         <span id={`${id}-title`}>{title}</span>
         <a
-          class="chart-permalink"
+          class="text-xs text-inherit normal-case underline decoration-current hover:text-inherit hover:no-underline focus-visible:outline focus-visible:outline-offset-2"
           href={`${basePath}charts/${id}/`}
           aria-label={`Permalink to ${title}`}
         >
@@ -61,7 +61,7 @@ export function Chart({
       </div>
       {detailed && (intro || details || sourceNote) ? (
         <div class="grid min-w-0 items-start md:grid-cols-[minmax(0,1fr)_16rem]">
-          <div class="chart-content flex min-w-0 flex-col">{content}</div>
+          <div class="flex min-w-0 flex-col">{content}</div>
           <aside
             aria-label="Additional chart information"
             class="self-stretch space-y-4 border-t border-ink/25 p-4 text-xs leading-relaxed text-ink-soft md:border-t-0 md:border-l"

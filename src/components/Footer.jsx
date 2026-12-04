@@ -3,7 +3,7 @@ const commitUrl = `${__REPO__}/commit/${commit}`;
 
 export function Footer() {
   return (
-    <footer class="notebook-footer page-pad mt-auto border-t border-ink/25 pt-4 pb-6">
+    <footer class="bg-paper border-b border-b-ink px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] mt-auto border-t border-t-ink/25 pt-4 pb-6">
       <div class="grid gap-4 lg:grid-cols-2 lg:items-end lg:gap-8">
         <div class="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1">
           <p class="text-xs italic leading-snug text-ink-soft">
