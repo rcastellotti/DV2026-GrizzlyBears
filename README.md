@@ -59,6 +59,10 @@ bun install # install dependencies
 bun dev # starts local development server
 ```
 
+Run `bun run build` to generate the production site in `dist/`. Preview it with
+`bun run preview`. The app uses browser history routing; hosting must provide
+the HTML entry point for each page route.
+
 ## Running in production
 
 A Github Action deploys every commit to master to https://rcastellotti.github.io/DV2026-GrizzlyBears/

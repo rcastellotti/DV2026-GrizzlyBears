@@ -8,14 +8,13 @@ import {
   scaleLinear,
   select,
 } from "d3";
-import { DataSource } from "./DataSource";
 import { Chart } from "./Chart";
 import regions from "../data/electricity-generation-totals.json";
 
 const years = regions[0].years.map(({ year }) => year);
 const formatTwh = format(",.1f");
 
-export function ElectricityGenerationTotals({ class: className = "", explainer }) {
+export function ElectricityGenerationTotals({ class: className = "", detailed = false }) {
   const plot = useRef(null);
   const [width, setWidth] = useState(0);
 
@@ -89,40 +88,38 @@ export function ElectricityGenerationTotals({ class: className = "", explainer }
   }, [width]);
 
   return (
-    <Chart explainer={explainer} id="electricity-generation-totals" title="Electricity generation totals" class={`min-w-0 overflow-hidden ${className}`}>
-      <header class="px-4 pt-4 sm:px-6 sm:pt-6">
-        <h3 class=" text-base font-bold">Total electricity production</h3>
-        <p class="mt-1 text-xs text-ink-soft">
-          Domestic electricity generation in terawatt-hours (TWh) in{" "}
-          {years.join(", ")}.
-        </p>
-      </header>
-      <figure class="px-3 pt-3 pb-4 sm:px-5">
-        <svg
-          ref={plot}
-          class="block w-full"
-          height="330"
-          role="img"
-          aria-label={`Grouped electricity generation bars for the United States, China, and the European Union in ${years.join(", ")}.`}
-        />
-        <figcaption class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-ink-soft">
+    <Chart
+      detailed={detailed}
+      id="electricity-generation-totals"
+      title="Electricity generation totals"
+      class={className}
+      heading="Total electricity production"
+      description={`Domestic electricity generation in terawatt-hours (TWh) in ${years.join(", ")}.`}
+      captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
+      caption={
+        <>
           {regions.map(({ name, color }) => (
             <span key={name} class="inline-flex items-center gap-1.5">
               <span
-                aria-hidden="true"
-                class="size-2.5 rounded-xs"
+                aria-hidden="true" class="size-2.5 rounded-xs"
                 style={{ backgroundColor: color }}
               />
               {name}
             </span>
           ))}
-        </figcaption>
-      </figure>
-      <DataSource note="Ember compiles data from multi-country datasets (EIA, Eurostat, Energy Institute, UN) and national sources such as China’s National Bureau of Statistics.">
-        <a href="https://ember-energy.org/data/yearly-electricity-data/">
+        </>
+      }
+      source={<> <a href="https://ember-energy.org/data/yearly-electricity-data/">
           Ember – Yearly Electricity Data (2026)
-        </a>
-      </DataSource>
+        </a> </>}
+      sourceNote="Ember compiles data from multi-country datasets (EIA, Eurostat, Energy Institute, UN) and national sources such as China’s National Bureau of Statistics."
+    >
+      <svg
+        ref={plot} class="block w-full"
+        height="330"
+        role="img"
+        aria-label={`Grouped electricity generation bars for the United States, China, and the European Union in ${years.join(", ")}.`}
+      />
     </Chart>
   );
 }

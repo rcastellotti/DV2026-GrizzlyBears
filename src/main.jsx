@@ -2,6 +2,7 @@ import { render } from "preact";
 import { LocationProvider, Route, Router } from "preact-iso";
 import { Home } from "./pages/Home";
 import { AssignmentOne } from "./pages/AssignmentOne";
+import { AssignmentTwo } from "./pages/AssignmentTwo";
 import { ChartPage } from "./pages/ChartPage";
 import { About } from "./pages/About";
 import { Footer } from "./components/Footer";
@@ -19,6 +20,7 @@ function App() {
           <Router>
             <Route path={basePath} component={Home} />
             <Route path={`${basePath}assignment1/`} component={AssignmentOne} />
+            <Route path={`${basePath}assignment2/`} component={AssignmentTwo} />
             <Route path={`${basePath}charts/:slug/`} component={ChartPage} />
             <Route path={`${basePath}about/`} component={About} />
           </Router>
