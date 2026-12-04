@@ -5,21 +5,21 @@
 
 @font-face {
   font-family: "Helix Mono";
-  src: url("/fonts/helix-mono/HelixMono-Regular.woff2") format("woff2");
+  src: url("./assets/fonts/HelixMono-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Helix Mono";
-  src: url("/fonts/helix-mono/HelixMono-Medium.woff2") format("woff2");
+  src: url("./assets/fonts/HelixMono-Medium.woff2") format("woff2");
   font-style: normal;
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: "Helix Mono";
-  src: url("/fonts/helix-mono/HelixMono-Bold.woff2") format("woff2");
+  src: url("./assets/fonts/HelixMono-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -27,6 +27,7 @@
 
 @theme static {
   --font-sans: "Helix Mono", ui-monospace, monospace;
+  --font-mono: "Helix Mono", monospace;
   --color-silver: #d8d8d0;
   --color-machine: #a6a6a0;
   --color-steel: #858580;
@@ -65,119 +66,18 @@
   a {
     color: inherit;
   }
-}
 
-.site-shell {
-  padding: 28px 22px 52px;
-}
-.paper {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 1240px;
-  min-height: calc(100svh - 86px);
-  margin-inline: auto;
-  background: var(--color-paper);
-  border: 1px solid var(--color-ink);
-  border-radius: 0;
-  box-shadow: 6px 6px 0 rgba(24,24,24,.14);
-}
-.page-pad {
-  padding-left: 72px;
-  padding-right: 72px;
-}
-.notebook-footer {
-  background-color: var(--color-paper);
-  border-bottom: 1px solid var(--color-ink);
-}
+  main h1,
+  main h2 {
+    text-transform: uppercase;
+  }
 
-.chart {
-  padding: 0;
-  background: var(--color-paper);
-  border: 1px solid var(--color-ink);
-  border-radius: 0 !important;
-  box-shadow: 4px 4px 0 rgba(24,24,24,.12) !important;
-}
-.chart-titlebar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  min-height: 34px;
-  padding: 4px 10px;
-  color: var(--color-paper);
-  background: var(--color-ink);
-  border-bottom: 1px solid var(--color-graphite);
-  font-size: 1rem;
-  font-weight: 400;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-}
-.paper .chart-permalink {
-  color: inherit;
-  font-size: .75rem;
-  text-transform: none;
-  text-decoration: underline;
-  text-decoration-color: currentColor;
-}
-.paper .chart-permalink:hover {
-  color: inherit;
-  text-decoration: none;
-}
-.chart-permalink:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
-:is(.chart, .chart-content) > header { padding: 16px 16px 4px !important; }
-:is(.chart, .chart-content) > figure { padding-inline: 16px !important; }
-:is(.chart, .chart-content) > .data-source { border-top: 1px dashed var(--color-steel); }
-.paper h1, .paper h2 {
-  text-transform: uppercase;
-}
-.paper a { text-decoration-color: var(--color-graphite); text-underline-offset: 3px; }
-.paper a:hover { color: var(--color-ink); }
-.paper a.inline-block {
-  border: 1px solid var(--color-ink);
-  border-radius: 0;
-  background: var(--color-ink);
-  color: var(--color-paper);
-  text-transform: uppercase;
-  letter-spacing: .04em;
-}
-.paper a.inline-block:hover { background: var(--color-blue); color: var(--color-ink); }
+  main a {
+    text-decoration-color: var(--color-graphite);
+    text-underline-offset: 3px;
+  }
 
-.notebook {
-  --notebook-blue: var(--color-graphite);
-}
-@media (max-width: 1120px) {
-  .page-pad {
-    padding-left: 52px;
-    padding-right: 52px;
-  }
-}
-@media (max-width: 920px) {
-  .site-shell {
-    padding: 18px 16px 40px;
-  }
-  .paper {
-    min-height: calc(100svh - 58px);
-    --margin-x: 52px;
-  }
-  .page-pad {
-    padding-left: 30px;
-    padding-right: 30px;
-  }
-}
-@media (max-width: 620px) {
-  .site-shell {
-    padding: 0;
-  }
-  .paper {
-    min-height: 100svh;
-    border-inline: 0;
-    border-radius: 0;
-    box-shadow: none;
-  }
-  .page-pad {
-    padding-left: 18px;
-    padding-right: 18px;
+  main a:hover {
+    color: var(--color-ink);
   }
 }

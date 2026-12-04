@@ -1,10 +1,9 @@
-import { DataSource } from "./DataSource";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { axisBottom, axisLeft, max, scaleBand, scaleLinear, select } from "d3";
 import quarterlyCapex from "../data/quarterly-capex.json";
 import { Chart } from "./Chart";
 
-export function CapexBarchart({ class: className = "", explainer }) {
+export function CapexBarchart({ class: className = "", detailed = false }) {
   const title =
     "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
   const description =
@@ -113,42 +112,42 @@ export function CapexBarchart({ class: className = "", explainer }) {
   }, [size]);
 
   return (
-    <Chart explainer={explainer} id="capital-spending" title="Capital spending" class={`flex h-full min-w-0 flex-col overflow-hidden ${className}`}>
-      <header class="px-4 pt-4 sm:px-6 sm:pt-6">
-        <h3 class=" text-base font-bold">{title}</h3>
-        <p class="mt-1 text-xs text-ink-soft">{description}</p>
-      </header>
-
-      <figure class="flex min-h-0 flex-1 flex-col px-3 pb-4 sm:px-5">
-        <div ref={plotContainer} class="min-h-[24rem] flex-1">
-          <svg
-            ref={svgRef}
-            class="block h-full w-full"
-            role="img"
-            aria-label={`${title}. ${description} ${takeaway}`}
-          />
-        </div>
-        <figcaption class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-ink-soft">
+    <Chart
+      detailed={detailed}
+      id="capital-spending"
+      title="Capital spending"
+      class={`h-full ${className}`}
+      heading={title}
+      description={description}
+      details={<p>{takeaway}</p>}
+      captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
+      caption={
+        <>
           <span class="inline-flex items-center gap-1.5">
             <span
-              aria-hidden="true"
-              class="size-2.5 rounded-xs"
+              aria-hidden="true" class="size-2.5 rounded-xs"
               style={{ backgroundColor: beforeColor }}
             />
             Before {highlightAfter}
           </span>
           <span class="inline-flex items-center gap-1.5">
             <span
-              aria-hidden="true"
-              class="size-2.5 rounded-xs"
+              aria-hidden="true" class="size-2.5 rounded-xs"
               style={{ backgroundColor: afterColor }}
             />
             From {highlightAfter}
           </span>
-        </figcaption>
-      </figure>
-
-      <DataSource>{source}</DataSource>
+        </>
+      }
+      source={source}
+    >
+      <div ref={plotContainer} class="min-h-[24rem] flex-1">
+        <svg
+          ref={svgRef} class="block h-full w-full"
+          role="img"
+          aria-label={`${title}. ${description} ${takeaway}`}
+        />
+      </div>
     </Chart>
   );
 }

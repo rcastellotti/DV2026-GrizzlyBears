@@ -1,0 +1,1169 @@
+{
+  "year": 2024,
+  "countries": [
+    {
+      "country": "Algeria",
+      "iso3": "DZA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 633.209
+    },
+    {
+      "country": "Angola",
+      "iso3": "AGO",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 182.961
+    },
+    {
+      "country": "Benin",
+      "iso3": "BEN",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 494.588
+    },
+    {
+      "country": "Botswana",
+      "iso3": "BWA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 839.403
+    },
+    {
+      "country": "Burkina Faso",
+      "iso3": "BFA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 489.557
+    },
+    {
+      "country": "Burundi",
+      "iso3": "BDI",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 175.676
+    },
+    {
+      "country": "Cabo Verde",
+      "iso3": "CPV",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 494.845
+    },
+    {
+      "country": "Cameroon",
+      "iso3": "CMR",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 219.859
+    },
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 542.529
+    },
+    {
+      "country": "Congo",
+      "iso3": "COG",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 715.568
+    },
+    {
+      "country": "Congo (DRC)",
+      "iso3": "COD",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 24.169
+    },
+    {
+      "country": "Cote d'Ivoire",
+      "iso3": "CIV",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 398.384
+    },
+    {
+      "country": "Djibouti",
+      "iso3": "DJI",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 215.686
+    },
+    {
+      "country": "Egypt",
+      "iso3": "EGY",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 570.041
+    },
+    {
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 640.803
+    },
+    {
+      "country": "Eritrea",
+      "iso3": "ERI",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 560.924
+    },
+    {
+      "country": "Eswatini",
+      "iso3": "SWZ",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 118.78
+    },
+    {
+      "country": "Ethiopia",
+      "iso3": "ETH",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 23.536
+    },
+    {
+      "country": "Gabon",
+      "iso3": "GAB",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 524.156
+    },
+    {
+      "country": "Gambia",
+      "iso3": "GMB",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 591.944
+    },
+    {
+      "country": "Ghana",
+      "iso3": "GHA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 461.143
+    },
+    {
+      "country": "Guinea",
+      "iso3": "GIN",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 178.937
+    },
+    {
+      "country": "Guinea-Bissau",
+      "iso3": "GNB",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 616.279
+    },
+    {
+      "country": "Kenya",
+      "iso3": "KEN",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 83.516
+    },
+    {
+      "country": "Lesotho",
+      "iso3": "LSO",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 53.571
+    },
+    {
+      "country": "Liberia",
+      "iso3": "LBR",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 305.085
+    },
+    {
+      "country": "Libya",
+      "iso3": "LBY",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 806.441
+    },
+    {
+      "country": "Madagascar",
+      "iso3": "MDG",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 393.727
+    },
+    {
+      "country": "Malawi",
+      "iso3": "MWI",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 55.907
+    },
+    {
+      "country": "Mali",
+      "iso3": "MLI",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 533.622
+    },
+    {
+      "country": "Mauritania",
+      "iso3": "MRT",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 497.443
+    },
+    {
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 629.81
+    },
+    {
+      "country": "Morocco",
+      "iso3": "MAR",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 580.243
+    },
+    {
+      "country": "Mozambique",
+      "iso3": "MOZ",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 128.042
+    },
+    {
+      "country": "Namibia",
+      "iso3": "NAM",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 51.567
+    },
+    {
+      "country": "Niger",
+      "iso3": "NER",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 602.817
+    },
+    {
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 475.729
+    },
+    {
+      "country": "Rwanda",
+      "iso3": "RWA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 361.947
+    },
+    {
+      "country": "Senegal",
+      "iso3": "SEN",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 506.906
+    },
+    {
+      "country": "Seychelles",
+      "iso3": "SYC",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 616.197
+    },
+    {
+      "country": "Sierra Leone",
+      "iso3": "SLE",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 54.608
+    },
+    {
+      "country": "Somalia",
+      "iso3": "SOM",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 415.631
+    },
+    {
+      "country": "South Africa",
+      "iso3": "ZAF",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 717.431
+    },
+    {
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 611.765
+    },
+    {
+      "country": "Sudan",
+      "iso3": "SDN",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 152.398
+    },
+    {
+      "country": "Tanzania (the United Republic of)",
+      "iso3": "TZA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 326.381
+    },
+    {
+      "country": "Togo",
+      "iso3": "TGO",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 352.064
+    },
+    {
+      "country": "Tunisia",
+      "iso3": "TUN",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 548.073
+    },
+    {
+      "country": "Uganda",
+      "iso3": "UGA",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 58.18
+    },
+    {
+      "country": "Zambia",
+      "iso3": "ZMB",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 125.283
+    },
+    {
+      "country": "Zimbabwe",
+      "iso3": "ZWE",
+      "continent": "Africa",
+      "intensityGco2ePerKwh": 370.957
+    },
+    {
+      "country": "Afghanistan",
+      "iso3": "AFG",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 88.782
+    },
+    {
+      "country": "Armenia",
+      "iso3": "ARM",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 246.514
+    },
+    {
+      "country": "Azerbaijan",
+      "iso3": "AZE",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 626.959
+    },
+    {
+      "country": "Bahrain",
+      "iso3": "BHR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 902.477
+    },
+    {
+      "country": "Bangladesh",
+      "iso3": "BGD",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 693.31
+    },
+    {
+      "country": "Bhutan",
+      "iso3": "BTN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 23.805
+    },
+    {
+      "country": "Brunei Darussalam",
+      "iso3": "BRN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 893.146
+    },
+    {
+      "country": "Cambodia",
+      "iso3": "KHM",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 538.695
+    },
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 558.965
+    },
+    {
+      "country": "Georgia",
+      "iso3": "GEO",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 142.043
+    },
+    {
+      "country": "Hong Kong (SAR of China)",
+      "iso3": "HKG",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 672.881
+    },
+    {
+      "country": "India",
+      "iso3": "IND",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 702.535
+    },
+    {
+      "country": "Indonesia",
+      "iso3": "IDN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 710.365
+    },
+    {
+      "country": "Iran",
+      "iso3": "IRN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 642.149
+    },
+    {
+      "country": "Iraq",
+      "iso3": "IRQ",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 682.329
+    },
+    {
+      "country": "Israel",
+      "iso3": "ISR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 540.709
+    },
+    {
+      "country": "Japan",
+      "iso3": "JPN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 484.34
+    },
+    {
+      "country": "Jordan",
+      "iso3": "JOR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 489.941
+    },
+    {
+      "country": "Kazakhstan",
+      "iso3": "KAZ",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 804.574
+    },
+    {
+      "country": "Kuwait",
+      "iso3": "KWT",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 635.273
+    },
+    {
+      "country": "Kyrgyzstan",
+      "iso3": "KGZ",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 119.977
+    },
+    {
+      "country": "Lao PDR",
+      "iso3": "LAO",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 232.087
+    },
+    {
+      "country": "Lebanon",
+      "iso3": "LBN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 391.198
+    },
+    {
+      "country": "Macao (SAR of China)",
+      "iso3": "MAC",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 470.215
+    },
+    {
+      "country": "Malaysia",
+      "iso3": "MYS",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 604.327
+    },
+    {
+      "country": "Maldives",
+      "iso3": "MDV",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 589.888
+    },
+    {
+      "country": "Mongolia",
+      "iso3": "MNG",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 799.269
+    },
+    {
+      "country": "Myanmar",
+      "iso3": "MMR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 479.816
+    },
+    {
+      "country": "Nepal",
+      "iso3": "NPL",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 24.442
+    },
+    {
+      "country": "North Korea",
+      "iso3": "PRK",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 340.615
+    },
+    {
+      "country": "Oman",
+      "iso3": "OMN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 528.13
+    },
+    {
+      "country": "Pakistan",
+      "iso3": "PAK",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 333.774
+    },
+    {
+      "country": "Palestine (State of)",
+      "iso3": "PSE",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 395.437
+    },
+    {
+      "country": "Qatar",
+      "iso3": "QAT",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 581.704
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso3": "SAU",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 688.018
+    },
+    {
+      "country": "Singapore",
+      "iso3": "SGP",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 498.582
+    },
+    {
+      "country": "South Korea",
+      "iso3": "KOR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 410.069
+    },
+    {
+      "country": "Sri Lanka",
+      "iso3": "LKA",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 403.546
+    },
+    {
+      "country": "Syria",
+      "iso3": "SYR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 657.009
+    },
+    {
+      "country": "Taiwan (China)",
+      "iso3": "TWN",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 635.165
+    },
+    {
+      "country": "Tajikistan",
+      "iso3": "TJK",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 70.843
+    },
+    {
+      "country": "Thailand",
+      "iso3": "THA",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 524.488
+    },
+    {
+      "country": "The Philippines",
+      "iso3": "PHL",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 607.139
+    },
+    {
+      "country": "Turkmenistan",
+      "iso3": "TKM",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 1305.626
+    },
+    {
+      "country": "T\u00fcrkiye",
+      "iso3": "TUR",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 470.788
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso3": "ARE",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 477.334
+    },
+    {
+      "country": "Uzbekistan",
+      "iso3": "UZB",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 1038.423
+    },
+    {
+      "country": "Viet Nam",
+      "iso3": "VNM",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 477.02
+    },
+    {
+      "country": "Yemen",
+      "iso3": "YEM",
+      "continent": "Asia",
+      "intensityGco2ePerKwh": 551.244
+    },
+    {
+      "country": "Albania",
+      "iso3": "ALB",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 25.498
+    },
+    {
+      "country": "Austria",
+      "iso3": "AUT",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 103.457
+    },
+    {
+      "country": "Belarus",
+      "iso3": "BLR",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 329.191
+    },
+    {
+      "country": "Belgium",
+      "iso3": "BEL",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 126.931
+    },
+    {
+      "country": "Bosnia Herzegovina",
+      "iso3": "BIH",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 601.581
+    },
+    {
+      "country": "Bulgaria",
+      "iso3": "BGR",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 279.059
+    },
+    {
+      "country": "Croatia",
+      "iso3": "HRV",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 170.527
+    },
+    {
+      "country": "Cyprus",
+      "iso3": "CYP",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 512.985
+    },
+    {
+      "country": "Czechia",
+      "iso3": "CZE",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 414.181
+    },
+    {
+      "country": "Denmark",
+      "iso3": "DNK",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 132.167
+    },
+    {
+      "country": "Estonia",
+      "iso3": "EST",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 344.165
+    },
+    {
+      "country": "Finland",
+      "iso3": "FIN",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 66.848
+    },
+    {
+      "country": "France",
+      "iso3": "FRA",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 40.337
+    },
+    {
+      "country": "Germany",
+      "iso3": "DEU",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 339.873
+    },
+    {
+      "country": "Greece",
+      "iso3": "GRC",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 321.806
+    },
+    {
+      "country": "Hungary",
+      "iso3": "HUN",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 183.894
+    },
+    {
+      "country": "Iceland",
+      "iso3": "ISL",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 27.822
+    },
+    {
+      "country": "Ireland",
+      "iso3": "IRL",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 270.767
+    },
+    {
+      "country": "Italy",
+      "iso3": "ITA",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 281.435
+    },
+    {
+      "country": "Kosovo",
+      "iso3": "XKX",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 922.986
+    },
+    {
+      "country": "Latvia",
+      "iso3": "LVA",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 134.521
+    },
+    {
+      "country": "Lithuania",
+      "iso3": "LTU",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 116.065
+    },
+    {
+      "country": "Luxembourg",
+      "iso3": "LUX",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 121.75
+    },
+    {
+      "country": "Malta",
+      "iso3": "MLT",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 488.128
+    },
+    {
+      "country": "Moldova",
+      "iso3": "MDA",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 612.287
+    },
+    {
+      "country": "Montenegro",
+      "iso3": "MNE",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 422.297
+    },
+    {
+      "country": "Netherlands",
+      "iso3": "NLD",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 250.768
+    },
+    {
+      "country": "North Macedonia",
+      "iso3": "MKD",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 504.051
+    },
+    {
+      "country": "Norway",
+      "iso3": "NOR",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 29.65
+    },
+    {
+      "country": "Poland",
+      "iso3": "POL",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 608.464
+    },
+    {
+      "country": "Portugal",
+      "iso3": "PRT",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 110.62
+    },
+    {
+      "country": "Romania",
+      "iso3": "ROU",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 259.697
+    },
+    {
+      "country": "Russia",
+      "iso3": "RUS",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 443.483
+    },
+    {
+      "country": "Serbia",
+      "iso3": "SRB",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 665.777
+    },
+    {
+      "country": "Slovakia",
+      "iso3": "SVK",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 97.185
+    },
+    {
+      "country": "Slovenia",
+      "iso3": "SVN",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 230.493
+    },
+    {
+      "country": "Spain",
+      "iso3": "ESP",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 146.258
+    },
+    {
+      "country": "Sweden",
+      "iso3": "SWE",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 34.894
+    },
+    {
+      "country": "Switzerland",
+      "iso3": "CHE",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 34.537
+    },
+    {
+      "country": "United Kingdom",
+      "iso3": "GBR",
+      "continent": "Europe",
+      "intensityGco2ePerKwh": 216.236
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "iso3": "ATG",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 613.079
+    },
+    {
+      "country": "Bahamas",
+      "iso3": "BHS",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 645.586
+    },
+    {
+      "country": "Barbados",
+      "iso3": "BRB",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 548.046
+    },
+    {
+      "country": "Belize",
+      "iso3": "BLZ",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 166.324
+    },
+    {
+      "country": "Canada",
+      "iso3": "CAN",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 184.765
+    },
+    {
+      "country": "Cayman Islands",
+      "iso3": "CYM",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 638.691
+    },
+    {
+      "country": "Costa Rica",
+      "iso3": "CRI",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 25.748
+    },
+    {
+      "country": "Cuba",
+      "iso3": "CUB",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 632.772
+    },
+    {
+      "country": "Dominican Republic",
+      "iso3": "DOM",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 542.78
+    },
+    {
+      "country": "El Salvador",
+      "iso3": "SLV",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 104.95
+    },
+    {
+      "country": "Greenland",
+      "iso3": "GRL",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 138.103
+    },
+    {
+      "country": "Grenada",
+      "iso3": "GRD",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 632.0
+    },
+    {
+      "country": "Guatemala",
+      "iso3": "GTM",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 299.686
+    },
+    {
+      "country": "Haiti",
+      "iso3": "HTI",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 431.942
+    },
+    {
+      "country": "Honduras",
+      "iso3": "HND",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 322.162
+    },
+    {
+      "country": "Jamaica",
+      "iso3": "JAM",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 549.525
+    },
+    {
+      "country": "Mexico",
+      "iso3": "MEX",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 489.745
+    },
+    {
+      "country": "Montserrat",
+      "iso3": "MSR",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 583.333
+    },
+    {
+      "country": "Nicaragua",
+      "iso3": "NIC",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 295.213
+    },
+    {
+      "country": "Panama",
+      "iso3": "PAN",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 216.543
+    },
+    {
+      "country": "Puerto Rico",
+      "iso3": "PRI",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 651.269
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "iso3": "KNA",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 615.044
+    },
+    {
+      "country": "Saint Lucia",
+      "iso3": "LCA",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 645.729
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "iso3": "VCT",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 537.037
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "iso3": "TTO",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 679.332
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "iso3": "TCA",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 642.857
+    },
+    {
+      "country": "United States",
+      "iso3": "USA",
+      "continent": "North America",
+      "intensityGco2ePerKwh": 383.81
+    },
+    {
+      "country": "American Samoa",
+      "iso3": "ASM",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 610.811
+    },
+    {
+      "country": "Australia",
+      "iso3": "AUS",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 549.454
+    },
+    {
+      "country": "Cook Islands (the)",
+      "iso3": "COK",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 500.0
+    },
+    {
+      "country": "Fiji",
+      "iso3": "FJI",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 271.1
+    },
+    {
+      "country": "French Polynesia",
+      "iso3": "PYF",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 409.207
+    },
+    {
+      "country": "Guam",
+      "iso3": "GUM",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 600.426
+    },
+    {
+      "country": "Kiribati",
+      "iso3": "KIR",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 476.19
+    },
+    {
+      "country": "Nauru",
+      "iso3": "NRU",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 509.434
+    },
+    {
+      "country": "New Caledonia",
+      "iso3": "NCL",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 556.89
+    },
+    {
+      "country": "New Zealand",
+      "iso3": "NZL",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 111.645
+    },
+    {
+      "country": "Papua New Guinea",
+      "iso3": "PNG",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 512.482
+    },
+    {
+      "country": "Samoa",
+      "iso3": "WSM",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 400.0
+    },
+    {
+      "country": "Solomon Islands",
+      "iso3": "SLB",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 573.913
+    },
+    {
+      "country": "Tonga",
+      "iso3": "TON",
+      "continent": "Oceania",
+      "intensityGco2ePerKwh": 500.0
+    },
+    {
+      "country": "Argentina",
+      "iso3": "ARG",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 345.815
+    },
+    {
+      "country": "Aruba",
+      "iso3": "ABW",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 541.42
+    },
+    {
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 495.713
+    },
+    {
+      "country": "Brazil",
+      "iso3": "BRA",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 101.809
+    },
+    {
+      "country": "Chile",
+      "iso3": "CHL",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 260.923
+    },
+    {
+      "country": "Colombia",
+      "iso3": "COL",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 298.242
+    },
+    {
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 203.266
+    },
+    {
+      "country": "Guyana",
+      "iso3": "GUY",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 628.45
+    },
+    {
+      "country": "Paraguay",
+      "iso3": "PRY",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 24.858
+    },
+    {
+      "country": "Peru",
+      "iso3": "PER",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 255.539
+    },
+    {
+      "country": "Suriname",
+      "iso3": "SUR",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 321.531
+    },
+    {
+      "country": "Uruguay",
+      "iso3": "URY",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 68.811
+    },
+    {
+      "country": "Venezuela",
+      "iso3": "VEN",
+      "continent": "South America",
+      "intensityGco2ePerKwh": 85.908
+    }
+  ]
+}
