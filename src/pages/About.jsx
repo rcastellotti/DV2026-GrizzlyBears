@@ -106,12 +106,12 @@ export function About() {
             Technical details
           </h2>
           <p>
-            Data extraction scripts are available in{" "}
-            <ExternalLink href="https://github.com/rcastellotti/DV2026-GrizzlyBears/tree/main/extractors">
-              <code>extractors/</code>
+            The data extractors are included in the{" "}
+            <ExternalLink href={`${__REPO__}/blob/HEAD/main.ipynb`}>
+              <code>main.ipynb</code> notebook
             </ExternalLink>
             , and the <ExternalLink href={`${__REPO__}/blob/HEAD/README.md`}>README</ExternalLink>{" "}
-            explains how to run them. The scripts and the rest of the project’s
+            explains how to run the project. The scripts and the rest of the project’s
             code are released under the{" "}
             <ExternalLink href={`${__REPO__}/blob/HEAD/LICENSE`}>MIT license</ExternalLink>.
           </p>

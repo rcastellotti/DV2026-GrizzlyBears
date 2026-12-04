@@ -67,5 +67,4 @@ the HTML entry point for each page route.
 
 A Github Action deploys every commit to master to https://rcastellotti.github.io/DV2026-GrizzlyBears/
 
-
 Additionally, the netlify integration deploys a preview website for every single PR to facilitate reviews.
