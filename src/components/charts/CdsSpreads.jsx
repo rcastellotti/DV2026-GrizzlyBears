@@ -83,38 +83,57 @@ export function CdsSpreads({ class: className = "", detailed = false }) {
   return (
     <Chart
       id="cds-spreads"
-      title="CDS spreads"
       detailed={detailed}
       class={className}
-      heading="Hyperscaler and AI-chain credit risk"
-      description={`Five-year single-name CDS spreads · ${formatDate(dates[0])}–${formatDate(dates[1])}.`}
-      captionClass="space-y-3"
+      title="Credit Default Swaps for Hyperscalers and AI-adjacent companies"
+      description={`Five-year single-name CDS spreads · ${formatDate(dates[0])} – ${formatDate(dates[1])}.`}
       details={
         <>
-          <p>Higher spreads indicate a higher cost of credit protection.</p>
+          <p>
+            A credit default swap (CDS) is a financial derivative that allows an investor to swap or offset their credit risk
+            with that of another investor. A protection buyer buys a CDS from a protection seller, who agrees to reimburse them
+            if the borrower defaults{" "}
+            (<a class="underline underline-offset-2" href="https://www.investopedia.com/terms/c/creditdefaultswap.asp">Investopedia</a>).
+          </p>
+          <p>As any other financial product they follow supply and demand:</p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>protection buyers might be willing to pay more because they perceive higher credit risk</li>
+            <li>protection sellers may demand higher compensation for the very same reason</li>
+          </ul>
+          <p>Furthermore, as is standard, if liquidity detoriates, the price skyrockets</p>
+          <p>
+            The plot shows spreads (in basis points, 1bp=0.01%) for protection for specific companies against a default in the next 5 years. </p>
+            <p>
+            Spreads are going up, this means investors are getting more and more wary about certain companies, especially
+            Oracle (<a class="underline underline-offset-2" href="https://finance.yahoo.com/quote/ORCL/">$ORCL</a>) and
+            CoreWeave (<a class="underline underline-offset-2" href="https://finance.yahoo.com/quote/CRWV/">$CRWV</a>). 
+            The trend is clear, a lot of money is being invested in the field, and as such
+            more and more investors want to "hedge" underlying risks, or speculate on defaults.
+          </p>
           <p>Dots: observed spreads. Lines: interpolation between observations, smoothed with a centered five-session average. Missing values are excluded.</p>
-        </>
-      }
-      caption={
-        <>
-          <ChartHint>Click a company to hide or show it.</ChartHint>
-          <div class="flex flex-wrap gap-2" role="group" aria-label="Visible CDS series">
-            {data.map(({ id, name }) => (
-              <button key={id} type="button" aria-pressed={!hidden.has(id)}
-                disabled={!hidden.has(id) && hidden.size === data.length - 1}
-                onClick={() => toggle(id)} class={`inline-flex cursor-pointer items-center gap-1.5 border border-ink/25 px-2 py-1 focus-visible:outline-2 focus-visible:outline-offset-2 ${hidden.has(id) ? "opacity-45 line-through" : ""}`}>
-                <span aria-hidden="true" class="size-2.5 rounded-xs" style={{ backgroundColor: colors(id) }} />
-                {name}
-              </button>
-            ))}
-          </div>
         </>
       }
       source={<> <a href="https://irates.today/capex.html">irates.today – AI capex/CDS</a> </>}
       sourceNote={<>Derived from the <a class="underline underline-offset-2" href="https://pddata.dtcc.com/">SEC security-based swap public dissemination tape</a>. Downloaded 1 December 2026.</>}
     >
-      <svg ref={plot} class="block w-full" height="400" role="img"
-        aria-label="Five-year CDS spreads for twelve hyperscaler and AI-chain companies in basis points. Lines show smoothed spreads; dots show observations." />
+      <div class="@container min-w-0">
+        <div class="grid items-start gap-4 @min-[30rem]:grid-cols-[minmax(0,1fr)_8rem]">
+          <svg ref={plot} class="block w-full" height="400" />
+          <div class="space-y-2 text-xs text-ink-soft">
+            <ChartHint>Click to hide or show.</ChartHint>
+            <div class="flex flex-wrap gap-1 @min-[30rem]:flex-col">
+              {data.map(({ id, name }) => (
+                <button key={id} type="button"
+                  disabled={!hidden.has(id) && hidden.size === data.length - 1}
+                  onClick={() => toggle(id)} class={`inline-flex cursor-pointer items-center gap-1.5 border border-ink/25 px-2 py-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 ${hidden.has(id) ? "opacity-45 line-through" : ""}`}>
+                  <span class="size-2.5 rounded-xs" style={{ backgroundColor: colors(id) }} />
+                  {name}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
     </Chart>
   );
 }

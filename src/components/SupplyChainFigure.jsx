@@ -19,8 +19,6 @@ function Company({ countries, children }) {
         <span
           key={country}
           class="font-[Apple_Color_Emoji,Segoe_UI_Emoji,Noto_Color_Emoji,sans-serif]"
-          role="img"
-          aria-label={`Headquarters in ${country}`}
           title={`Headquarters in ${country}`}
         >
           {headquartersFlags[country]}
@@ -72,9 +70,6 @@ export function SupplyChainFigure() {
         ref={trigger}
         type="button"
         class="block cursor-pointer rounded focus-visible:outline-2 focus-visible:outline-offset-2"
-        aria-label="What is behind this image?"
-        aria-controls="supply-chain-popup"
-        aria-expanded={open}
         onClick={() => setOpen(!open)}
       >
         <img

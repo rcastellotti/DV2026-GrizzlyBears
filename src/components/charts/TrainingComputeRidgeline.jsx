@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import { area, axisBottom, extent, max, median, range, scaleLinear, select } from "d3";
 import dataset from "@/data/ai-training-compute.json";
 import { Chart, ChartHint } from "@/components/Chart";
+import { pointTooltip } from "./pointTooltip";
 
 const colors = ["#a35c36", "#9b7428", "#438363", "#376f93", "#586ca0", "#815b98", "#ad5065"];
 const periods = range(dataset.startYear, dataset.endYear + 1, 2).map((year) => {
@@ -29,7 +30,7 @@ function estimateDensity(models, bandwidth, value) {
 export function TrainingComputeRidgeline({ class: className = "", detailed = false }) {
   const plot = useRef(null);
   const [width, setWidth] = useState(0);
-  const [selected, setSelected] = useState(null);
+  const scrollArea = useRef(null);
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
@@ -86,28 +87,32 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
       markers.append("g").selectAll("circle").data(models).join("circle")
         .attr("cx", (model) => x(model.logCompute)).attr("cy", baseline + 7)
         .attr("r", 2.7).attr("fill", colors[index]).attr("fill-opacity", 0.6)
-        .attr("stroke", "var(--color-paper)").attr("stroke-width", 0.5).attr("tabindex", 0)
-        .attr("aria-label", (model) => `${model.name}, ${model.date}: ${formatCompute(model.computeFlop)}`)
-        .on("pointerenter focus", function (event, model) {
+        .attr("stroke", "transparent").attr("stroke-width", 5).attr("tabindex", 0)
+        .on("pointerenter focus", function (_, model) {
           select(this).attr("r", 5).attr("fill-opacity", 1);
-          setSelected(model);
+          tooltip.show(x(model.logCompute), baseline + 7, [
+            model.name,
+            `${model.organization} · ${model.date}`,
+            formatCompute(model.computeFlop),
+            `Epoch confidence: ${model.confidence}`,
+          ]);
         })
         .on("pointerleave blur", function () {
           select(this).attr("r", 2.7).attr("fill-opacity", 0.6);
-          setSelected(null);
+          tooltip.hide();
         });
     });
     markers.raise();
+    const tooltip = pointTooltip(svg, scrollArea.current, height);
     return () => svg.selectAll("*").remove();
   }, [width]);
 
   return (
     <Chart
       id="ai-training-compute"
-      title="AI training compute"
       detailed={detailed}
       class={className}
-      heading="How much computation goes into training AI?"
+      title="How much computation goes into training AI?"
       description={`Training-compute distributions for ${dataset.models.length} notable AI models published in ${dataset.startYear}–${dataset.endYear}, grouped into two-year periods.`}
       intro="A shift to the right means more computation per model—the workload that chips and data centres must support."
       details={
@@ -117,20 +122,13 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
           <p class="text-graphite">This is a selected sample of notable models, not all AI training. {dataset.excludedMissingCompute} models in the period lack a usable compute value and are excluded. Values include estimates and inherited base-model training; they must not be summed as industry totals. Compute does not directly measure energy use. The incomplete 2026 period is excluded.</p>
         </>
       }
-      caption={
-        <>
-          <ChartHint detail={selected && `${selected.name} · ${selected.organization} · ${selected.date} · ${formatCompute(selected.computeFlop)} · Epoch confidence: ${selected.confidence}`}>
-            Hover over or focus a dot to inspect a model’s training compute.
-          </ChartHint>
-        </>
-      }
+      caption={<ChartHint>Hover over or focus a dot to inspect a model’s training compute.</ChartHint>}
       source={<> <a href="https://epoch.ai/data/ai-models">Epoch AI – Notable AI models</a>
         {" · "}<a href="https://epoch.ai/data/ai-models-documentation/estimation">Compute estimation methodology</a> </>}
       sourceNote={`Snapshot downloaded ${dataset.downloaded}. Publication date determines the period. Only positive, finite training-compute values are included.`}
     >
-      <div class="overflow-x-auto" tabIndex={0} role="region" aria-label="Training compute ridgeline; scroll horizontally on small screens">
-        <svg ref={plot} class="block w-full min-w-[660px]" height="560" role="img"
-          aria-label="Seven ridgelines compare training compute of notable AI models from 2012 to 2025. The horizontal axis is logarithmic; dots are individual models and dashed markers show medians." />
+      <div ref={scrollArea} class="overflow-x-auto" tabIndex={0}>
+        <svg ref={plot} class="block w-full min-w-[660px]" height="560" />
       </div>
     </Chart>
   );

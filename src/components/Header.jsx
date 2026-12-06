@@ -12,7 +12,7 @@ export function Header() {
             class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
             href={basePath}
           >
-            ~/home
+            AI: an industry of bottlenecks
           </a>
         </div>
         <div class="flex flex-wrap items-center gap-4 sm:gap-8">

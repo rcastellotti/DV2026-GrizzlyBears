@@ -11,15 +11,13 @@ export function CriticalMineralsHeatmap({ class: className = "", detailed = fals
     <Chart
       detailed={detailed}
       id="critical-minerals"
-      title="Critical minerals"
       class={`h-full ${className}`}
-      heading="Critical minerals production"
+      title="Critical minerals production"
       description="Leading country or region by share of global production, 2025."
       captionClass="mx-auto mt-3 w-full max-w-56 text-center"
       caption={
         <>
           <div class="h-2 rounded-xs"
-            aria-hidden="true"
             style={{
               background: "linear-gradient(to right in oklab, var(--color-silver), var(--color-amber))",
             }}
@@ -37,7 +35,6 @@ export function CriticalMineralsHeatmap({ class: className = "", detailed = fals
       sourceNote="Approximate shares read from pages 31–32. Mining covers natural graphite, refining covers battery-grade graphite, and rare earths refer to those used in magnets."
     >
       <table class="mx-auto w-[min(100%,calc(66.667%+7rem))] table-fixed border-separate border-spacing-1 text-xs"
-        aria-label="Leading critical mineral producers in 2025"
       >
         <thead>
           <tr>

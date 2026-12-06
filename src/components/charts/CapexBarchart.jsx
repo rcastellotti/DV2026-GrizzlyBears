@@ -115,9 +115,8 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
     <Chart
       detailed={detailed}
       id="capital-spending"
-      title="Capital spending"
       class={`h-full ${className}`}
-      heading={title}
+      title={title}
       description={description}
       details={<p>{takeaway}</p>}
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
@@ -125,14 +124,14 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
         <>
           <span class="inline-flex items-center gap-1.5">
             <span
-              aria-hidden="true" class="size-2.5 rounded-xs"
+ class="size-2.5 rounded-xs"
               style={{ backgroundColor: beforeColor }}
             />
             Before {highlightAfter}
           </span>
           <span class="inline-flex items-center gap-1.5">
             <span
-              aria-hidden="true" class="size-2.5 rounded-xs"
+ class="size-2.5 rounded-xs"
               style={{ backgroundColor: afterColor }}
             />
             From {highlightAfter}
@@ -144,8 +143,6 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       <div ref={plotContainer} class="min-h-[24rem] flex-1">
         <svg
           ref={svgRef} class="block h-full w-full"
-          role="img"
-          aria-label={`${title}. ${description} ${takeaway}`}
         />
       </div>
     </Chart>

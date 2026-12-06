@@ -91,9 +91,8 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
     <Chart
       detailed={detailed}
       id="electricity-generation-totals"
-      title="Electricity generation totals"
       class={className}
-      heading="Total electricity production"
+      title="Total electricity production"
       description={`Domestic electricity generation in terawatt-hours (TWh) in ${years.join(", ")}.`}
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
       caption={
@@ -101,7 +100,7 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
           {regions.map(({ name, color }) => (
             <span key={name} class="inline-flex items-center gap-1.5">
               <span
-                aria-hidden="true" class="size-2.5 rounded-xs"
+ class="size-2.5 rounded-xs"
                 style={{ backgroundColor: color }}
               />
               {name}
@@ -117,8 +116,6 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
       <svg
         ref={plot} class="block w-full"
         height="330"
-        role="img"
-        aria-label={`Grouped electricity generation bars for the United States, China, and the European Union in ${years.join(", ")}.`}
       />
     </Chart>
   );

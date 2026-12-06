@@ -19,9 +19,8 @@ export function WaffleLitography({ class: className = "", detailed = false }) {
     <Chart
       detailed={detailed}
       id="wafer-lithography"
-      title="Wafer lithography"
       class={className}
-      heading="Wafer lithography market share"
+      title="Wafer lithography market share"
       description="Estimated share by equipment supplier"
       figureClass="items-center gap-5"
       captionClass="flex flex-wrap justify-center gap-x-5 gap-y-2"
@@ -31,7 +30,6 @@ export function WaffleLitography({ class: className = "", detailed = false }) {
             <span key={company.name} class="inline-flex items-center gap-2">
               <span class="size-3 rounded-sm"
                 style={{ backgroundColor: company.color }}
-                aria-hidden="true"
               />
               <span>{company.name}</span>
               <strong class="font-bold text-ink">
@@ -54,14 +52,11 @@ export function WaffleLitography({ class: className = "", detailed = false }) {
       sourceNote="Each tile represents 1%; values are rounded to whole tiles for display."
     >
       <div class="grid w-full max-w-md grid-cols-10 gap-1"
-        role="img"
-        aria-label="Waffle chart of wafer lithography market share: ASML 94.1 percent, Nikon 2.5 percent, Canon 3.4 percent. Tiles are rounded to whole percentages."
       >
         {tiles.map((tile) => (
           <span
             key={tile.key} class="aspect-square rounded-[2px]"
             style={{ backgroundColor: tile.color }}
-            aria-hidden="true"
           />
         ))}
       </div>

@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import { ascending, axisBottom, axisLeft, group, max, quantileSorted, scaleBand, scaleLinear, select } from "d3";
 import dataset from "@/data/electricity-carbon-intensity.json";
 import { Chart, ChartHint } from "@/components/Chart";
+import { pointTooltip } from "./pointTooltip";
 
-const continents = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
-const colors = ["#a35c36", "#376f93", "#438363", "#815b98", "#9b7428", "#ad5065"];
+const continents = ["Africa", "Asia", "Europe", "North America", "South America", "Oceania"];
+const colors = ["#a35c36", "#376f93", "#438363", "#815b98", "#ad5065", "#9b7428"];
 const groups = group(dataset.countries, (country) => country.continent);
 const summaries = continents.map((continent) => {
   const countries = groups.get(continent);
@@ -26,8 +27,8 @@ function jitter(country) {
 
 export function CarbonIntensityDistribution({ class: className = "", detailed = false }) {
   const plot = useRef(null);
+  const scrollArea = useRef(null);
   const [width, setWidth] = useState(0);
-  const [selected, setSelected] = useState(null);
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
@@ -77,35 +78,43 @@ export function CarbonIntensityDistribution({ class: className = "", detailed = 
         .attr("y", y(q3)).attr("height", y(q1) - y(q3))
         .attr("fill", colors[index]).attr("fill-opacity", 0.12).attr("stroke-width", 1.5)
         .append("title").text(`${continent}: median ${median.toFixed(1)}, middle 50% ${q1.toFixed(1)}–${q3.toFixed(1)} gCO₂e/kWh`);
-      box.selectAll("circle").data(countries).join("circle")
-        .attr("cx", ({ country }) => center + jitter(country) * x.bandwidth() * 0.85)
-        .attr("cy", ({ intensityGco2ePerKwh }) => y(intensityGco2ePerKwh))
-        .attr("r", 3.5).attr("fill", colors[index]).attr("fill-opacity", 0.65)
-        .attr("stroke", "var(--color-paper)").attr("stroke-width", 0.6)
+      const points = box.selectAll("g.country-point").data(countries).join("g")
+        .attr("class", "country-point")
+        .attr("transform", ({ country, intensityGco2ePerKwh }) =>
+          `translate(${center + jitter(country) * x.bandwidth() * 0.85},${y(intensityGco2ePerKwh)})`)
         .attr("tabindex", 0)
-        .attr("aria-label", ({ country, intensityGco2ePerKwh }) => `${country}: ${intensityGco2ePerKwh.toFixed(1)} gCO₂e/kWh`)
-        .on("pointerenter focus", function (event, country) {
-          select(this).attr("r", 6).attr("fill-opacity", 1);
-          setSelected(country);
+        .on("pointerenter focus", function (_, country) {
+          select(this).select("circle").attr("r", 6).attr("fill-opacity", 1);
+          const pointX = center + jitter(country.country) * x.bandwidth() * 0.85;
+          const pointY = y(country.intensityGco2ePerKwh);
+          tooltip.show(pointX, pointY, [
+            country.country,
+            `${country.intensityGco2ePerKwh.toFixed(1)} gCO₂e/kWh`,
+          ]);
         })
         .on("pointerleave blur", function () {
-          select(this).attr("r", 3.5).attr("fill-opacity", 0.65);
-          setSelected(null);
+          select(this).select("circle").attr("r", 3.5).attr("fill-opacity", 0.65);
+          tooltip.hide();
         });
+      points.append("circle")
+        .attr("r", 3.5).attr("fill", colors[index]).attr("fill-opacity", 0.65)
+        .attr("stroke", "var(--color-paper)").attr("stroke-width", 0.6)
+        .attr("pointer-events", "none");
+      points.append("circle").attr("r", 7).attr("fill", "transparent").attr("stroke", "none");
       box.append("line").attr("x1", center - halfBox).attr("x2", center + halfBox)
         .attr("y1", y(median)).attr("y2", y(median)).attr("stroke-width", 3)
         .attr("pointer-events", "none");
     });
+    const tooltip = pointTooltip(svg, scrollArea.current, height);
     return () => svg.selectAll("*").remove();
   }, [width]);
 
   return (
     <Chart
       id="electricity-carbon-intensity"
-      title="Electricity carbon intensity"
       detailed={detailed}
       class={className}
-      heading="How carbon-intensive is electricity around the world?"
+      title="How carbon-intensive is electricity around the world?"
       description={`Distribution across ${dataset.countries.length} countries and economies in ${dataset.year}, grouped by continent.`}
       details={
         <>
@@ -113,19 +122,12 @@ export function CarbonIntensityDistribution({ class: className = "", detailed = 
           <p class="text-graphite">Countries have equal weight. Horizontal jitter separates dots. Coverage varies by continent; n is the number of observations. National generation averages do not measure individual data centres.</p>
         </>
       }
-      caption={
-        <>
-          <ChartHint detail={selected && `${selected.country} · ${selected.continent} · ${selected.intensityGco2ePerKwh.toFixed(1)} gCO₂e/kWh (${dataset.year})`}>
-            Hover over or focus a dot to inspect a country.
-          </ChartHint>
-        </>
-      }
+      caption={<ChartHint>Hover over or focus a dot to inspect a country.</ChartHint>}
       source={<> <a href="https://ember-energy.org/data/yearly-electricity-data/">Ember – Yearly Electricity Data</a> </>}
       sourceNote="2024 is the latest year in the downloaded file with broad coverage across continents. Regional aggregates and missing intensity values are excluded."
     >
-      <div class="overflow-x-auto" tabIndex={0} role="region" aria-label="Carbon intensity plot; scroll horizontally on small screens">
-        <svg ref={plot} class="block w-full min-w-[620px]" height="440" role="img"
-          aria-label={`Boxplots and country dots showing the distribution of electricity generation carbon intensity by continent in ${dataset.year}. Higher values mean more emissions per unit of electricity.`} />
+      <div ref={scrollArea} class="overflow-x-auto" tabIndex={0}>
+        <svg ref={plot} class="block w-full min-w-[620px]" height="440" />
       </div>
     </Chart>
   );

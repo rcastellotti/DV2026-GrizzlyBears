@@ -144,9 +144,8 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
     <Chart
       detailed={detailed}
       id="electricity-generation-mix"
-      title="Electricity generation mix"
       class={className}
-      heading="Electricity production by source"
+      title="Electricity production by source"
       description={`Share of domestic electricity generation in ${years.join(", ")}.`}
       captionClass="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1"
       caption={
@@ -154,7 +153,7 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
           {generationMix.sources.map(({ name, color }) => (
             <span key={name} class="inline-flex items-center gap-1.5">
               <span
-                aria-hidden="true" class="size-2.5 rounded-xs"
+ class="size-2.5 rounded-xs"
                 style={{ backgroundColor: color }}
               />
               {name}
@@ -170,8 +169,6 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
       <svg
         ref={plot} class="block w-full"
         height={chartHeight}
-        role="img"
-        aria-label={`100% stacked bars by electricity source for the United States, China, and the EU in ${years.join(", ")}.`}
       />
     </Chart>
   );

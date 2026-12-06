@@ -5,7 +5,6 @@ function ExternalLink(props) {
 export function About() {
   return (
     <section
-      aria-labelledby="about-title"
       class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10"
     >
       <div class="mb-4 border-b border-ink/25 pb-2 sm:mb-6">
@@ -26,7 +25,6 @@ export function About() {
         </p>
 
         <section
-          aria-labelledby="methodology-title"
           class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline"
         >
           <h2 id="methodology-title" class="text-base font-bold text-ink">
@@ -99,7 +97,6 @@ export function About() {
         </section>
 
         <section
-          aria-labelledby="technical-details-title"
           class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline"
         >
           <h2 id="technical-details-title" class="text-base font-bold text-ink">
