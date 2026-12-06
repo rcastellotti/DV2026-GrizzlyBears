@@ -1,9 +1,21 @@
 import { useEffect, useRef, useState } from "preact/hooks";
-import { area, axisBottom, extent, max, median, range, scaleLinear, select } from "d3";
+import {
+  area,
+  axisBottom,
+  extent,
+  max,
+  median,
+  range,
+  scaleLinear,
+  select,
+  utcFormat,
+  utcParse,
+} from "d3";
 import dataset from "@/data/ai-training-compute.json";
 import { Chart, ChartHint } from "@/components/Chart";
 import { pointTooltip } from "./pointTooltip";
 
+const downloadDate = utcFormat("%-d %B %Y")(utcParse("%Y-%m-%d")(dataset.downloaded));
 const colors = ["#a35c36", "#9b7428", "#438363", "#376f93", "#586ca0", "#815b98", "#ad5065"];
 const periods = range(dataset.startYear, dataset.endYear + 1, 2).map((year) => {
   const models = dataset.models
@@ -96,7 +108,7 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
       .attr("text-anchor", "end")
       .attr("font-size", 12)
       .attr("fill", "currentColor")
-      .text("Training compute (FLOP) · logarithmic scale →");
+      .text("Training compute (FLOP)");
     const markers = svg.append("g");
 
     ridges.forEach(({ label, models, median: middle, density }, index) => {
@@ -193,26 +205,27 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
       detailed={detailed}
       class={className}
       title="How much computation goes into training AI?"
-      description={`Training-compute distributions for ${dataset.models.length} notable AI models published in ${dataset.startYear}–${dataset.endYear}, grouped into two-year periods.`}
+      description={`Training-compute distributions for ${dataset.models.length} notable AI models published in ${dataset.startYear}–${dataset.endYear}, grouped into two-year periods. The label n shows how many models are included in each period.`}
       intro="A shift to the right means more computation per model—the workload that chips and data centres must support."
       details={
         <>
           <p>
             Each ridge shows a smoothed distribution; dots show models and dashed markers show
-            medians. Each step between adjacent labelled ticks multiplies compute by 100. FLOP
-            counts floating-point operations, rather than operations per second.
+            medians. FLOP counts total floating-point operations.
           </p>
           <p>
-            Curves have equal area and share a height scale, so ridge height shows concentration
-            rather than model count. Gaussian smoothing is applied to log₁₀ compute with bandwidth{" "}
-            {bandwidth}; curve tails are smoothing, not additional observations.
+            Think of each model dot as the center of a small bell curve. Gaussian smoothing adds
+            those bell curves together to show where models cluster. Each ridge has the same total
+            area, so taller peaks show tighter clusters within that period.
           </p>
-          <p class="text-graphite">
+          <p>
+            Bandwidth controls how wide each bell curve is. A smaller bandwidth brings out local
+            bumps, while a larger one blends nearby clusters. Here the bandwidth is {bandwidth}.
+          </p>
+          <p>
             This is a selected sample of notable models, not all AI training.{" "}
             {dataset.excludedMissingCompute} models in the period lack a usable compute value and
-            are excluded. Values include estimates and inherited base-model training; they must not
-            be summed as industry totals. Compute does not directly measure energy use. The
-            incomplete 2026 period is excluded.
+            are excluded.
           </p>
         </>
       }
@@ -229,7 +242,7 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
           </a>{" "}
         </>
       }
-      sourceNote={`Snapshot downloaded ${dataset.downloaded}. Publication date determines the period. Only positive, finite training-compute values are included.`}
+      sourceNote={`Publication date determines the period. Only positive, finite training-compute values are included. Downloaded ${downloadDate}.`}
     >
       <div ref={scrollArea} class="overflow-x-auto" tabIndex={0}>
         <svg ref={plot} class="block w-full min-w-[660px]" height={height} />

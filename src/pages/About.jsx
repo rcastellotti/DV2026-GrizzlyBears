@@ -13,19 +13,14 @@ export function About() {
       <div class="space-y-5 text-xs leading-relaxed text-ink-soft sm:text-sm">
         <p>
           A{" "}
-          <ExternalLink
-            class="text-ink-soft underline underline-offset-2 hover:no-underline"
-            href="https://corsi.unige.it/en/off.f/2025/ins/83997"
-          >
+          <ExternalLink class="text-ink-soft" href="https://corsi.unige.it/en/off.f/2025/ins/83997">
             Data Visualization
           </ExternalLink>{" "}
           project by <b>GrizzlyBears</b> — Academic Year 2026/2027.
         </p>
 
-        <section class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline">
-          <h2 id="methodology-title" class="text-base font-bold text-ink">
-            Research methodology
-          </h2>
+        <section class="space-y-2 [&_a]:text-ink-soft">
+          <h2 class="text-base font-bold text-ink">Research methodology</h2>
           <p>
             Getting hold of good data on the AI supply chain is even harder than we expected. Plenty
             of data is available for investors behind paywalls or paid services such as{" "}
@@ -87,11 +82,16 @@ export function About() {
             </li>
           </ul>
         </section>
-
-        <section class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline">
-          <h2 id="technical-details-title" class="text-base font-bold text-ink">
-            Technical details
-          </h2>
+        <h3 class="text-sm font-bold text-ink">AI Usage Disclosure</h3>
+        <p>
+          We used <a href="https://api-docs.deepseek.com/news/news261017/">Deepseek v4.1-flash</a>{" "}
+          via an <a href="https://opencode.ai/console/go">OpenCode Go</a> subscription, to help with
+          styling, elaborate data extraction scripts, extract data from PDFs,  create d3.js chart components and to help spot
+          typos and mistakes, all content has been reviewed by us and copy was entirely written by
+          us.
+        </p>
+        <section class="space-y-2 [&_a]:text-ink-soft">
+          <h2 class="text-base font-bold text-ink">Technical details</h2>
           <p>
             The data extractors are included in the{" "}
             <ExternalLink href={`${__REPO__}/blob/HEAD/main.ipynb`}>

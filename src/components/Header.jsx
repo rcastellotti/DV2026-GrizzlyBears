@@ -8,24 +8,15 @@ export function Header() {
       <div class="relative flex flex-wrap items-center justify-between gap-4 sm:gap-8">
         <div class="flex items-center gap-3">
           <SupplyChainFigure />
-          <a
-            class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
-            href={basePath}
-          >
+          <a class="font-bold text-ink" href={basePath}>
             AI: an industry of bottlenecks
           </a>
         </div>
         <div class="flex flex-wrap items-center gap-4 sm:gap-8">
-          <a
-            class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
-            href={`${basePath}assignment1/`}
-          >
+          <a class="font-bold text-ink" href={`${basePath}assignment1/`}>
             Assignment 1
           </a>
-          <a
-            class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
-            href={`${basePath}assignment2/`}
-          >
+          <a class="font-bold text-ink" href={`${basePath}assignment2/`}>
             Assignment 2
           </a>
         </div>

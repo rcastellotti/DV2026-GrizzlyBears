@@ -20,7 +20,7 @@ export function Footer() {
             <span class="text-xs">dev build</span>
           ) : (
             <a
-              class="min-w-0 wrap-anywhere text-xs normal-case tracking-normal underline decoration-ink-faint/40 underline-offset-2 transition-colors hover:text-ink-soft"
+              class="min-w-0 wrap-anywhere text-xs normal-case tracking-normal transition-colors hover:text-ink-soft"
               href={commitUrl}
               target="_blank"
               rel="noreferrer"

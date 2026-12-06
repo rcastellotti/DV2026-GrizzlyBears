@@ -38,7 +38,7 @@ export function Chart({
         </h3>
         {!detailed && (
           <a
-            class="text-xs text-inherit normal-case underline decoration-current hover:text-inherit hover:no-underline focus-visible:outline focus-visible:outline-offset-2"
+            class="text-xs text-inherit normal-case hover:text-inherit focus-visible:outline focus-visible:outline-offset-2"
             href={`${basePath}charts/${id}/`}
           >
             more info
@@ -56,8 +56,8 @@ export function Chart({
         <DataSource note={detailed ? sourceNote : undefined}>{source}</DataSource>
       )}
       {detailed && (intro || details) && (
-        <aside class="space-y-4 border-t border-ink/25 p-4 text-xs leading-relaxed text-ink-soft">
-          <h2 class="text-base font-bold text-ink">Additional information</h2>
+        <aside class="space-y-4 border-t border-ink/25 p-4 text-xs leading-relaxed text-ink">
+          <h2 class="text-base font-bold">Additional information</h2>
           {intro && <p>{intro}</p>}
           {details && <div class="space-y-3">{details}</div>}
         </aside>

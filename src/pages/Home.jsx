@@ -36,10 +36,7 @@ export function Home() {
           </a>
           <p class="text-xs text-ink-faint">
             or{" "}
-            <a
-              class="text-ink-soft underline underline-offset-2 hover:no-underline"
-              href={`${basePath}about/`}
-            >
+            <a class="text-ink-soft" href={`${basePath}about/`}>
               learn about the project
             </a>
           </p>

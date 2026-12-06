@@ -205,15 +205,12 @@ export function CarbonIntensityDistribution({ class: className = "", detailed = 
           <p>
             The whiskers reach the furthest points within 1.5 times the IQR of either edge of the
             box. Points beyond the whiskers are still shown.{" "}
-            <a
-              class="underline underline-offset-2"
-              href="https://en.wikipedia.org/wiki/Box_plot#Elements"
-            >
+            <a href="https://en.wikipedia.org/wiki/Box_plot#Elements">
               More information around boxplots on Wikipedia
             </a>
             .
           </p>
-          <p class="text-graphite">
+          <p>
             Countries have equal weight. Horizontal jitter separates dots and simply serves as a way
             to allow to hover on dots. National generation averages do not measure individual data
             centres.
@@ -229,7 +226,7 @@ export function CarbonIntensityDistribution({ class: className = "", detailed = 
           </a>{" "}
         </>
       }
-      sourceNote="2024 is the latest year in the downloaded file with broad coverage across continents. Regional aggregates and missing intensity values are excluded."
+      sourceNote="2024 is the latest year in the downloaded file with broad coverage across continents. Downloaded by 23 November 2026."
     >
       <div ref={scrollArea} class="overflow-x-auto" tabIndex={0}>
         <svg ref={plot} class="block w-full min-w-[620px]" height="440" />

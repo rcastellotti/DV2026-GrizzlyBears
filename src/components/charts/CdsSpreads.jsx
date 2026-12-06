@@ -138,12 +138,7 @@ export function CdsSpreads({ class: className = "", detailed = false }) {
             A credit default swap (CDS) is a financial derivative that allows an investor to swap or
             offset their credit risk with that of another investor. A protection buyer buys a CDS
             from a protection seller, who agrees to reimburse them if the borrower defaults (
-            <a
-              class="underline underline-offset-2"
-              href="https://www.investopedia.com/terms/c/creditdefaultswap.asp"
-            >
-              Investopedia
-            </a>
+            <a href="https://www.investopedia.com/terms/c/creditdefaultswap.asp">Investopedia</a>
             ).
           </p>
           <p>As any other financial product they follow supply and demand:</p>
@@ -161,14 +156,8 @@ export function CdsSpreads({ class: className = "", detailed = false }) {
           </p>
           <p>
             Spreads are going up, this means investors are getting more and more wary about certain
-            companies, especially Oracle (
-            <a class="underline underline-offset-2" href="https://finance.yahoo.com/quote/ORCL/">
-              $ORCL
-            </a>
-            ) and CoreWeave (
-            <a class="underline underline-offset-2" href="https://finance.yahoo.com/quote/CRWV/">
-              $CRWV
-            </a>
+            companies, especially Oracle (<a href="https://finance.yahoo.com/quote/ORCL/">$ORCL</a>)
+            and CoreWeave (<a href="https://finance.yahoo.com/quote/CRWV/">$CRWV</a>
             ). The trend is clear, a lot of money is being invested in the field, and as such more
             and more investors want to "hedge" underlying risks, or speculate on defaults.
           </p>
@@ -187,10 +176,8 @@ export function CdsSpreads({ class: className = "", detailed = false }) {
       sourceNote={
         <>
           Derived from the{" "}
-          <a class="underline underline-offset-2" href="https://pddata.dtcc.com/">
-            SEC security-based swap public dissemination tape
-          </a>
-          . Downloaded 1 December 2026.
+          <a href="https://pddata.dtcc.com/">SEC security-based swap public dissemination tape</a>.
+          Downloaded 1 December 2026.
         </>
       }
     >
