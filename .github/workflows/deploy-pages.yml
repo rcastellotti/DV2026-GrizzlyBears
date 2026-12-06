@@ -46,7 +46,7 @@ jobs:
           for route in assignment1 assignment2 about \
             charts/ai-training-compute charts/electricity-carbon-intensity charts/cds-spreads \
             charts/capital-spending charts/critical-minerals charts/electricity-generation-mix \
-            charts/electricity-generation-totals charts/wafer-lithography; do
+            charts/electricity-generation-totals charts/wafer-lithography charts/mineral-prices; do
             mkdir -p "dist/$route"
             cp dist/index.html "dist/$route/index.html"
           done

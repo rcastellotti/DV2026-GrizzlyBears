@@ -6,6 +6,7 @@ import { CriticalMineralsHeatmap } from "@/components/charts/CriticalMineralsHea
 import { ElectricityGenerationMix } from "@/components/charts/ElectricityGenerationMix";
 import { ElectricityGenerationTotals } from "@/components/charts/ElectricityGenerationTotals";
 import { WaffleLitography } from "@/components/charts/WaffleLitography";
+import { MineralPrices } from "@/components/charts/MineralPrices";
 
 const charts = new Map([
   ["ai-training-compute", TrainingComputeRidgeline],
@@ -16,6 +17,7 @@ const charts = new Map([
   ["electricity-generation-mix", ElectricityGenerationMix],
   ["electricity-generation-totals", ElectricityGenerationTotals],
   ["wafer-lithography", WaffleLitography],
+  ["mineral-prices", MineralPrices],
 ]);
 
 export function ChartPage({ slug }) {
