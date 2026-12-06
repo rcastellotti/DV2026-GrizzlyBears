@@ -38,7 +38,7 @@ export function Chart({
         </h3>
         {!detailed && (
           <a
-            class="text-xs text-inherit normal-case hover:text-inherit focus-visible:outline focus-visible:outline-offset-2"
+            class="shrink-0 text-xs whitespace-nowrap text-inherit normal-case hover:text-inherit focus-visible:outline focus-visible:outline-offset-2"
             href={`${basePath}charts/${id}/`}
           >
             more info
