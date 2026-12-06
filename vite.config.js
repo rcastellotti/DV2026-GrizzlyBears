@@ -34,8 +34,7 @@ export default defineConfig({
   define: {
     __COMMIT__: JSON.stringify(gitCommit()),
     __REPO__: JSON.stringify(
-      process.env.VITE_REPO_URL ||
-        "https://github.com/rcastellotti/DV2026-GrizzlyBears",
+      process.env.VITE_REPO_URL || "https://github.com/rcastellotti/DV2026-GrizzlyBears",
     ),
   },
   plugins: [preact(), tailwindcss()],

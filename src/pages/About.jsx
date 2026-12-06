@@ -4,9 +4,7 @@ function ExternalLink(props) {
 
 export function About() {
   return (
-    <section
-      class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10"
-    >
+    <section class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10">
       <div class="mb-4 border-b border-ink/25 pb-2 sm:mb-6">
         <h1 id="about-title" class="text-2xl font-bold">
           About
@@ -24,17 +22,14 @@ export function About() {
           project by <b>GrizzlyBears</b> — Academic Year 2026/2027.
         </p>
 
-        <section
-          class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline"
-        >
+        <section class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline">
           <h2 id="methodology-title" class="text-base font-bold text-ink">
             Research methodology
           </h2>
           <p>
-            Getting hold of good data on the AI supply chain is even harder than
-            we expected. Plenty of data is available for investors behind
-            paywalls or paid services such as <b>Bloomberg</b> and{" "}
-            <b>Morgan Stanley Research</b>, or specialist publications like{" "}
+            Getting hold of good data on the AI supply chain is even harder than we expected. Plenty
+            of data is available for investors behind paywalls or paid services such as{" "}
+            <b>Bloomberg</b> and <b>Morgan Stanley Research</b>, or specialist publications like{" "}
             <b>SemiAnalysis</b>. A notable exception is{" "}
             <ExternalLink href="https://epoch.ai/data">
               <b>Epoch AI</b>
@@ -43,35 +38,32 @@ export function About() {
           </p>
           <p>
             We consulted <b>U.S. Census Bureau</b>, <b>FRED</b> from the{" "}
-            <b>Federal Reserve Bank of St. Louis</b>, reports from the{" "}
-            <b>OECD</b>, the <b>International Energy Agency (IEA)</b>, and the{" "}
-            <b>Bank for International Settlements (BIS)</b> for overviews and in
-            some cases to access datasets published (U.S. Census).
+            <b>Federal Reserve Bank of St. Louis</b>, reports from the <b>OECD</b>, the{" "}
+            <b>International Energy Agency (IEA)</b>, and the{" "}
+            <b>Bank for International Settlements (BIS)</b> for overviews and in some cases to
+            access datasets published (U.S. Census).
           </p>
           <p>
-            We found a plethora of low-effort AI-generated websites and github
-            repositories with defective data citing dubious sources. Newspaper
-            articles in well-known publication,such as the{" "}
-            <b>Financial Times</b> help understand phenomena and trends, but
-            unfortunately do not provide datasets.{" "}
+            We found a plethora of low-effort AI-generated websites and github repositories with
+            defective data citing dubious sources. Newspaper articles in well-known publication,such
+            as the <b>Financial Times</b> help understand phenomena and trends, but unfortunately do
+            not provide datasets.{" "}
           </p>
           <p>
-            Public company filings are, obviously, easier to get hold of.
-            Figuring out what’s behind the headline numbers takes a bit more
-            digging. A data center joint venture can take on the debt while the
-            company using the facility commits to a long-term lease or provides
-            a guarantee. <i>Shadow borrowing</i>, as experts in the field refer
-            to it and <i>circular financing</i> further muddy the waters. A
-            brief overview of our understanding of these practices can be found
-            in{" "}
+            Public company filings are, obviously, easier to get hold of. Figuring out what’s behind
+            the headline numbers takes a bit more digging. A data center joint venture can take on
+            the debt while the company using the facility commits to a long-term lease or provides a
+            guarantee. <i>Shadow borrowing</i>, as experts in the field refer to it and{" "}
+            <i>circular financing</i> further muddy the waters. A brief overview of our
+            understanding of these practices can be found in{" "}
             <ExternalLink href="https://github.com/rcastellotti/DV2026-GrizzlyBears/issues/40">
               issue #40
             </ExternalLink>{" "}
             (TODO cleanup).
           </p>
           <p>
-            We work with the data we can get hold of and link to the sources,
-            which we additionally report below, for every visualization.
+            We work with the data we can get hold of and link to the sources, which we additionally
+            report below, for every visualization.
           </p>
           <p class="font-bold text-ink">Resources</p>
           <ul class="list-disc space-y-1 pl-5">
@@ -96,9 +88,7 @@ export function About() {
           </ul>
         </section>
 
-        <section
-          class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline"
-        >
+        <section class="space-y-2 [&_a]:text-ink-soft [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:no-underline">
           <h2 id="technical-details-title" class="text-base font-bold text-ink">
             Technical details
           </h2>
@@ -108,16 +98,14 @@ export function About() {
               <code>main.ipynb</code> notebook
             </ExternalLink>
             , and the <ExternalLink href={`${__REPO__}/blob/HEAD/README.md`}>README</ExternalLink>{" "}
-            explains how to run the project. The scripts and the rest of the project’s
-            code are released under the{" "}
+            explains how to run the project. The scripts and the rest of the project’s code are
+            released under the{" "}
             <ExternalLink href={`${__REPO__}/blob/HEAD/LICENSE`}>MIT license</ExternalLink>.
           </p>
           <p>
-            We encourage you to reproduce our experiments. Start with{" "}
-            <code>nix develop</code>. The{" "}
+            We encourage you to reproduce our experiments. Start with <code>nix develop</code>. The{" "}
             <ExternalLink href={`${__REPO__}/blob/HEAD/flake.nix`}>project flake</ExternalLink> pins
-            the tools and dependencies so you can use the very same environment
-            we do. See the{" "}
+            the tools and dependencies so you can use the very same environment we do. See the{" "}
             <ExternalLink href="https://nix.dev/concepts/flakes.html">
               Nix flake documentation
             </ExternalLink>{" "}
@@ -128,20 +116,21 @@ export function About() {
             pages and <ExternalLink href="https://d3js.org/">D3.js</ExternalLink> for the charts, it
             is styled with <ExternalLink href="https://tailwindcss.com">Tailwind CSS</ExternalLink>,
             our build tool of choice is <ExternalLink href="https://vite.dev/">Vite</ExternalLink>,
-            and we are using the <ExternalLink href="https://bun.com/">Bun</ExternalLink> runtime. The
-            data extraction scripts are in{" "}
-            <ExternalLink href="https://www.python.org/">Python</ExternalLink>. The website is hosted
-            by <ExternalLink href="https://docs.github.com/en/pages">GitHub Pages</ExternalLink>, but
-            you probably already knew that. We stand on the shoulder of giants
-            and incredible open-source communities.
+            and we are using the <ExternalLink href="https://bun.com/">Bun</ExternalLink> runtime.
+            The data extraction scripts are in{" "}
+            <ExternalLink href="https://www.python.org/">Python</ExternalLink>. The website is
+            hosted by{" "}
+            <ExternalLink href="https://docs.github.com/en/pages">GitHub Pages</ExternalLink>, but
+            you probably already knew that. We stand on the shoulder of giants and incredible
+            open-source communities.
           </p>
           <p>
             We welcome pull requests, issues, remarks and feedback in our{" "}
             <ExternalLink href="https://github.com/rcastellotti/DV2026-GrizzlyBears">
               GitHub
             </ExternalLink>{" "}
-            repository, where you can also ask questions should you decide to
-            extend or remix our work.
+            repository, where you can also ask questions should you decide to extend or remix our
+            work.
           </p>
         </section>
 

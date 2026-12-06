@@ -16,18 +16,18 @@ export function Header() {
           </a>
         </div>
         <div class="flex flex-wrap items-center gap-4 sm:gap-8">
-        <a
-          class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
-          href={`${basePath}assignment1/`}
-        >
-          Assignment 1
-        </a>
-        <a
-          class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
-          href={`${basePath}assignment2/`}
-        >
-          Assignment 2
-        </a>
+          <a
+            class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
+            href={`${basePath}assignment1/`}
+          >
+            Assignment 1
+          </a>
+          <a
+            class="font-bold text-ink underline decoration-graphite underline-offset-4 hover:no-underline"
+            href={`${basePath}assignment2/`}
+          >
+            Assignment 2
+          </a>
         </div>
       </div>
     </nav>

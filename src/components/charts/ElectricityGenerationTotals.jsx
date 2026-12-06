@@ -1,13 +1,5 @@
 import { useEffect, useRef, useState } from "preact/hooks";
-import {
-  axisBottom,
-  axisLeft,
-  format,
-  max,
-  scaleBand,
-  scaleLinear,
-  select,
-} from "d3";
+import { axisBottom, axisLeft, format, max, scaleBand, scaleLinear, select } from "d3";
 import { Chart } from "@/components/Chart";
 import regions from "@/data/electricity-generation-totals.json";
 
@@ -19,9 +11,7 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
   const [width, setWidth] = useState(0);
 
   useEffect(() => {
-    const observer = new ResizeObserver(([entry]) =>
-      setWidth(entry.contentRect.width),
-    );
+    const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
     observer.observe(plot.current);
     return () => observer.disconnect();
   }, []);
@@ -55,12 +45,8 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
           .tickPadding(5),
       )
       .call((axis) => axis.select(".domain").remove())
-      .call((axis) =>
-        axis.selectAll(".tick line").attr("stroke-opacity", 0.07),
-      )
-      .call((axis) =>
-        axis.selectAll(".tick text").attr("fill-opacity", 0.55),
-      );
+      .call((axis) => axis.selectAll(".tick line").attr("stroke-opacity", 0.07))
+      .call((axis) => axis.selectAll(".tick text").attr("fill-opacity", 0.55));
     svg
       .append("g")
       .attr("transform", `translate(0,${baseline})`)
@@ -78,10 +64,7 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
         .attr("y", ({ totalTwh }) => y(totalTwh))
         .attr("height", ({ totalTwh }) => baseline - y(totalTwh))
         .append("title")
-        .text(
-          ({ year, totalTwh }) =>
-            `${name}, ${year} · ${formatTwh(totalTwh)} TWh`,
-        );
+        .text(({ year, totalTwh }) => `${name}, ${year} · ${formatTwh(totalTwh)} TWh`);
     }
 
     return () => svg.selectAll("*").remove();
@@ -99,24 +82,23 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
         <>
           {regions.map(({ name, color }) => (
             <span key={name} class="inline-flex items-center gap-1.5">
-              <span
- class="size-2.5 rounded-xs"
-                style={{ backgroundColor: color }}
-              />
+              <span class="size-2.5 rounded-xs" style={{ backgroundColor: color }} />
               {name}
             </span>
           ))}
         </>
       }
-      source={<> <a href="https://ember-energy.org/data/yearly-electricity-data/">
-          Ember – Yearly Electricity Data (2026)
-        </a> </>}
+      source={
+        <>
+          {" "}
+          <a href="https://ember-energy.org/data/yearly-electricity-data/">
+            Ember – Yearly Electricity Data (2026)
+          </a>{" "}
+        </>
+      }
       sourceNote="Ember compiles data from multi-country datasets (EIA, Eurostat, Energy Institute, UN) and national sources such as China’s National Bureau of Statistics."
     >
-      <svg
-        ref={plot} class="block w-full"
-        height="330"
-      />
+      <svg ref={plot} class="block w-full" height="330" />
     </Chart>
   );
 }

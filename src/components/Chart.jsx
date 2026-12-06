@@ -33,7 +33,9 @@ export function Chart({
       class={`flex min-w-0 flex-col overflow-hidden border border-ink bg-paper p-0 shadow-[4px_4px_0_rgba(24,24,24,0.12)] ${className}`}
     >
       <header class="flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite bg-ink px-2.5 py-1 text-paper">
-        <h3 id={`${id}-title`} class="min-w-0 text-base font-bold">{title}</h3>
+        <h3 id={`${id}-title`} class="min-w-0 text-base font-bold">
+          {title}
+        </h3>
         {!detailed && (
           <a
             class="text-xs text-inherit normal-case underline decoration-current hover:text-inherit hover:no-underline focus-visible:outline focus-visible:outline-offset-2"
@@ -46,7 +48,9 @@ export function Chart({
       {description && <p class="px-4 pt-4 pb-1 text-xs text-ink-soft">{description}</p>}
       <figure class={`flex min-h-0 flex-1 flex-col px-4 pt-3 pb-4 ${figureClass}`}>
         {children}
-        {caption && <figcaption class={`text-xs text-ink-soft ${captionClass}`}>{caption}</figcaption>}
+        {caption && (
+          <figcaption class={`text-xs text-ink-soft ${captionClass}`}>{caption}</figcaption>
+        )}
       </figure>
       {(source || (detailed && sourceNote)) && (
         <DataSource note={detailed ? sourceNote : undefined}>{source}</DataSource>

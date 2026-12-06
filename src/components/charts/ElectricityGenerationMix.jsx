@@ -1,13 +1,6 @@
 import { Chart } from "@/components/Chart";
 import { useEffect, useRef, useState } from "preact/hooks";
-import {
-  axisBottom,
-  axisLeft,
-  scaleBand,
-  scaleLinear,
-  select,
-  stack,
-} from "d3";
+import { axisBottom, axisLeft, scaleBand, scaleLinear, select, stack } from "d3";
 import generationMix from "@/data/electricity-generation-mix.json";
 
 const sourceNames = generationMix.sources.map(({ name }) => name);
@@ -27,9 +20,7 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
   const [width, setWidth] = useState(0);
 
   useEffect(() => {
-    const observer = new ResizeObserver(([entry]) =>
-      setWidth(entry.contentRect.width),
-    );
+    const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
     observer.observe(plot.current);
     return () => observer.disconnect();
   }, []);
@@ -49,9 +40,7 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
     svg.attr("viewBox", `0 0 ${width} ${chartHeight}`);
 
     for (const [index, region] of regions.entries()) {
-      const panel = svg
-        .append("g")
-        .attr("transform", `translate(0,${top + panelStride * index})`);
+      const panel = svg.append("g").attr("transform", `translate(0,${top + panelStride * index})`);
       panel
         .append("text")
         .attr("x", left)
@@ -69,19 +58,11 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
             .tickValues(shareTicks)
             .tickSize(-plotWidth)
             .tickPadding(5)
-            .tickFormat((share) =>
-              share === 0 || share === 100 ? `${share}%` : "",
-            ),
+            .tickFormat((share) => (share === 0 || share === 100 ? `${share}%` : "")),
         )
         .call((axis) => axis.select(".domain").remove())
-        .call((axis) =>
-          axis
-            .selectAll(".tick line")
-            .attr("stroke-opacity", 0.07),
-        )
-        .call((axis) =>
-          axis.selectAll(".tick text").attr("fill-opacity", 0.55),
-        );
+        .call((axis) => axis.selectAll(".tick line").attr("stroke-opacity", 0.07))
+        .call((axis) => axis.selectAll(".tick text").attr("fill-opacity", 0.55));
 
       panel
         .append("line")
@@ -152,24 +133,23 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
         <>
           {generationMix.sources.map(({ name, color }) => (
             <span key={name} class="inline-flex items-center gap-1.5">
-              <span
- class="size-2.5 rounded-xs"
-                style={{ backgroundColor: color }}
-              />
+              <span class="size-2.5 rounded-xs" style={{ backgroundColor: color }} />
               {name}
             </span>
           ))}
         </>
       }
-      source={<> <a href="https://ember-energy.org/data/yearly-electricity-data/">
-          Ember – Yearly Electricity Data (2026)
-        </a> </>}
+      source={
+        <>
+          {" "}
+          <a href="https://ember-energy.org/data/yearly-electricity-data/">
+            Ember – Yearly Electricity Data (2026)
+          </a>{" "}
+        </>
+      }
       sourceNote="Ember compiles data from multi-country datasets (EIA, Eurostat, Energy Institute, UN) and national sources such as China’s National Bureau of Statistics."
     >
-      <svg
-        ref={plot} class="block w-full"
-        height={chartHeight}
-      />
+      <svg ref={plot} class="block w-full" height={chartHeight} />
     </Chart>
   );
 }

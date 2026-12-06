@@ -22,9 +22,9 @@ export function Home() {
         </h1>
 
         <p class="mt-5 max-w-2xl text-sm leading-relaxed text-justify text-ink-soft">
-          What makes the AI boom possible, and what could slow it down? We use
-          data and visualizations to explore where the AI supply chain depends
-          on specialized equipment, critical minerals, and electricity.
+          What makes the AI boom possible, and what could slow it down? We use data and
+          visualizations to explore where the AI supply chain depends on specialized equipment,
+          critical minerals, and electricity.
         </p>
 
         <div class="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">

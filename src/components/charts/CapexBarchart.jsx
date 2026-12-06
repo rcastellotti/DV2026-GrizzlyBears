@@ -4,10 +4,8 @@ import quarterlyCapex from "@/data/quarterly-capex.json";
 import { Chart } from "@/components/Chart";
 
 export function CapexBarchart({ class: className = "", detailed = false }) {
-  const title =
-    "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
-  const description =
-    "Combined quarterly capital expenditure, 2016–2026 (USD billions).";
+  const title = "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
+  const description = "Combined quarterly capital expenditure, 2016–2026 (USD billions).";
   const takeaway = "Quarterly cash spending accelerated after 2023.";
   const source = "SEC EDGAR Company Facts and Amazon’s 2017 Q2 10-Q";
   const categoryKey = "quarter";
@@ -77,9 +75,7 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       .attr("width", x.bandwidth())
       .attr("y", (datum) => y(datum[valueKey]))
       .attr("height", (datum) => y(0) - y(datum[valueKey]))
-      .attr("fill", (datum) =>
-        datum[categoryKey] >= highlightAfter ? afterColor : beforeColor,
-      )
+      .attr("fill", (datum) => (datum[categoryKey] >= highlightAfter ? afterColor : beforeColor))
       .append("title")
       .text(
         (datum) =>
@@ -87,9 +83,7 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       );
 
     const releaseX = x(highlightAfter) - (x.step() - x.bandwidth()) / 2;
-    const releaseMarker = svg
-      .append("g")
-      .attr("pointer-events", "none");
+    const releaseMarker = svg.append("g").attr("pointer-events", "none");
     releaseMarker
       .append("line")
       .attr("x1", releaseX)
@@ -123,17 +117,11 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       caption={
         <>
           <span class="inline-flex items-center gap-1.5">
-            <span
- class="size-2.5 rounded-xs"
-              style={{ backgroundColor: beforeColor }}
-            />
+            <span class="size-2.5 rounded-xs" style={{ backgroundColor: beforeColor }} />
             Before {highlightAfter}
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span
- class="size-2.5 rounded-xs"
-              style={{ backgroundColor: afterColor }}
-            />
+            <span class="size-2.5 rounded-xs" style={{ backgroundColor: afterColor }} />
             From {highlightAfter}
           </span>
         </>
@@ -141,9 +129,7 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       source={source}
     >
       <div ref={plotContainer} class="min-h-[24rem] flex-1">
-        <svg
-          ref={svgRef} class="block h-full w-full"
-        />
+        <svg ref={svgRef} class="block h-full w-full" />
       </div>
     </Chart>
   );

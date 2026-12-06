@@ -4,10 +4,10 @@ Our goal is to illustrate with data the constraints in AI development and guide 
 
 ## Group members (GrizzlyBears)
 
-* Gianluca Bottiglieri
-* Roberto Castellotti
-* Virginia Passalacqua
-* Edoardo Siri
+- Gianluca Bottiglieri
+- Roberto Castellotti
+- Virginia Passalacqua
+- Edoardo Siri
 
 ## Main & supporting questions
 
@@ -64,14 +64,15 @@ A non-technical but somewhat data-savvy audience (18-50y), whose exposure to AI 
 - [Stanford DAM, Memory Prices (DRAM, HBM, NAND flash, hard disks)](https://dam.stanford.edu/memory-prices.html)
 
 ### Miscellaneous
+
 - [Stanford AI Index](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf)
 
 ## Some initial visualization ideas
 
-1.  Some visualization around investments, development (huggingface data, github repos) and reach of AI (total users), to show the magnitude of the phenomenon, such as hyperscalers' CAPEX (MSFT,GOOG,AMZN,META,ORCL, SPCX),  semiconductor industry (ASML, NVDA, AMD, TSMC, MU, KS, SNDK), and indices (KOSPI, TAIEX, NASDAQ Composite, Nikkei 225) and reproducing some of the visualization from chapter 4 of the Stanford AI index.
-2. Maps comparing where critical components are mined/extracted, where AI hardware is made and where it runs: chip production hubs such as the Netherlands (ASML's lithography machines) and Taiwan (TSMC's fabs), and the location and size of AI data centers (Epoch AI).
-3. Energy visualizations, around energy production and consumption, using data from IEA.
-4. Consumer price trends.
+1.  Some visualization around investments, development (huggingface data, github repos) and reach of AI (total users), to show the magnitude of the phenomenon, such as hyperscalers' CAPEX (MSFT,GOOG,AMZN,META,ORCL, SPCX), semiconductor industry (ASML, NVDA, AMD, TSMC, MU, KS, SNDK), and indices (KOSPI, TAIEX, NASDAQ Composite, Nikkei 225) and reproducing some of the visualization from chapter 4 of the Stanford AI index.
+2.  Maps comparing where critical components are mined/extracted, where AI hardware is made and where it runs: chip production hubs such as the Netherlands (ASML's lithography machines) and Taiwan (TSMC's fabs), and the location and size of AI data centers (Epoch AI).
+3.  Energy visualizations, around energy production and consumption, using data from IEA.
+4.  Consumer price trends.
 
 ## Concerns about data availability
 

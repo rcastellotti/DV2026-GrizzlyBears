@@ -28,34 +28,34 @@ export function WaffleLitography({ class: className = "", detailed = false }) {
         <>
           {companies.map((company) => (
             <span key={company.name} class="inline-flex items-center gap-2">
-              <span class="size-3 rounded-sm"
-                style={{ backgroundColor: company.color }}
-              />
+              <span class="size-3 rounded-sm" style={{ backgroundColor: company.color }} />
               <span>{company.name}</span>
-              <strong class="font-bold text-ink">
-                {company.percentage}
-              </strong>
+              <strong class="font-bold text-ink">{company.percentage}</strong>
             </span>
           ))}
         </>
       }
-      source={<> Takashi Yunogami, EE Times Japan, elaboration on Morgan Stanley
-        Securities data (2024),{" "}
-        <a
-          href="https://eetimes.itmedia.co.jp/ee/articles/2508/26/news015_3.html"
-          target="_blank"
-          rel="noreferrer"
-        >
-          article
-        </a>
-        . </>}
+      source={
+        <>
+          {" "}
+          Takashi Yunogami, EE Times Japan, elaboration on Morgan Stanley Securities data (2024),{" "}
+          <a
+            href="https://eetimes.itmedia.co.jp/ee/articles/2508/26/news015_3.html"
+            target="_blank"
+            rel="noreferrer"
+          >
+            article
+          </a>
+          .{" "}
+        </>
+      }
       sourceNote="Each tile represents 1%; values are rounded to whole tiles for display."
     >
-      <div class="grid w-full max-w-md grid-cols-10 gap-1"
-      >
+      <div class="grid w-full max-w-md grid-cols-10 gap-1">
         {tiles.map((tile) => (
           <span
-            key={tile.key} class="aspect-square rounded-[2px]"
+            key={tile.key}
+            class="aspect-square rounded-[2px]"
             style={{ backgroundColor: tile.color }}
           />
         ))}
