@@ -1,4 +1,4 @@
-import { Chart } from "./Chart";
+import { Chart } from "@/components/Chart";
 import { useEffect, useRef, useState } from "preact/hooks";
 import {
   axisBottom,
@@ -8,7 +8,7 @@ import {
   select,
   stack,
 } from "d3";
-import generationMix from "../data/electricity-generation-mix.json";
+import generationMix from "@/data/electricity-generation-mix.json";
 
 const sourceNames = generationMix.sources.map(({ name }) => name);
 const years = generationMix.regions[0].years.map(({ year }) => year);

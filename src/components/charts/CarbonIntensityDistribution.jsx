@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 import { ascending, axisBottom, axisLeft, group, max, quantileSorted, scaleBand, scaleLinear, select } from "d3";
-import dataset from "../data/electricity-carbon-intensity.json";
-import { Chart, ChartHint } from "./Chart";
+import dataset from "@/data/electricity-carbon-intensity.json";
+import { Chart, ChartHint } from "@/components/Chart";
 
 const continents = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
 const colors = ["#a35c36", "#376f93", "#438363", "#815b98", "#9b7428", "#ad5065"];

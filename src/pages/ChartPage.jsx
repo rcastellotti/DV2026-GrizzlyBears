@@ -1,11 +1,11 @@
-import { CapexBarchart } from "../components/CapexBarchart";
-import { CdsSpreads } from "../components/CdsSpreads";
-import { CarbonIntensityDistribution } from "../components/CarbonIntensityDistribution";
-import { TrainingComputeRidgeline } from "../components/TrainingComputeRidgeline";
-import { CriticalMineralsHeatmap } from "../components/CriticalMineralsHeatmap";
-import { ElectricityGenerationMix } from "../components/ElectricityGenerationMix";
-import { ElectricityGenerationTotals } from "../components/ElectricityGenerationTotals";
-import { WaffleLitography } from "../components/WaffleLitography";
+import { CapexBarchart } from "@/components/charts/CapexBarchart";
+import { CdsSpreads } from "@/components/charts/CdsSpreads";
+import { CarbonIntensityDistribution } from "@/components/charts/CarbonIntensityDistribution";
+import { TrainingComputeRidgeline } from "@/components/charts/TrainingComputeRidgeline";
+import { CriticalMineralsHeatmap } from "@/components/charts/CriticalMineralsHeatmap";
+import { ElectricityGenerationMix } from "@/components/charts/ElectricityGenerationMix";
+import { ElectricityGenerationTotals } from "@/components/charts/ElectricityGenerationTotals";
+import { WaffleLitography } from "@/components/charts/WaffleLitography";
 
 const charts = new Map([
   ["ai-training-compute", TrainingComputeRidgeline],

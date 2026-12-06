@@ -1,6 +1,6 @@
-import { CdsSpreads } from "../components/CdsSpreads";
-import { CarbonIntensityDistribution } from "../components/CarbonIntensityDistribution";
-import { TrainingComputeRidgeline } from "../components/TrainingComputeRidgeline";
+import { CdsSpreads } from "@/components/charts/CdsSpreads";
+import { CarbonIntensityDistribution } from "@/components/charts/CarbonIntensityDistribution";
+import { TrainingComputeRidgeline } from "@/components/charts/TrainingComputeRidgeline";
 
 export function AssignmentTwo() {
   return (

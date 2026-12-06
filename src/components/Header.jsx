@@ -1,4 +1,4 @@
-import { SupplyChainFigure } from "./SupplyChainFigure.jsx";
+import { SupplyChainFigure } from "@/components/SupplyChainFigure.jsx";
 
 const basePath = import.meta.env.BASE_URL;
 

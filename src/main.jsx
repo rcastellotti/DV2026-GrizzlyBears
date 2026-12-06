@@ -5,8 +5,8 @@ import { AssignmentOne } from "./pages/AssignmentOne";
 import { AssignmentTwo } from "./pages/AssignmentTwo";
 import { ChartPage } from "./pages/ChartPage";
 import { About } from "./pages/About";
-import { Footer } from "./components/Footer";
-import { Header } from "./components/Header";
+import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
 import "./styles.css";
 
 const basePath = import.meta.env.BASE_URL;

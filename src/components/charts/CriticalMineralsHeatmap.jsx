@@ -1,5 +1,5 @@
-import minerals from "../data/critical-minerals-2025.json";
-import { Chart } from "./Chart";
+import minerals from "@/data/critical-minerals-2025.json";
+import { Chart } from "@/components/Chart";
 
 const stages = [
   { key: "mining", label: "Mining" },

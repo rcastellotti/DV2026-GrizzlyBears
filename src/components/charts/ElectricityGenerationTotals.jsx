@@ -8,8 +8,8 @@ import {
   scaleLinear,
   select,
 } from "d3";
-import { Chart } from "./Chart";
-import regions from "../data/electricity-generation-totals.json";
+import { Chart } from "@/components/Chart";
+import regions from "@/data/electricity-generation-totals.json";
 
 const years = regions[0].years.map(({ year }) => year);
 const formatTwh = format(",.1f");

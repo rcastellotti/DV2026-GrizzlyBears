@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 import { area, axisBottom, extent, max, median, range, scaleLinear, select } from "d3";
-import dataset from "../data/ai-training-compute.json";
-import { Chart, ChartHint } from "./Chart";
+import dataset from "@/data/ai-training-compute.json";
+import { Chart, ChartHint } from "@/components/Chart";
 
 const colors = ["#a35c36", "#9b7428", "#438363", "#376f93", "#586ca0", "#815b98", "#ad5065"];
 const periods = range(dataset.startYear, dataset.endYear + 1, 2).map((year) => {

@@ -3,8 +3,8 @@ import {
   axisBottom, axisLeft, extent, line, max, scaleLinear, scaleOrdinal,
   scaleUtc, schemeTableau10, select, utcFormat, utcParse,
 } from "d3";
-import series from "../data/hyperscaler-cds-1y.json";
-import { Chart, ChartHint } from "./Chart";
+import series from "@/data/hyperscaler-cds-1y.json";
+import { Chart, ChartHint } from "@/components/Chart";
 
 const parseDate = utcParse("%Y-%m-%d");
 const formatDate = utcFormat("%d %b %Y");

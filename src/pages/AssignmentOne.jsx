@@ -1,8 +1,8 @@
-import { CapexBarchart } from "../components/CapexBarchart";
-import { CriticalMineralsHeatmap } from "../components/CriticalMineralsHeatmap";
-import { ElectricityGenerationMix } from "../components/ElectricityGenerationMix";
-import { ElectricityGenerationTotals } from "../components/ElectricityGenerationTotals";
-import { WaffleLitography } from "../components/WaffleLitography";
+import { CapexBarchart } from "@/components/charts/CapexBarchart";
+import { CriticalMineralsHeatmap } from "@/components/charts/CriticalMineralsHeatmap";
+import { ElectricityGenerationMix } from "@/components/charts/ElectricityGenerationMix";
+import { ElectricityGenerationTotals } from "@/components/charts/ElectricityGenerationTotals";
+import { WaffleLitography } from "@/components/charts/WaffleLitography";
 
 const basePath = import.meta.env.BASE_URL;
 

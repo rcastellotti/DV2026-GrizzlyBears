@@ -1,4 +1,4 @@
-import { Chart } from "./Chart";
+import { Chart } from "@/components/Chart";
 
 const companies = [
   { name: "Nikon", percentage: "2.5%", tiles: 3, color: "var(--color-amber)" },

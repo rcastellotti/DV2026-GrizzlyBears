@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 import { axisBottom, axisLeft, max, scaleBand, scaleLinear, select } from "d3";
-import quarterlyCapex from "../data/quarterly-capex.json";
-import { Chart } from "./Chart";
+import quarterlyCapex from "@/data/quarterly-capex.json";
+import { Chart } from "@/components/Chart";
 
 export function CapexBarchart({ class: className = "", detailed = false }) {
   const title =

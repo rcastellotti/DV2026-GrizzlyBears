@@ -1,4 +1,4 @@
-import { DataSource } from "./DataSource";
+import { DataSource } from "@/components/DataSource";
 
 const basePath = import.meta.env.BASE_URL;
 
