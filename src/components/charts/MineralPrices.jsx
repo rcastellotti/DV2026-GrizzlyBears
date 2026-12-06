@@ -59,6 +59,7 @@ const series = dataset.commodities.map(({ id, name, unit }, index) => {
     stroke: color,
   };
   return {
+    id,
     name,
     color,
     marker,
@@ -73,13 +74,23 @@ const series = dataset.commodities.map(({ id, name, unit }, index) => {
   };
 });
 const allPoints = series.flatMap(({ points }) => points);
-const [low, high] = extent(allPoints, ({ indexedPrice }) => indexedPrice);
+const defaultVisibleIds = ["aluminum", "copper", "zinc", "nickel"];
 const height = 340;
 
 export function MineralPrices({ class: className = "", detailed = false }) {
   const plot = useRef(null);
   const viewport = useRef(null);
   const [width, setWidth] = useState(0);
+  const [visibleIds, setVisibleIds] = useState(() => new Set(defaultVisibleIds));
+
+  function toggleSeries(id) {
+    setVisibleIds((previous) => {
+      const next = new Set(previous);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
@@ -93,6 +104,12 @@ export function MineralPrices({ class: className = "", detailed = false }) {
     const left = 62;
     const right = width - 32;
     const bottom = height - 33;
+    const visibleSeries = series.filter(({ id }) => visibleIds.has(id));
+    const visiblePoints = visibleSeries.flatMap(({ points }) => points);
+    const [low, high] = extent(
+      visiblePoints.length ? visiblePoints : allPoints,
+      ({ indexedPrice }) => indexedPrice,
+    );
     const padding = (high - low) * 0.1;
     const x = scaleUtc(dates, [left, right]);
     const y = scaleLinear([low - padding, high + padding], [bottom, 28]).nice(5);
@@ -131,7 +148,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
     svg
       .append("g")
       .selectAll("path")
-      .data(series)
+      .data(visibleSeries)
       .join("path")
       .attr("d", ({ points }) => priceLine(points))
       .attr("fill", "none")
@@ -141,7 +158,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
     const points = svg
       .append("g")
       .selectAll("g")
-      .data(allPoints)
+      .data(visiblePoints)
       .join("g")
       .attr("transform", ({ date, indexedPrice }) => `translate(${x(date)},${y(indexedPrice)})`)
       .attr("tabindex", 0);
@@ -167,7 +184,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
       });
 
     return () => svg.selectAll("*").remove();
-  }, [width]);
+  }, [width, visibleIds]);
 
   return (
     <Chart
@@ -176,7 +193,12 @@ export function MineralPrices({ class: className = "", detailed = false }) {
       detailed={detailed}
       title="Monthly prices for selected metals and minerals"
       description={`Monthly benchmark prices from ${formatMonth(dates[0])} to ${formatMonth(dates[1])}.`}
-      caption={<ChartHint>Hover over or focus a marker to see its price.</ChartHint>}
+      caption={
+        <ChartHint>
+          Select a legend item to show or hide its series. Hover over or focus a marker to see its
+          price.
+        </ChartHint>
+      }
       details={
         <p>
           Each commodity starts at 100 in {formatMonth(dates[0])}. An index of 120 means the price
@@ -206,13 +228,20 @@ export function MineralPrices({ class: className = "", detailed = false }) {
             <svg ref={plot} class="block w-full" height={height} />
           </div>
           <ul class="flex flex-wrap gap-x-4 gap-y-2 text-xs @min-[30rem]:flex-col @min-[30rem]:pt-6">
-            {series.map(({ name, color, marker }) => (
-              <li key={name} class="inline-flex items-center gap-1.5">
-                <svg width="20" height="14" viewBox="-10 -7 20 14">
-                  <path d="M-10 0H10" stroke={color} stroke-width="2" />
-                  <path {...marker} />
-                </svg>
-                {name}
+            {series.map(({ id, name, color, marker }) => (
+              <li key={id}>
+                <button
+                  type="button"
+                  aria-pressed={visibleIds.has(id)}
+                  onClick={() => toggleSeries(id)}
+                  class="inline-flex cursor-pointer items-center gap-1.5 aria-[pressed=false]:opacity-60 aria-[pressed=false]:line-through"
+                >
+                  <svg aria-hidden="true" width="20" height="14" viewBox="-10 -7 20 14">
+                    <path d="M-10 0H10" stroke={color} stroke-width="2" />
+                    <path {...marker} />
+                  </svg>
+                  {name}
+                </button>
               </li>
             ))}
           </ul>
