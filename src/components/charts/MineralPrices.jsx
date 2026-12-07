@@ -24,6 +24,11 @@ const parseMonth = utcParse("%Y-%m");
 const formatMonth = utcFormat("%B %Y");
 const formatTick = utcFormat("%b %y");
 const formatPrice = new Intl.NumberFormat("en-US");
+const formatPriceChange = new Intl.NumberFormat("en-US", {
+  style: "percent",
+  signDisplay: "exceptZero",
+  maximumFractionDigits: 6,
+});
 const pinkSheetEditions = [
   [
     "December 2025",
@@ -120,6 +125,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
       .call(
         axisLeft(y)
           .ticks(5)
+          .tickFormat((index) => formatPriceChange.format((index - 100) / 100))
           .tickSize(left - right)
           .tickPadding(6),
       )
@@ -140,7 +146,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
       .attr("y", 13)
       .attr("fill", "currentColor")
       .attr("font-size", 12)
-      .text(`Price index (${formatMonth(dates[0])} = 100)`);
+      .text(`Price change since ${formatMonth(dates[0])}`);
 
     const priceLine = line()
       .x(({ date }) => x(date))
@@ -201,8 +207,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
       }
       details={
         <p>
-          Each commodity starts at 100 in {formatMonth(dates[0])}. An index of 120 means the price
-          has risen 20%.
+          Each commodity’s price is compared with its price in {formatMonth(dates[0])}.
         </p>
       }
       source={
