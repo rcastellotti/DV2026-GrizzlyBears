@@ -1,0 +1,265 @@
+{
+  "currency": "USD",
+  "commodities": [
+    {
+      "id": "copper",
+      "name": "Copper",
+      "unit": "tonne"
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum",
+      "unit": "tonne"
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc",
+      "unit": "tonne"
+    },
+    {
+      "id": "lead",
+      "name": "Lead",
+      "unit": "tonne"
+    },
+    {
+      "id": "nickel",
+      "name": "Nickel",
+      "unit": "tonne"
+    },
+    {
+      "id": "tin",
+      "name": "Tin",
+      "unit": "tonne"
+    },
+    {
+      "id": "ironOre",
+      "name": "Iron ore",
+      "unit": "dry metric tonne"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "unit": "troy ounce"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "unit": "troy ounce"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "unit": "troy ounce"
+    }
+  ],
+  "observations": [
+    {
+      "month": "2025-09",
+      "pinkSheetEdition": "December 2025",
+      "prices": {
+        "copper": 9984,
+        "aluminum": 2653,
+        "zinc": 2933,
+        "lead": 1955,
+        "nickel": 15106,
+        "tin": 34484,
+        "ironOre": 103.3,
+        "gold": 3668,
+        "silver": 42.8,
+        "platinum": 1435
+      }
+    },
+    {
+      "month": "2025-10",
+      "pinkSheetEdition": "December 2025",
+      "prices": {
+        "copper": 10740,
+        "aluminum": 2793,
+        "zinc": 3152,
+        "lead": 1968,
+        "nickel": 15092,
+        "tin": 36012,
+        "ironOre": 103.5,
+        "gold": 4058,
+        "silver": 49.4,
+        "platinum": 1616
+      }
+    },
+    {
+      "month": "2025-11",
+      "pinkSheetEdition": "February 2026",
+      "prices": {
+        "copper": 10812,
+        "aluminum": 2819,
+        "zinc": 3177,
+        "lead": 1998,
+        "nickel": 14671,
+        "tin": 36963,
+        "ironOre": 102.5,
+        "gold": 4087,
+        "silver": 50.4,
+        "platinum": 1565
+      }
+    },
+    {
+      "month": "2025-12",
+      "pinkSheetEdition": "February 2026",
+      "prices": {
+        "copper": 11785,
+        "aluminum": 2876,
+        "zinc": 3168,
+        "lead": 1940,
+        "nickel": 14884,
+        "tin": 41220,
+        "ironOre": 104.6,
+        "gold": 4309,
+        "silver": 62.3,
+        "platinum": 1893
+      }
+    },
+    {
+      "month": "2026-01",
+      "pinkSheetEdition": "February 2026",
+      "prices": {
+        "copper": 13012,
+        "aluminum": 3142,
+        "zinc": 3213,
+        "lead": 1995,
+        "nickel": 17769,
+        "tin": 49538,
+        "ironOre": 105.5,
+        "gold": 4753,
+        "silver": 92.1,
+        "platinum": 2434
+      }
+    },
+    {
+      "month": "2026-02",
+      "pinkSheetEdition": "March 2026",
+      "prices": {
+        "copper": 12951,
+        "aluminum": 3065,
+        "zinc": 3324,
+        "lead": 1917,
+        "nickel": 17173,
+        "tin": 48694,
+        "ironOre": 98.8,
+        "gold": 5020,
+        "silver": 81.9,
+        "platinum": 2137
+      }
+    },
+    {
+      "month": "2026-03",
+      "pinkSheetEdition": "May 2026",
+      "prices": {
+        "copper": 12529,
+        "aluminum": 3373,
+        "zinc": 3182,
+        "lead": 1878,
+        "nickel": 17076,
+        "tin": 47324,
+        "ironOre": 104.5,
+        "gold": 4856,
+        "silver": 77.9,
+        "platinum": 2046
+      }
+    },
+    {
+      "month": "2026-04",
+      "pinkSheetEdition": "May 2026",
+      "prices": {
+        "copper": 12951,
+        "aluminum": 3600,
+        "zinc": 3364,
+        "lead": 1930,
+        "nickel": 17962,
+        "tin": 48806,
+        "ironOre": 106.1,
+        "gold": 4721,
+        "silver": 75.9,
+        "platinum": 2028
+      }
+    },
+    {
+      "month": "2026-05",
+      "pinkSheetEdition": "July 2026",
+      "prices": {
+        "copper": 13543,
+        "aluminum": 3666,
+        "zinc": 3482,
+        "lead": 1991,
+        "nickel": 18806,
+        "tin": 53563,
+        "ironOre": 108.6,
+        "gold": 4587,
+        "silver": 78.0,
+        "platinum": 1998
+      }
+    },
+    {
+      "month": "2026-06",
+      "pinkSheetEdition": "July 2026",
+      "prices": {
+        "copper": 13552,
+        "aluminum": 3439,
+        "zinc": 3539,
+        "lead": 1946,
+        "nickel": 17588,
+        "tin": 53037,
+        "ironOre": 100.8,
+        "gold": 4228,
+        "silver": 66.7,
+        "platinum": 1726
+      }
+    },
+    {
+      "month": "2026-07",
+      "pinkSheetEdition": "October 2026",
+      "prices": {
+        "copper": 13543,
+        "aluminum": 3161,
+        "zinc": 3599,
+        "lead": 1842,
+        "nickel": 16651,
+        "tin": 52971,
+        "ironOre": 98.2,
+        "gold": 4073,
+        "silver": 58.8,
+        "platinum": 1622
+      }
+    },
+    {
+      "month": "2026-08",
+      "pinkSheetEdition": "October 2026",
+      "prices": {
+        "copper": 14326,
+        "aluminum": 3251,
+        "zinc": 3875,
+        "lead": 1855,
+        "nickel": 16751,
+        "tin": 55385,
+        "ironOre": 96.3,
+        "gold": 4411,
+        "silver": 65.4,
+        "platinum": 1780
+      }
+    },
+    {
+      "month": "2026-09",
+      "pinkSheetEdition": "October 2026",
+      "prices": {
+        "copper": 14474,
+        "aluminum": 3283,
+        "zinc": 4021,
+        "lead": 1873,
+        "nickel": 16324,
+        "tin": 53712,
+        "ironOre": 97.7,
+        "gold": 4319,
+        "silver": 64.6,
+        "platinum": 1784
+      }
+    }
+  ]
+}

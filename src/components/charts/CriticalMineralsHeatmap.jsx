@@ -1,0 +1,87 @@
+import minerals from "@/data/critical-minerals-2025.json";
+import { Chart } from "@/components/Chart";
+
+const stages = [
+  { key: "mining", label: "Mining" },
+  { key: "refining", label: "Refining" },
+];
+
+export function CriticalMineralsHeatmap({ class: className = "", detailed = false }) {
+  return (
+    <Chart
+      detailed={detailed}
+      id="critical-minerals"
+      class={`h-full ${className}`}
+      title="Critical minerals production"
+      description="Leading country or region by share of global production, 2025."
+      captionClass="mx-auto mt-3 w-full max-w-56 text-center"
+      caption={
+        <>
+          <div
+            class="h-2 rounded-xs"
+            style={{
+              background:
+                "linear-gradient(to right in oklab, var(--color-silver), var(--color-amber))",
+            }}
+          />
+          <div class="mt-1 flex justify-between tabular-nums">
+            <span>0%</span>
+            <span>50%</span>
+            <span>100%</span>
+          </div>
+        </>
+      }
+      source={
+        <>
+          {" "}
+          <a href="https://www.iea.org/reports/global-critical-minerals-outlook-2026">
+            IEA – Global Critical Minerals Outlook 2026
+          </a>{" "}
+        </>
+      }
+      sourceNote="Approximate shares read from pages 31–32. Mining covers natural graphite, refining covers battery-grade graphite, and rare earths refer to those used in magnets."
+    >
+      <table class="mx-auto w-[min(100%,calc(66.667%+7rem))] table-fixed border-separate border-spacing-1 text-xs">
+        <thead>
+          <tr>
+            <th scope="col" class="w-[min(28%,7rem)] px-1 pb-1 text-center">
+              Mineral
+            </th>
+            {stages.map(({ key, label }) => (
+              <th key={key} scope="col" class="pb-1">
+                {label}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {minerals.map(({ mineral, ...production }) => (
+            <tr key={mineral}>
+              <th scope="row" class="px-1 text-center font-bold">
+                {mineral}
+              </th>
+              {stages.map(({ key }) => {
+                const { region, share } = production[key];
+                return (
+                  <td
+                    key={key}
+                    class="rounded-xs px-1 py-1.5 text-center"
+                    style={{
+                      backgroundColor: `color-mix(in oklab, var(--color-amber) ${share}%, var(--color-silver))`,
+                      color: "var(--color-ink)",
+                    }}
+                  >
+                    <span class={region === "China" ? "block font-bold underline" : "block"}>
+                      {region}
+                    </span>
+                    <strong class="tabular-nums">≈{share}%</strong>
+                  </td>
+                );
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </Chart>
+  );
+}

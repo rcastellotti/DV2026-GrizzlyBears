@@ -1,14 +1,11 @@
-import { DataSource } from "./DataSource";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { axisBottom, axisLeft, max, scaleBand, scaleLinear, select } from "d3";
-import quarterlyCapex from "../data/quarterly-capex.json";
-import { Chart } from "./Chart";
+import quarterlyCapex from "@/data/quarterly-capex.json";
+import { Chart } from "@/components/Chart";
 
-export function CapexBarchart({ class: className = "", explainer }) {
-  const title =
-    "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
-  const description =
-    "Combined quarterly capital expenditure, 2016–2026 (USD billions).";
+export function CapexBarchart({ class: className = "", detailed = false }) {
+  const title = "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
+  const description = "Combined quarterly capital expenditure, 2016–2026 (USD billions).";
   const takeaway = "Quarterly cash spending accelerated after 2023.";
   const source = "SEC EDGAR Company Facts and Amazon’s 2017 Q2 10-Q";
   const categoryKey = "quarter";
@@ -78,9 +75,7 @@ export function CapexBarchart({ class: className = "", explainer }) {
       .attr("width", x.bandwidth())
       .attr("y", (datum) => y(datum[valueKey]))
       .attr("height", (datum) => y(0) - y(datum[valueKey]))
-      .attr("fill", (datum) =>
-        datum[categoryKey] >= highlightAfter ? afterColor : beforeColor,
-      )
+      .attr("fill", (datum) => (datum[categoryKey] >= highlightAfter ? afterColor : beforeColor))
       .append("title")
       .text(
         (datum) =>
@@ -88,9 +83,7 @@ export function CapexBarchart({ class: className = "", explainer }) {
       );
 
     const releaseX = x(highlightAfter) - (x.step() - x.bandwidth()) / 2;
-    const releaseMarker = svg
-      .append("g")
-      .attr("pointer-events", "none");
+    const releaseMarker = svg.append("g").attr("pointer-events", "none");
     releaseMarker
       .append("line")
       .attr("x1", releaseX)
@@ -113,42 +106,31 @@ export function CapexBarchart({ class: className = "", explainer }) {
   }, [size]);
 
   return (
-    <Chart explainer={explainer} id="capital-spending" title="Capital spending" class={`flex h-full min-w-0 flex-col overflow-hidden ${className}`}>
-      <header class="px-4 pt-4 sm:px-6 sm:pt-6">
-        <h3 class=" text-base font-bold">{title}</h3>
-        <p class="mt-1 text-xs text-ink-soft">{description}</p>
-      </header>
-
-      <figure class="flex min-h-0 flex-1 flex-col px-3 pb-4 sm:px-5">
-        <div ref={plotContainer} class="min-h-[24rem] flex-1">
-          <svg
-            ref={svgRef}
-            class="block h-full w-full"
-            role="img"
-            aria-label={`${title}. ${description} ${takeaway}`}
-          />
-        </div>
-        <figcaption class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-ink-soft">
+    <Chart
+      detailed={detailed}
+      id="capital-spending"
+      class={`h-full ${className}`}
+      title={title}
+      description={description}
+      details={<p>{takeaway}</p>}
+      captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
+      caption={
+        <>
           <span class="inline-flex items-center gap-1.5">
-            <span
-              aria-hidden="true"
-              class="size-2.5 rounded-xs"
-              style={{ backgroundColor: beforeColor }}
-            />
+            <span class="size-2.5 rounded-xs" style={{ backgroundColor: beforeColor }} />
             Before {highlightAfter}
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span
-              aria-hidden="true"
-              class="size-2.5 rounded-xs"
-              style={{ backgroundColor: afterColor }}
-            />
+            <span class="size-2.5 rounded-xs" style={{ backgroundColor: afterColor }} />
             From {highlightAfter}
           </span>
-        </figcaption>
-      </figure>
-
-      <DataSource>{source}</DataSource>
+        </>
+      }
+      source={source}
+    >
+      <div ref={plotContainer} class="min-h-[24rem] flex-1">
+        <svg ref={svgRef} class="block h-full w-full" />
+      </div>
     </Chart>
   );
 }

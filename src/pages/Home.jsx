@@ -2,7 +2,7 @@ const basePath = import.meta.env.BASE_URL;
 
 export function Home() {
   return (
-    <section class="page-pad relative isolate flex flex-1 flex-col py-4">
+    <section class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] relative isolate flex flex-1 flex-col py-4">
       <div class="flex justify-end">
         <div class="text-right text-xs text-ink-soft">
           <p class="text-ink-faint">a project by:</p>
@@ -22,24 +22,21 @@ export function Home() {
         </h1>
 
         <p class="mt-5 max-w-2xl text-sm leading-relaxed text-justify text-ink-soft">
-          What makes the AI boom possible, and what could slow it down? We use
-          data and visualizations to explore where the AI supply chain depends
-          on specialized equipment, critical minerals, and electricity.
+          What makes the AI boom possible, and what could slow it down? We use data and
+          visualizations to explore where the AI supply chain depends on specialized equipment,
+          critical minerals, and electricity.
         </p>
 
         <div class="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
           <a
-            class="inline-block px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-graphite"
+            class="inline-block border border-ink bg-ink px-4 py-2 tracking-[0.04em] text-paper uppercase hover:bg-blue hover:text-ink text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-graphite"
             href={`${basePath}assignment1/`}
           >
             Open the notebook
           </a>
           <p class="text-xs text-ink-faint">
             or{" "}
-            <a
-              class="text-ink-soft underline underline-offset-2 hover:no-underline"
-              href={`${basePath}about/`}
-            >
+            <a class="text-ink-soft" href={`${basePath}about/`}>
               learn about the project
             </a>
           </p>
