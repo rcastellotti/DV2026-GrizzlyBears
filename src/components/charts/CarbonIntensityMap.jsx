@@ -61,7 +61,15 @@ export function CarbonIntensityMap({ class: className = "", detailed = false }) 
       detailed={detailed}
       class={className}
       title="Where does electricity emit the most carbon?"
-      description={`Carbon intensity of electricity generation in ${dataset.year}, in grams of CO₂ equivalent per kilowatt-hour. ${drawn} of the ${dataset.countries.length} countries and economies in the dataset are large enough to appear at this resolution.`}
+      description={
+        <>
+          Carbon intensity of electricity generation in {dataset.year}, in grams of CO₂ equivalent
+          per kilowatt-hour.
+          <br />
+          {drawn} of the {dataset.countries.length} countries and economies in the dataset are large
+          enough to appear at this resolution.
+        </>
+      }
       details={
         <>
           <p>
