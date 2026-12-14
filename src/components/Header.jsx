@@ -19,6 +19,9 @@ export function Header() {
           <a class="font-bold text-ink" href={`${basePath}assignment2/`}>
             Assignment 2
           </a>
+          <a class="font-bold text-ink" href={`${basePath}assignment3/`}>
+            Assignment 3
+          </a>
         </div>
       </div>
     </nav>
