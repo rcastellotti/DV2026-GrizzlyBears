@@ -179,9 +179,9 @@ export function CarbonIntensityMap({ class: className = "", detailed = false }) 
           <div
             class="pointer-events-none absolute z-10 border border-ink bg-paper px-2 py-1 text-xs whitespace-nowrap"
             style={{
-              top: Math.max(0, hover.y - 44),
-              left: tooltipOnLeft ? undefined : hover.x + 12,
-              right: tooltipOnLeft ? hover.box.width - hover.x + 12 : undefined,
+              top: `${Math.max(0, hover.y - 44)}px`,
+              left: tooltipOnLeft ? undefined : `${hover.x + 12}px`,
+              right: tooltipOnLeft ? `${hover.box.width - hover.x + 12}px` : undefined,
             }}
           >
             <p class="font-bold">{hovered.record?.country ?? hovered.name}</p>
