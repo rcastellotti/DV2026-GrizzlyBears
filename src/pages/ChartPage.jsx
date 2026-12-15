@@ -1,5 +1,6 @@
 import { CapexBarchart } from "@/components/charts/CapexBarchart";
 import { CdsSpreads } from "@/components/charts/CdsSpreads";
+import { CarbonIntensityMap } from "@/components/charts/CarbonIntensityMap";
 import { CarbonIntensityDistribution } from "@/components/charts/CarbonIntensityDistribution";
 import { TrainingComputeRidgeline } from "@/components/charts/TrainingComputeRidgeline";
 import { CriticalMineralsHeatmap } from "@/components/charts/CriticalMineralsHeatmap";
@@ -11,6 +12,7 @@ import { MineralPrices } from "@/components/charts/MineralPrices";
 const charts = new Map([
   ["ai-training-compute", TrainingComputeRidgeline],
   ["electricity-carbon-intensity", CarbonIntensityDistribution],
+  ["electricity-carbon-map", CarbonIntensityMap],
   ["cds-spreads", CdsSpreads],
   ["capital-spending", CapexBarchart],
   ["critical-minerals", CriticalMineralsHeatmap],
