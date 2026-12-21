@@ -7,7 +7,6 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
   const title = "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
   const description = "Combined quarterly capital expenditure, 2016–2026 (USD billions).";
   const takeaway = "Quarterly cash spending accelerated after 2023.";
-  const source = "SEC EDGAR Company Facts and Amazon’s 2017 Q2 10-Q";
   const categoryKey = "quarter";
   const valueKey = "totalUsdBillions";
   const valuePrefix = "$";
@@ -126,7 +125,27 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
           </span>
         </>
       }
-      source={source}
+      source={
+        <>
+          <a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces">
+            SEC EDGAR Company Facts
+          </a>
+          {" · "}
+          <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872417000100/amzn-20170630x10q.htm">
+            Amazon 2017 Q2 10-Q
+          </a>
+        </>
+      }
+      sourceNote={
+        <>
+          Extracted by{" "}
+          <a href={`${__REPO__}/blob/HEAD/extractors/capexes.py`}>
+            <code>extractors/capexes.py</code>
+          </a>
+          . Cash paid for property and equipment, grouped by calendar quarter; totals are shown only
+          when all five companies have reported.
+        </>
+      }
     >
       <div ref={plotContainer} class="min-h-[24rem] flex-1">
         <svg ref={svgRef} class="block h-full w-full" />

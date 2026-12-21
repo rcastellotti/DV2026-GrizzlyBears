@@ -1,31 +1,289 @@
 {
-  "note": "Illustrative placeholder data — replace with sourced figures.",
-  "title": "Hyperscaler bond issuance",
+  "title": "Hyperscalers turn to bond markets",
   "unit": "USD billions",
-  "series": [
+  "startQuarter": "2021Q1",
+  "endQuarter": "2026Q3",
+  "companies": [
     {
-      "year": "2021",
-      "amountUsdBillions": 6
+      "id": "Alphabet",
+      "name": "Alphabet",
+      "color": "var(--color-blue)"
     },
     {
-      "year": "2022",
-      "amountUsdBillions": 12
+      "id": "Amazon",
+      "name": "Amazon",
+      "color": "var(--color-amber)"
     },
     {
-      "year": "2023",
-      "amountUsdBillions": 24
+      "id": "Meta",
+      "name": "Meta",
+      "color": "#70548c"
     },
     {
-      "year": "2024",
-      "amountUsdBillions": 47
+      "id": "Microsoft",
+      "name": "Microsoft",
+      "color": "var(--color-phosphor)"
     },
     {
-      "year": "2025",
-      "amountUsdBillions": 98
-    },
-    {
-      "year": "2026",
-      "amountUsdBillions": 156
+      "id": "Oracle",
+      "name": "Oracle",
+      "color": "var(--color-oxide)"
     }
-  ]
+  ],
+  "quarters": [
+    {
+      "quarter": "2021Q1",
+      "values": {
+        "Alphabet": 0.9,
+        "Amazon": 0.111,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 1.011
+    },
+    {
+      "quarter": "2021Q2",
+      "values": {
+        "Alphabet": 6.699,
+        "Amazon": 18.516,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 25.215
+    },
+    {
+      "quarter": "2021Q3",
+      "values": {
+        "Alphabet": 6.35,
+        "Amazon": 0.176,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 6.526
+    },
+    {
+      "quarter": "2021Q4",
+      "values": {
+        "Alphabet": 6.25,
+        "Amazon": 0.2,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 6.45
+    },
+    {
+      "quarter": "2022Q1",
+      "values": {
+        "Alphabet": 16.422,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 16.422
+    },
+    {
+      "quarter": "2022Q2",
+      "values": {
+        "Alphabet": 12.806,
+        "Amazon": 12.824,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 25.63
+    },
+    {
+      "quarter": "2022Q3",
+      "values": {
+        "Alphabet": 15.094,
+        "Amazon": 0.107,
+        "Meta": 9.921,
+        "Microsoft": 0.0,
+        "Oracle": 20.046
+      },
+      "totalUsdBillions": 45.168
+    },
+    {
+      "quarter": "2022Q4",
+      "values": {
+        "Alphabet": 8.55,
+        "Amazon": 8.235,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 8.234
+      },
+      "totalUsdBillions": 25.019
+    },
+    {
+      "quarter": "2023Q1",
+      "values": {
+        "Alphabet": 6.927,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 5.214
+      },
+      "totalUsdBillions": 12.141
+    },
+    {
+      "quarter": "2023Q2",
+      "values": {
+        "Alphabet": 1.123,
+        "Amazon": 0.0,
+        "Meta": 8.455,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 9.578
+    },
+    {
+      "quarter": "2023Q3",
+      "values": {
+        "Alphabet": 1.248,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 7.073,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 8.321
+    },
+    {
+      "quarter": "2023Q4",
+      "values": {
+        "Alphabet": 1.492,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 10.773,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 12.265
+    },
+    {
+      "quarter": "2024Q1",
+      "values": {
+        "Alphabet": 1.982,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 6.352,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 8.334
+    },
+    {
+      "quarter": "2024Q2",
+      "values": {
+        "Alphabet": 2.893,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 0.197,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 3.09
+    },
+    {
+      "quarter": "2024Q3",
+      "values": {
+        "Alphabet": 3.819,
+        "Amazon": 0.0,
+        "Meta": 10.432,
+        "Microsoft": 0.0,
+        "Oracle": 5.627
+      },
+      "totalUsdBillions": 19.878
+    },
+    {
+      "quarter": "2024Q4",
+      "values": {
+        "Alphabet": 4.895,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 11.837
+      },
+      "totalUsdBillions": 16.732
+    },
+    {
+      "quarter": "2025Q1",
+      "values": {
+        "Alphabet": 4.532,
+        "Amazon": 0.746,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 7.711
+      },
+      "totalUsdBillions": 12.989
+    },
+    {
+      "quarter": "2025Q2",
+      "values": {
+        "Alphabet": 26.846,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 26.846
+    },
+    {
+      "quarter": "2025Q3",
+      "values": {
+        "Alphabet": 6.624,
+        "Amazon": 0.0,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 6.624
+    },
+    {
+      "quarter": "2025Q4",
+      "values": {
+        "Alphabet": 26.562,
+        "Amazon": 14.927,
+        "Meta": 29.906,
+        "Microsoft": 0.0,
+        "Oracle": 17.88
+      },
+      "totalUsdBillions": 89.275
+    },
+    {
+      "quarter": "2026Q1",
+      "values": {
+        "Alphabet": 31.379,
+        "Amazon": 53.441,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 26.664
+      },
+      "totalUsdBillions": 111.484
+    },
+    {
+      "quarter": "2026Q2",
+      "values": {
+        "Alphabet": 24.847,
+        "Amazon": 13.557,
+        "Meta": 24.91,
+        "Microsoft": 0.0,
+        "Oracle": 1.549
+      },
+      "totalUsdBillions": 64.863
+    },
+    {
+      "quarter": "2026Q3",
+      "values": {
+        "Alphabet": 28.996,
+        "Amazon": 48.102,
+        "Meta": 0.0,
+        "Microsoft": 0.0,
+        "Oracle": 0.0
+      },
+      "totalUsdBillions": 77.098
+    }
+  ],
+  "note": "Gross debt issuance from SEC 10-Q and 10-K filings (XBRL Company Facts), grouped by the calendar quarter containing each period end. Companies report debt proceeds under different XBRL tags, selected in priority order. Missing quarters are treated as zero."
 }

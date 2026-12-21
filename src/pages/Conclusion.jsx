@@ -1,5 +1,6 @@
 import { CvesByYear } from "@/components/charts/CvesByYear";
 import { CdsSpreads } from "@/components/charts/CdsSpreads";
+import { TechSp500Share } from "@/components/charts/TechSp500Share";
 import { ConsumerPrices } from "@/components/charts/ConsumerPrices";
 import { Chapter, Topic } from "@/components/Chapter";
 
@@ -27,6 +28,14 @@ export function Conclusion() {
           debt behind the boom.
         </p>
         <CdsSpreads class="w-full" />
+      </Topic>
+
+      <Topic title="Concentration in the S&P 500">
+        <p class="text-sm leading-relaxed text-ink-soft">
+          The boom has also changed the composition of the US stock market. Technology companies now
+          account for a larger share of the S&P 500 than they did before ChatGPT.
+        </p>
+        <TechSp500Share class="w-full" />
       </Topic>
 
       <Topic title="Impact on consumer prices">

@@ -86,14 +86,26 @@ export function About() {
         <p>
           We used <a href="https://api-docs.deepseek.com/news/news261017/">Deepseek v4.1-flash</a>{" "}
           via an <a href="https://opencode.ai/console/go">OpenCode Go</a> subscription, to help with
-          styling, elaborate data extraction scripts, extract data from PDFs,  create d3.js chart components and to help spot
-          typos and mistakes, all content has been reviewed by us and copy was entirely written by
-          us.
+          styling, elaborate data extraction scripts, extract data from PDFs, create d3.js chart
+          components and to help spot typos and mistakes, all content has been reviewed by us and
+          copy was entirely written by us.
         </p>
         <section class="space-y-2 [&_a]:text-ink-soft">
           <h2 class="text-base font-bold text-ink">Technical details</h2>
           <p>
-            The data extractors are included in the{" "}
+            The data extractors live in the{" "}
+            <ExternalLink href={`${__REPO__}/tree/HEAD/extractors`}>
+              <code>extractors</code>
+            </ExternalLink>{" "}
+            folder (for example{" "}
+            <ExternalLink href={`${__REPO__}/blob/HEAD/extractors/capexes.py`}>
+              <code>capexes.py</code>
+            </ExternalLink>{" "}
+            for quarterly capex and{" "}
+            <ExternalLink href={`${__REPO__}/blob/HEAD/extractors/bond_issuance.py`}>
+              <code>bond_issuance.py</code>
+            </ExternalLink>{" "}
+            for bond issuance) and in the{" "}
             <ExternalLink href={`${__REPO__}/blob/HEAD/main.ipynb`}>
               <code>main.ipynb</code> notebook
             </ExternalLink>
