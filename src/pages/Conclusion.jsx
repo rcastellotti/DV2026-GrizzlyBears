@@ -3,6 +3,8 @@ import { CdsSpreads } from "@/components/charts/CdsSpreads";
 import { ConsumerPrices } from "@/components/charts/ConsumerPrices";
 import { Chapter, Topic } from "@/components/Chapter";
 
+const basePath = import.meta.env.BASE_URL;
+
 export function Conclusion() {
   return (
     <Chapter
@@ -65,6 +67,11 @@ export function Conclusion() {
           .
         </figcaption>
       </figure>
+
+      <p class="text-sm leading-relaxed text-ink-soft">
+        Still hungry for more?{" "}
+        <a href={`${basePath}about/`}>Here is more about the project</a>.
+      </p>
     </Chapter>
   );
 }

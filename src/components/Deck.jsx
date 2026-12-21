@@ -3,6 +3,7 @@ import { deckSlides } from "@/deck";
 
 const WIDTH = 1280;
 const HEIGHT = 720;
+const basePath = import.meta.env.BASE_URL;
 const NEXT_KEYS = new Set(["ArrowRight", "ArrowDown", " ", "PageDown"]);
 const PREVIOUS_KEYS = new Set(["ArrowLeft", "ArrowUp", "PageUp"]);
 const TOTAL = deckSlides.length;
@@ -98,6 +99,32 @@ function SectionSlide({ slide }) {
   );
 }
 
+function MemorialSlide({ slide }) {
+  return (
+    <div class="deck-memorial-slide">
+      <figure class="deck-memorial-figure">
+        <img class="deck-memorial-image" src={slide.image} alt={slide.alt} />
+        <figcaption class="deck-memorial-caption">
+          {slide.caption}
+          {slide.links.map((part, index) =>
+            part.href ? (
+              <a key={index} href={part.href} target="_blank" rel="noopener noreferrer">
+                {part.text}
+              </a>
+            ) : (
+              <span key={index}>{part.text}</span>
+            ),
+          )}
+        </figcaption>
+      </figure>
+      <p class="deck-memorial-more">
+        Still hungry for more?{" "}
+        <a href={`${basePath}about/`}>Here is more about the project</a>.
+      </p>
+    </div>
+  );
+}
+
 function FigureSlide({ slide }) {
   const Chart = slide.chart;
   const fitRef = useRef(null);
@@ -176,6 +203,8 @@ function Slide({ slide }) {
       return <SectionSlide slide={slide} />;
     case "figure":
       return <FigureSlide slide={slide} />;
+    case "memorial":
+      return <MemorialSlide slide={slide} />;
     default:
       return null;
   }

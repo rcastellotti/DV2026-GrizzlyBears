@@ -171,4 +171,25 @@ export const deckSlides = [
       chart: chart.Component,
     })),
   ]),
+  {
+    kind: "memorial",
+    eyebrow: "In loving memory",
+    image:
+      "https://static.wixstatic.com/media/272e08_41a912588242430fb0befaa09a353fef~mv2.jpeg/v1/fill/w_650,h_366,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/272e08_41a912588242430fb0befaa09a353fef~mv2.jpeg",
+    alt: "In loving memory of Warren Buffett",
+    caption:
+      "In loving memory of Warren Buffett, who passed away while we were still trying to understand the financials, and who reminded the world that ",
+    links: [
+      {
+        text: "price is what you pay and value is what you get",
+        href: "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+      },
+      { text: ", and that " },
+      {
+        text: "derivatives are financial weapons of mass destruction",
+        href: "https://www.berkshirehathaway.com/letters/2002pdf.pdf",
+      },
+      { text: "." },
+    ],
+  },
 ];
