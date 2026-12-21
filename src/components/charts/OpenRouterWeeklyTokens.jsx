@@ -1,16 +1,8 @@
 import { useEffect, useRef, useState } from "preact/hooks";
-import {
-  axisBottom,
-  axisLeft,
-  line,
-  max,
-  scaleLinear,
-  select,
-  utcFormat,
-  utcParse,
-} from "d3";
+import { axisBottom, axisLeft, line, max, scaleLinear, select, utcFormat, utcParse } from "d3";
 import { Chart } from "@/components/Chart";
 import dataset from "@/data/openrouter-weekly-tokens.json";
+import { pointTooltip } from "./pointTooltip";
 
 const parseDate = utcParse("%Y-%m-%d");
 const formatMonth = utcFormat("%b");
@@ -22,7 +14,10 @@ const series = dataset.series.map((item) => ({
 }));
 const currentPoints = series.at(-1).points;
 const monthTicks = currentPoints
-  .filter((point, index) => index === 0 || point.date.getUTCMonth() !== currentPoints[index - 1].date.getUTCMonth())
+  .filter(
+    (point, index) =>
+      index === 0 || point.date.getUTCMonth() !== currentPoints[index - 1].date.getUTCMonth(),
+  )
   .map((point) => point.week);
 const maxWeek = max(series, (item) => max(item.points, (point) => point.week));
 
@@ -34,6 +29,7 @@ function formatTokens(value) {
 
 export function OpenRouterWeeklyTokens({ class: className = "", detailed = false }) {
   const plot = useRef(null);
+  const viewport = useRef(null);
   const [width, setWidth] = useState(0);
 
   useEffect(() => {
@@ -52,8 +48,10 @@ export function OpenRouterWeeklyTokens({ class: className = "", detailed = false
     const top = 14;
     const baseline = height - 34;
     const x = scaleLinear([0, maxWeek], [left, right]);
-    const y = scaleLinear([0, max(series, (item) => max(item.points, (point) => point.value))], [baseline, top])
-      .nice(5);
+    const y = scaleLinear(
+      [0, max(series, (item) => max(item.points, (point) => point.value))],
+      [baseline, top],
+    ).nice(5);
 
     svg.attr("viewBox", `0 0 ${width} ${height}`);
     svg
@@ -77,13 +75,6 @@ export function OpenRouterWeeklyTokens({ class: className = "", detailed = false
           .tickSizeOuter(0),
       )
       .call((axis) => axis.selectAll(".tick text").attr("font-size", 10));
-    svg
-      .append("text")
-      .attr("x", left)
-      .attr("y", 11)
-      .attr("font-size", 11)
-      .attr("fill", "var(--color-ink-soft)")
-      .text("Tokens per week");
 
     const drawLine = line()
       .x((point) => x(point.week))
@@ -99,21 +90,48 @@ export function OpenRouterWeeklyTokens({ class: className = "", detailed = false
         .attr("stroke", color)
         .attr("stroke-width", index === series.length - 1 ? 2.2 : 1.5)
         .attr("stroke-opacity", index === series.length - 1 ? 1 : 0.75);
-      svg
-        .append("g")
-        .attr("fill", color)
-        .selectAll("circle")
-        .data(item.points)
-        .join("circle")
-        .attr("cx", (point) => x(point.week))
-        .attr("cy", (point) => y(point.value))
-        .attr("r", 2)
-        .attr("fill-opacity", index === series.length - 1 ? 0.55 : 0.3)
-        .append("title")
-        .text(
-          (point) => `${item.name} · week of ${formatDate(point.date)} · ${formatTokens(point.value)} tokens`,
-        );
     });
+
+    const points = svg
+      .append("g")
+      .selectAll("g")
+      .data(
+        series.flatMap((item, index) =>
+          item.points.map((point) => ({
+            ...point,
+            name: item.name,
+            color: colors[index] ?? colors.at(-1),
+            current: index === series.length - 1,
+          })),
+        ),
+      )
+      .join("g")
+      .attr("transform", (point) => `translate(${x(point.week)},${y(point.value)})`)
+      .attr("tabindex", 0);
+    points
+      .append("circle")
+      .attr("r", 2)
+      .attr("fill", (point) => point.color)
+      .attr("fill-opacity", (point) => (point.current ? 0.55 : 0.3))
+      .attr("pointer-events", "none");
+    points.append("circle").attr("r", 8).attr("fill", "transparent");
+
+    const tooltip = pointTooltip(svg, viewport.current, height);
+    points
+      .on("pointerenter focus", function (_, point) {
+        select(this).select("circle").attr("r", 3.5).attr("fill-opacity", 1);
+        tooltip.show(x(point.week), y(point.value), [
+          `${point.name} · week of ${formatDate(point.date)}`,
+          `${formatTokens(point.value)} tokens`,
+        ]);
+      })
+      .on("pointerleave blur", function (_, point) {
+        select(this)
+          .select("circle")
+          .attr("r", 2)
+          .attr("fill-opacity", point.current ? 0.55 : 0.3);
+        tooltip.hide();
+      });
 
     return () => svg.selectAll("*").remove();
   }, [width]);
@@ -123,8 +141,8 @@ export function OpenRouterWeeklyTokens({ class: className = "", detailed = false
       detailed={detailed}
       id="openrouter-tokens-weekly"
       class={`h-full ${className}`}
-      title="Tokens per week"
-      description="Weekly tokens processed on OpenRouter: Dec 2025–Nov 2026 compared with Dec 2024–Nov 2025."
+      title="OpenRouter — Tokens per Week"
+      description="Weekly tokens processed on OpenRouter: Dec 2025 – Nov 2026 compared with Dec 2024 – Nov 2025."
       details={
         <>
           <p>
@@ -161,7 +179,9 @@ export function OpenRouterWeeklyTokens({ class: className = "", detailed = false
       }
       sourceNote={dataset.note}
     >
-      <svg ref={plot} class="block w-full" height="300" />
+      <div ref={viewport} class="min-w-0">
+        <svg ref={plot} class="block w-full" height="300" />
+      </div>
     </Chart>
   );
 }

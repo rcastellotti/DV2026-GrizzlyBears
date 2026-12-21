@@ -1,16 +1,29 @@
 {
-  "note": "Illustrative placeholder data — replace with the local OpenRouter export.",
-  "title": "Token share by provider on OpenRouter",
+  "note": "Monthly token usage by model, Jan–Dec 2026. Each month is normalised to 100%; top 10 providers shown individually, with all remaining providers grouped as Other. Data obtained via the OpenRouter Data API (rankings-daily endpoint).",
+  "citation": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-21T11:28:11.320Z.",
+  "license": "CC BY 4.0",
+  "meta": {
+    "as_of": "2026-12-21T11:28:11.320Z",
+    "version": "v1",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-20"
+  },
+  "title": "OpenRouter — Monthly Token Usage Share",
   "providers": [
     {
-      "id": "anthropic",
-      "name": "Anthropic",
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "color": "var(--color-amber)"
+    },
+    {
+      "id": "tencent",
+      "name": "Tencent",
       "color": "var(--color-oxide)"
     },
     {
-      "id": "google",
-      "name": "Google",
-      "color": "var(--color-blue)"
+      "id": "z-ai",
+      "name": "Z.AI",
+      "color": "var(--color-olive)"
     },
     {
       "id": "openai",
@@ -18,14 +31,34 @@
       "color": "var(--color-phosphor)"
     },
     {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "color": "var(--color-amber)"
+      "id": "anthropic",
+      "name": "Anthropic",
+      "color": "#70548c"
     },
     {
-      "id": "xai",
-      "name": "xAI",
-      "color": "var(--color-olive)"
+      "id": "google",
+      "name": "Google",
+      "color": "var(--color-blue)"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "color": "var(--color-beige)"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "color": "var(--color-graphite)"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "color": "#9c755f"
+    },
+    {
+      "id": "moonshotai",
+      "name": "Moonshot AI",
+      "color": "var(--color-steel)"
     },
     {
       "id": "other",
@@ -37,133 +70,193 @@
     {
       "month": "Jan 2026",
       "shares": {
-        "anthropic": 34,
-        "google": 24,
-        "openai": 18,
-        "deepseek": 12,
-        "xai": 6,
-        "other": 6
+        "deepseek": 8.05,
+        "tencent": 0.0,
+        "z-ai": 2.54,
+        "openai": 11.02,
+        "anthropic": 16.76,
+        "google": 23.69,
+        "xiaomi": 5.53,
+        "nvidia": 0.0,
+        "minimax": 2.24,
+        "moonshotai": 1.33,
+        "other": 28.84
       }
     },
     {
       "month": "Feb 2026",
       "shares": {
-        "anthropic": 33,
-        "google": 25,
-        "openai": 17,
-        "deepseek": 13,
-        "xai": 6,
-        "other": 6
+        "deepseek": 7.06,
+        "tencent": 0.0,
+        "z-ai": 5.68,
+        "openai": 10.02,
+        "anthropic": 13.8,
+        "google": 18.07,
+        "xiaomi": 0.52,
+        "nvidia": 0.0,
+        "minimax": 13.42,
+        "moonshotai": 8.31,
+        "other": 23.12
       }
     },
     {
       "month": "Mar 2026",
       "shares": {
-        "anthropic": 32,
-        "google": 25,
-        "openai": 18,
-        "deepseek": 12,
-        "xai": 7,
-        "other": 6
+        "deepseek": 6.35,
+        "tencent": 0.0,
+        "z-ai": 4.84,
+        "openai": 8.61,
+        "anthropic": 13.76,
+        "google": 14.73,
+        "xiaomi": 10.45,
+        "nvidia": 1.75,
+        "minimax": 10.16,
+        "moonshotai": 3.17,
+        "other": 26.18
       }
     },
     {
       "month": "Apr 2026",
       "shares": {
-        "anthropic": 31,
-        "google": 26,
-        "openai": 18,
-        "deepseek": 12,
-        "xai": 7,
-        "other": 6
+        "deepseek": 5.91,
+        "tencent": 1.89,
+        "z-ai": 4.53,
+        "openai": 8.21,
+        "anthropic": 14.18,
+        "google": 14.21,
+        "xiaomi": 5.09,
+        "nvidia": 2.6,
+        "minimax": 8.04,
+        "moonshotai": 4.7,
+        "other": 30.64
       }
     },
     {
       "month": "May 2026",
       "shares": {
-        "anthropic": 30,
-        "google": 27,
-        "openai": 17,
-        "deepseek": 13,
-        "xai": 7,
-        "other": 6
+        "deepseek": 15.13,
+        "tencent": 11.25,
+        "z-ai": 2.7,
+        "openai": 7.36,
+        "anthropic": 15.05,
+        "google": 13.04,
+        "xiaomi": 2.94,
+        "nvidia": 2.16,
+        "minimax": 3.08,
+        "moonshotai": 4.54,
+        "other": 22.75
       }
     },
     {
       "month": "Jun 2026",
       "shares": {
-        "anthropic": 30,
-        "google": 27,
-        "openai": 17,
-        "deepseek": 12,
-        "xai": 8,
-        "other": 6
+        "deepseek": 17.11,
+        "tencent": 8.1,
+        "z-ai": 3.68,
+        "openai": 6.15,
+        "anthropic": 13.96,
+        "google": 9.13,
+        "xiaomi": 9.44,
+        "nvidia": 2.38,
+        "minimax": 9.03,
+        "moonshotai": 1.61,
+        "other": 19.41
       }
     },
     {
       "month": "Jul 2026",
       "shares": {
-        "anthropic": 29,
-        "google": 28,
-        "openai": 16,
-        "deepseek": 13,
-        "xai": 8,
-        "other": 6
+        "deepseek": 16.61,
+        "tencent": 11.86,
+        "z-ai": 6.24,
+        "openai": 5.33,
+        "anthropic": 11.25,
+        "google": 7.09,
+        "xiaomi": 14.76,
+        "nvidia": 4.64,
+        "minimax": 5.86,
+        "moonshotai": 2.16,
+        "other": 14.2
       }
     },
     {
       "month": "Aug 2026",
       "shares": {
-        "anthropic": 28,
-        "google": 29,
-        "openai": 16,
-        "deepseek": 13,
-        "xai": 8,
-        "other": 6
+        "deepseek": 22.38,
+        "tencent": 10.26,
+        "z-ai": 6.65,
+        "openai": 10.55,
+        "anthropic": 5.55,
+        "google": 7.35,
+        "xiaomi": 8.46,
+        "nvidia": 5.3,
+        "minimax": 2.67,
+        "moonshotai": 1.65,
+        "other": 19.18
       }
     },
     {
       "month": "Sep 2026",
       "shares": {
-        "anthropic": 28,
-        "google": 29,
-        "openai": 16,
-        "deepseek": 13,
-        "xai": 8,
-        "other": 6
+        "deepseek": 21.17,
+        "tencent": 12.45,
+        "z-ai": 13.34,
+        "openai": 12.99,
+        "anthropic": 3.41,
+        "google": 4.62,
+        "xiaomi": 5.44,
+        "nvidia": 4.12,
+        "minimax": 1.96,
+        "moonshotai": 1.19,
+        "other": 19.31
       }
     },
     {
       "month": "Oct 2026",
       "shares": {
-        "anthropic": 27,
-        "google": 30,
-        "openai": 16,
-        "deepseek": 13,
-        "xai": 8,
-        "other": 6
+        "deepseek": 30.34,
+        "tencent": 6.15,
+        "z-ai": 10.35,
+        "openai": 8.34,
+        "anthropic": 6.53,
+        "google": 2.65,
+        "xiaomi": 5.31,
+        "nvidia": 4.04,
+        "minimax": 3.18,
+        "moonshotai": 1.4,
+        "other": 21.71
       }
     },
     {
       "month": "Nov 2026",
       "shares": {
-        "anthropic": 27,
-        "google": 30,
-        "openai": 15,
-        "deepseek": 14,
-        "xai": 8,
-        "other": 6
+        "deepseek": 37.54,
+        "tencent": 18.14,
+        "z-ai": 6.84,
+        "openai": 5.93,
+        "anthropic": 5.19,
+        "google": 2.49,
+        "xiaomi": 1.65,
+        "nvidia": 3.0,
+        "minimax": 2.03,
+        "moonshotai": 2.15,
+        "other": 15.04
       }
     },
     {
       "month": "Dec 2026",
       "shares": {
-        "anthropic": 26,
-        "google": 30,
-        "openai": 16,
-        "deepseek": 14,
-        "xai": 8,
-        "other": 6
+        "deepseek": 47.4,
+        "tencent": 3.14,
+        "z-ai": 6.78,
+        "openai": 5.69,
+        "anthropic": 6.81,
+        "google": 2.7,
+        "xiaomi": 1.07,
+        "nvidia": 2.5,
+        "minimax": 2.08,
+        "moonshotai": 2.54,
+        "other": 19.29
       }
     }
   ]

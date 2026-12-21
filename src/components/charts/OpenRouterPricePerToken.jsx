@@ -14,6 +14,7 @@ import {
 } from "d3";
 import { Chart } from "@/components/Chart";
 import dataset from "@/data/openrouter-price-per-token.json";
+import { pointTooltip } from "./pointTooltip";
 
 const parseDate = utcParse("%Y-%m-%d");
 const formatDate = utcFormat("%-d %b %Y");
@@ -30,6 +31,7 @@ const decline = Math.round((1 - last.value / first.value) * 100);
 
 export function OpenRouterPricePerToken({ class: className = "", detailed = false }) {
   const plot = useRef(null);
+  const viewport = useRef(null);
   const [width, setWidth] = useState(0);
 
   useEffect(() => {
@@ -72,13 +74,6 @@ export function OpenRouterPricePerToken({ class: className = "", detailed = fals
           .tickSizeOuter(0),
       )
       .call((axis) => axis.selectAll(".tick text").attr("font-size", 10));
-    svg
-      .append("text")
-      .attr("x", left)
-      .attr("y", 11)
-      .attr("font-size", 11)
-      .attr("fill", "var(--color-ink-soft)")
-      .text("USD per 1M tokens");
 
     svg
       .append("path")
@@ -104,20 +99,34 @@ export function OpenRouterPricePerToken({ class: className = "", detailed = fals
       .attr("fill", "none")
       .attr("stroke", color)
       .attr("stroke-width", 2.2);
-    svg
+    const markers = svg
       .append("g")
-      .attr("fill", color)
-      .selectAll("circle")
+      .selectAll("g")
       .data(points)
-      .join("circle")
-      .attr("cx", (point) => x(point.date))
-      .attr("cy", (point) => y(point.value))
+      .join("g")
+      .attr("transform", (point) => `translate(${x(point.date)},${y(point.value)})`)
+      .attr("tabindex", 0);
+    markers
+      .append("circle")
       .attr("r", 2.2)
+      .attr("fill", color)
       .attr("fill-opacity", 0.55)
-      .append("title")
-      .text(
-        (point) => `Week of ${formatDate(point.date)} · $${point.value.toFixed(2)} per 1M tokens`,
-      );
+      .attr("pointer-events", "none");
+    markers.append("circle").attr("r", 8).attr("fill", "transparent");
+
+    const tooltip = pointTooltip(svg, viewport.current, height);
+    markers
+      .on("pointerenter focus", function (_, point) {
+        select(this).select("circle").attr("r", 3.5).attr("fill-opacity", 1);
+        tooltip.show(x(point.date), y(point.value), [
+          `Week of ${formatDate(point.date)}`,
+          `$${point.value.toFixed(2)} per 1M tokens`,
+        ]);
+      })
+      .on("pointerleave blur", function () {
+        select(this).select("circle").attr("r", 2.2).attr("fill-opacity", 0.55);
+        tooltip.hide();
+      });
 
     return () => svg.selectAll("*").remove();
   }, [width]);
@@ -127,14 +136,19 @@ export function OpenRouterPricePerToken({ class: className = "", detailed = fals
       detailed={detailed}
       id="openrouter-price-per-token"
       class={`h-full ${className}`}
-      title="Price per million tokens"
+      title="OpenRouter — Price per Million Tokens"
       description={`Blended price per 1M paid tokens, Jan–Nov 2026 (USD). Weekly spend per 1M paid tokens fell ${decline}%, from $${first.value.toFixed(2)} to $${last.value.toFixed(2)}.`}
       details={
         <>
           <p>
+            Blended price means the average effective price across all paid tokens consumed on
+            OpenRouter, regardless of which model or provider served them. It is blended because
+            different models have very different prices.
+          </p>
+          <p>
             The blended price is weekly spend divided by paid tokens. It hovered between roughly
-            $0.60 and $0.80 through spring, broke sharply lower in mid-summer, and ended November
-            at about $0.14 per million tokens.
+            $0.60 and $0.80 through spring, broke sharply lower in mid-summer, and ended November at
+            about $0.14 per million tokens.
           </p>
           <p>
             Paid usage only: free models, bring-your-own-key traffic, resellers and internal
@@ -152,7 +166,9 @@ export function OpenRouterPricePerToken({ class: className = "", detailed = fals
       }
       sourceNote={dataset.note}
     >
-      <svg ref={plot} class="block w-full" height="300" />
+      <div ref={viewport} class="min-w-0">
+        <svg ref={plot} class="block w-full" height="300" />
+      </div>
     </Chart>
   );
 }
