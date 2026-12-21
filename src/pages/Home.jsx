@@ -36,6 +36,12 @@ export function Home() {
           >
             Start reading
           </a>
+          <a
+            class="inline-block border border-ink bg-paper px-4 py-2 tracking-[0.04em] text-ink uppercase hover:bg-amber text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-graphite"
+            href="#present"
+          >
+            View as deck
+          </a>
           <p class="text-xs text-ink-faint">
             or{" "}
             <a class="text-ink-soft" href={`${basePath}about/`}>
