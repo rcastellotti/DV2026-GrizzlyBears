@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import { axisBottom, axisLeft, max, scaleBand, scaleLinear, select } from "d3";
 import quarterlyCapex from "@/data/quarterly-capex.json";
 import { Chart } from "@/components/Chart";
+import { pointTooltip } from "./pointTooltip";
 
 export function CapexBarchart({ class: className = "", detailed = false }) {
   const title = "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
@@ -65,7 +66,8 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
           .tickFormat((category) => category.slice(0, 4)),
       );
 
-    svg
+    const tooltip = pointTooltip(svg, plotContainer.current, height);
+    const bars = svg
       .append("g")
       .selectAll("rect")
       .data(reported, (datum) => datum[categoryKey])
@@ -75,11 +77,20 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       .attr("y", (datum) => y(datum[valueKey]))
       .attr("height", (datum) => y(0) - y(datum[valueKey]))
       .attr("fill", (datum) => (datum[categoryKey] >= highlightAfter ? afterColor : beforeColor))
-      .append("title")
-      .text(
-        (datum) =>
-          `${datum[categoryKey]} · ${valuePrefix}${datum[valueKey].toFixed(1)}${valueSuffix}`,
-      );
+      .attr("tabindex", 0);
+
+    bars
+      .on("pointerenter focus", function (_, datum) {
+        select(this).attr("stroke", "var(--color-ink)").attr("stroke-width", 1);
+        tooltip.show(x(datum[categoryKey]) + x.bandwidth() / 2, y(datum[valueKey]), [
+          `${datum[categoryKey]}`,
+          `${valuePrefix}${datum[valueKey].toFixed(1)}${valueSuffix}`,
+        ]);
+      })
+      .on("pointerleave blur", function () {
+        select(this).attr("stroke", null).attr("stroke-width", null);
+        tooltip.hide();
+      });
 
     const releaseX = x(highlightAfter) - (x.step() - x.bandwidth()) / 2;
     const releaseMarker = svg.append("g").attr("pointer-events", "none");
