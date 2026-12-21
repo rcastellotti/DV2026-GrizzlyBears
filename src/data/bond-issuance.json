@@ -1,0 +1,31 @@
+{
+  "note": "Illustrative placeholder data — replace with sourced figures.",
+  "title": "Hyperscaler bond issuance",
+  "unit": "USD billions",
+  "series": [
+    {
+      "year": "2021",
+      "amountUsdBillions": 6
+    },
+    {
+      "year": "2022",
+      "amountUsdBillions": 12
+    },
+    {
+      "year": "2023",
+      "amountUsdBillions": 24
+    },
+    {
+      "year": "2024",
+      "amountUsdBillions": 47
+    },
+    {
+      "year": "2025",
+      "amountUsdBillions": 98
+    },
+    {
+      "year": "2026",
+      "amountUsdBillions": 156
+    }
+  ]
+}

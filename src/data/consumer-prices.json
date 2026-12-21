@@ -1,0 +1,67 @@
+{
+  "note": "Fake placeholder data — replace with real GPU and memory prices.",
+  "title": "Consumer prices for GPUs and memory",
+  "unit": "Index, Q1 2024 = 100",
+  "series": [
+    {
+      "quarter": "2024 Q1",
+      "gpu": 100,
+      "memory": 100
+    },
+    {
+      "quarter": "2024 Q2",
+      "gpu": 102,
+      "memory": 101
+    },
+    {
+      "quarter": "2024 Q3",
+      "gpu": 105,
+      "memory": 104
+    },
+    {
+      "quarter": "2024 Q4",
+      "gpu": 108,
+      "memory": 110
+    },
+    {
+      "quarter": "2025 Q1",
+      "gpu": 112,
+      "memory": 118
+    },
+    {
+      "quarter": "2025 Q2",
+      "gpu": 118,
+      "memory": 132
+    },
+    {
+      "quarter": "2025 Q3",
+      "gpu": 125,
+      "memory": 150
+    },
+    {
+      "quarter": "2025 Q4",
+      "gpu": 134,
+      "memory": 172
+    },
+    {
+      "quarter": "2026 Q1",
+      "gpu": 145,
+      "memory": 195
+    },
+    {
+      "quarter": "2026 Q2",
+      "gpu": 154,
+      "memory": 214
+    },
+    {
+      "quarter": "2026 Q3",
+      "gpu": 160,
+      "memory": 228
+    },
+    {
+      "quarter": "2026 Q4",
+      "gpu": 165,
+      "memory": 240
+    }
+  ]
+}

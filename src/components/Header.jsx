@@ -2,6 +2,13 @@ import { SupplyChainFigure } from "@/components/SupplyChainFigure.jsx";
 
 const basePath = import.meta.env.BASE_URL;
 
+const links = [
+  { label: "Introduction", href: "introduction/" },
+  { label: "Supply chain", href: "supply-chain/" },
+  { label: "Real world", href: "real-world/" },
+  { label: "Conclusion", href: "conclusion/" },
+];
+
 export function Header() {
   return (
     <nav class="bg-paper border-b border-ink px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] pt-2 pb-3">
@@ -12,16 +19,12 @@ export function Header() {
             AI: an industry of bottlenecks
           </a>
         </div>
-        <div class="flex flex-wrap items-center gap-4 sm:gap-8">
-          <a class="font-bold text-ink" href={`${basePath}assignment1/`}>
-            Assignment 1
-          </a>
-          <a class="font-bold text-ink" href={`${basePath}assignment2/`}>
-            Assignment 2
-          </a>
-          <a class="font-bold text-ink" href={`${basePath}assignment3/`}>
-            Assignment 3
-          </a>
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          {links.map(({ label, href }) => (
+            <a key={href} class="text-sm font-bold text-ink" href={`${basePath}${href}`}>
+              {label}
+            </a>
+          ))}
         </div>
       </div>
     </nav>

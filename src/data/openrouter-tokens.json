@@ -1,0 +1,170 @@
+{
+  "note": "Illustrative placeholder data — replace with the local OpenRouter export.",
+  "title": "Token share by provider on OpenRouter",
+  "providers": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "color": "var(--color-oxide)"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "color": "var(--color-blue)"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "color": "var(--color-phosphor)"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "color": "var(--color-amber)"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "color": "var(--color-olive)"
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "color": "var(--color-machine)"
+    }
+  ],
+  "series": [
+    {
+      "month": "Jan 2026",
+      "shares": {
+        "anthropic": 34,
+        "google": 24,
+        "openai": 18,
+        "deepseek": 12,
+        "xai": 6,
+        "other": 6
+      }
+    },
+    {
+      "month": "Feb 2026",
+      "shares": {
+        "anthropic": 33,
+        "google": 25,
+        "openai": 17,
+        "deepseek": 13,
+        "xai": 6,
+        "other": 6
+      }
+    },
+    {
+      "month": "Mar 2026",
+      "shares": {
+        "anthropic": 32,
+        "google": 25,
+        "openai": 18,
+        "deepseek": 12,
+        "xai": 7,
+        "other": 6
+      }
+    },
+    {
+      "month": "Apr 2026",
+      "shares": {
+        "anthropic": 31,
+        "google": 26,
+        "openai": 18,
+        "deepseek": 12,
+        "xai": 7,
+        "other": 6
+      }
+    },
+    {
+      "month": "May 2026",
+      "shares": {
+        "anthropic": 30,
+        "google": 27,
+        "openai": 17,
+        "deepseek": 13,
+        "xai": 7,
+        "other": 6
+      }
+    },
+    {
+      "month": "Jun 2026",
+      "shares": {
+        "anthropic": 30,
+        "google": 27,
+        "openai": 17,
+        "deepseek": 12,
+        "xai": 8,
+        "other": 6
+      }
+    },
+    {
+      "month": "Jul 2026",
+      "shares": {
+        "anthropic": 29,
+        "google": 28,
+        "openai": 16,
+        "deepseek": 13,
+        "xai": 8,
+        "other": 6
+      }
+    },
+    {
+      "month": "Aug 2026",
+      "shares": {
+        "anthropic": 28,
+        "google": 29,
+        "openai": 16,
+        "deepseek": 13,
+        "xai": 8,
+        "other": 6
+      }
+    },
+    {
+      "month": "Sep 2026",
+      "shares": {
+        "anthropic": 28,
+        "google": 29,
+        "openai": 16,
+        "deepseek": 13,
+        "xai": 8,
+        "other": 6
+      }
+    },
+    {
+      "month": "Oct 2026",
+      "shares": {
+        "anthropic": 27,
+        "google": 30,
+        "openai": 16,
+        "deepseek": 13,
+        "xai": 8,
+        "other": 6
+      }
+    },
+    {
+      "month": "Nov 2026",
+      "shares": {
+        "anthropic": 27,
+        "google": 30,
+        "openai": 15,
+        "deepseek": 14,
+        "xai": 8,
+        "other": 6
+      }
+    },
+    {
+      "month": "Dec 2026",
+      "shares": {
+        "anthropic": 26,
+        "google": 30,
+        "openai": 16,
+        "deepseek": 14,
+        "xai": 8,
+        "other": 6
+      }
+    }
+  ]
+}

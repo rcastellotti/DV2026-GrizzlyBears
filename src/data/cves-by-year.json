@@ -1,0 +1,50 @@
+{
+  "note": "Illustrative placeholder data — replace with sourced figures.",
+  "title": "Non-rejected CVEs published per year",
+  "series": [
+    {
+      "year": "2016",
+      "count": 6449
+    },
+    {
+      "year": "2017",
+      "count": 14642
+    },
+    {
+      "year": "2018",
+      "count": 16520
+    },
+    {
+      "year": "2019",
+      "count": 17300
+    },
+    {
+      "year": "2020",
+      "count": 18350
+    },
+    {
+      "year": "2021",
+      "count": 20100
+    },
+    {
+      "year": "2022",
+      "count": 22100
+    },
+    {
+      "year": "2023",
+      "count": 25900
+    },
+    {
+      "year": "2024",
+      "count": 40000
+    },
+    {
+      "year": "2025",
+      "count": 47300
+    },
+    {
+      "year": "2026",
+      "count": 52800
+    }
+  ]
+}

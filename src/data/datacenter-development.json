@@ -1,0 +1,39 @@
+{
+  "note": "Illustrative placeholder data — replace with sourced figures.",
+  "title": "US data center construction spending",
+  "unit": "USD billions",
+  "series": [
+    {
+      "year": "2019",
+      "amountUsdBillions": 9
+    },
+    {
+      "year": "2020",
+      "amountUsdBillions": 10
+    },
+    {
+      "year": "2021",
+      "amountUsdBillions": 12
+    },
+    {
+      "year": "2022",
+      "amountUsdBillions": 15
+    },
+    {
+      "year": "2023",
+      "amountUsdBillions": 21
+    },
+    {
+      "year": "2024",
+      "amountUsdBillions": 32
+    },
+    {
+      "year": "2025",
+      "amountUsdBillions": 48
+    },
+    {
+      "year": "2026",
+      "amountUsdBillions": 70
+    }
+  ]
+}

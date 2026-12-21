@@ -1,0 +1,16 @@
+{
+  "note": "Illustrative placeholder data — replace with sourced figures.",
+  "title": "Technology sector share of S&P 500 market capitalization",
+  "series": [
+    {
+      "period": "Before ChatGPT",
+      "detail": "Dec 2022",
+      "share": 26.0
+    },
+    {
+      "period": "After ChatGPT",
+      "detail": "Dec 2026",
+      "share": 36.0
+    }
+  ]
+}

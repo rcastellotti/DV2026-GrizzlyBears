@@ -1,9 +1,10 @@
 import { render } from "preact";
 import { LocationProvider, Route, Router } from "preact-iso";
 import { Home } from "./pages/Home";
-import { AssignmentOne } from "./pages/AssignmentOne";
-import { AssignmentTwo } from "./pages/AssignmentTwo";
-import { AssignmentThree } from "./pages/AssignmentThree";
+import { Introduction } from "./pages/Introduction";
+import { SupplyChain } from "./pages/SupplyChain";
+import { RealWorld } from "./pages/RealWorld";
+import { Conclusion } from "./pages/Conclusion";
 import { ChartPage } from "./pages/ChartPage";
 import { About } from "./pages/About";
 import { Footer } from "@/components/Footer";
@@ -20,9 +21,10 @@ function App() {
           <Header />
           <Router>
             <Route path={basePath} component={Home} />
-            <Route path={`${basePath}assignment1/`} component={AssignmentOne} />
-            <Route path={`${basePath}assignment2/`} component={AssignmentTwo} />
-            <Route path={`${basePath}assignment3/`} component={AssignmentThree} />
+            <Route path={`${basePath}introduction/`} component={Introduction} />
+            <Route path={`${basePath}supply-chain/`} component={SupplyChain} />
+            <Route path={`${basePath}real-world/`} component={RealWorld} />
+            <Route path={`${basePath}conclusion/`} component={Conclusion} />
             <Route path={`${basePath}charts/:slug/`} component={ChartPage} />
             <Route path={`${basePath}about/`} component={About} />
           </Router>
