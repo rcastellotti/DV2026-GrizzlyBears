@@ -36,6 +36,35 @@ export function Conclusion() {
         </p>
         <ConsumerPrices class="w-full" />
       </Topic>
+
+      <figure class="space-y-3">
+        <img
+          class="w-full border border-ink/25"
+          src="https://static.wixstatic.com/media/272e08_41a912588242430fb0befaa09a353fef~mv2.jpeg/v1/fill/w_650,h_366,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/272e08_41a912588242430fb0befaa09a353fef~mv2.jpeg"
+          alt="In loving memory of Warren Buffett"
+          loading="lazy"
+        />
+        <figcaption class="text-sm leading-relaxed text-ink-soft">
+          In loving memory of Warren Buffett, who passed away while we were still trying to
+          understand the financials, and who reminded the world that{" "}
+          <a
+            href="https://www.berkshirehathaway.com/letters/2008ltr.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            price is what you pay and value is what you get
+          </a>
+          , and that{" "}
+          <a
+            href="https://www.berkshirehathaway.com/letters/2002pdf.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            derivatives are financial weapons of mass destruction
+          </a>
+          .
+        </figcaption>
+      </figure>
     </Chapter>
   );
 }
