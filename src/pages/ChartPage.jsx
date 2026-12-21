@@ -11,6 +11,8 @@ import { MineralPrices } from "@/components/charts/MineralPrices";
 import { TechSp500Share } from "@/components/charts/TechSp500Share";
 import { BondIssuance } from "@/components/charts/BondIssuance";
 import { OpenRouterTokens } from "@/components/charts/OpenRouterTokens";
+import { OpenRouterWeeklyTokens } from "@/components/charts/OpenRouterWeeklyTokens";
+import { OpenRouterPricePerToken } from "@/components/charts/OpenRouterPricePerToken";
 import { DatacenterDevelopment } from "@/components/charts/DatacenterDevelopment";
 import { CvesByYear } from "@/components/charts/CvesByYear";
 import { ConsumerPrices } from "@/components/charts/ConsumerPrices";
@@ -29,6 +31,8 @@ const charts = new Map([
   ["tech-sp500-share", TechSp500Share],
   ["bond-issuance", BondIssuance],
   ["openrouter-tokens", OpenRouterTokens],
+  ["openrouter-tokens-weekly", OpenRouterWeeklyTokens],
+  ["openrouter-price-per-token", OpenRouterPricePerToken],
   ["datacenter-development", DatacenterDevelopment],
   ["cves-by-year", CvesByYear],
   ["consumer-prices", ConsumerPrices],
