@@ -18,6 +18,7 @@ export function WaffleLitography({ class: className = "", detailed = false }) {
   return (
     <Chart
       detailed={detailed}
+      draft
       id="wafer-lithography"
       class={className}
       title="Wafer lithography market share"

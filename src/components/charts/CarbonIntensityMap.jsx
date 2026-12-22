@@ -59,6 +59,7 @@ export function CarbonIntensityMap({ class: className = "", detailed = false }) 
     <Chart
       id="electricity-carbon-map"
       detailed={detailed}
+      draft
       class={className}
       title="Where does electricity emit the most carbon?"
       description={

@@ -24,6 +24,7 @@ export function Chart({
   figureClass = "",
   source,
   sourceNote,
+  draft = false,
   class: className = "",
   children,
 }) {
@@ -32,9 +33,11 @@ export function Chart({
       id={id}
       class={`flex min-w-0 flex-col overflow-hidden border border-ink bg-paper p-0 shadow-[4px_4px_0_rgba(24,24,24,0.12)] ${className}`}
     >
-      <header class="flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite bg-ink px-2.5 py-1 text-paper">
+      <header
+        class={`flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite px-2.5 py-1 ${draft ? "bg-red-600 text-white" : "bg-ink text-paper"}`}
+      >
         <h3 id={`${id}-title`} class="min-w-0 text-base font-bold">
-          {title}
+          {draft ? `Draft: ${title}` : title}
         </h3>
         {!detailed && (
           <a

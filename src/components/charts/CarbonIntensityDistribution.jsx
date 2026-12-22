@@ -191,6 +191,7 @@ export function CarbonIntensityDistribution({ class: className = "", detailed = 
     <Chart
       id="electricity-carbon-intensity"
       detailed={detailed}
+      draft
       class={className}
       title="How carbon-intensive is electricity around the world?"
       description={`Distribution across ${dataset.countries.length} countries and economies in ${dataset.year}, grouped by continent. The label n shows how many are included for each continent.`}
