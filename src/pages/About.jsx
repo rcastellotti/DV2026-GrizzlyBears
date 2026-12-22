@@ -24,8 +24,8 @@ export function About() {
           <p>
             Getting hold of good data on the AI supply chain is even harder than we expected. Plenty
             of data is available for investors behind paywalls or paid services such as{" "}
-            <b>Bloomberg</b> and <b>Morgan Stanley Research</b>, or specialist publications like{" "}
-            <b>SemiAnalysis</b>. A notable exception is{" "}
+            <b>Bloomberg</b> and <b>Morgan Stanley Research</b>, or specialist publications. A
+            notable exception is{" "}
             <ExternalLink href="https://epoch.ai/data">
               <b>Epoch AI</b>
             </ExternalLink>

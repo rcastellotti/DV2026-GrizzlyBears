@@ -1,67 +1,1735 @@
 {
-  "note": "Fake placeholder data — replace with real GPU and memory prices.",
-  "title": "Consumer prices for GPUs and memory",
-  "unit": "Index, Q1 2024 = 100",
-  "series": [
+  "title": "Import Price Index (End Use): Computers, Peripherals and Semiconductors",
+  "seriesId": "IR213",
+  "unit": "Index 2000=100, not seasonally adjusted",
+  "startDate": "1984-12-01",
+  "endDate": "2026-11-01",
+  "excludedRows": 73,
+  "note": "Monthly index values from data/ir213.csv; rows without a positive index value are excluded. Source: U.S. Bureau of Labor Statistics, U.S. Import and Export Price Indexes, retrieved from FRED, Federal Reserve Bank of St. Louis.",
+  "observations": [
     {
-      "quarter": "2024 Q1",
-      "gpu": 100,
-      "memory": 100
+      "date": "1984-12-01",
+      "indexValue": 191.3
     },
     {
-      "quarter": "2024 Q2",
-      "gpu": 102,
-      "memory": 101
+      "date": "1985-03-01",
+      "indexValue": 185.2
     },
     {
-      "quarter": "2024 Q3",
-      "gpu": 105,
-      "memory": 104
+      "date": "1985-06-01",
+      "indexValue": 188.6
     },
     {
-      "quarter": "2024 Q4",
-      "gpu": 108,
-      "memory": 110
+      "date": "1985-09-01",
+      "indexValue": 185.0
     },
     {
-      "quarter": "2025 Q1",
-      "gpu": 112,
-      "memory": 118
+      "date": "1985-12-01",
+      "indexValue": 187.5
     },
     {
-      "quarter": "2025 Q2",
-      "gpu": 118,
-      "memory": 132
+      "date": "1986-03-01",
+      "indexValue": 184.2
     },
     {
-      "quarter": "2025 Q3",
-      "gpu": 125,
-      "memory": 150
+      "date": "1986-06-01",
+      "indexValue": 192.1
     },
     {
-      "quarter": "2025 Q4",
-      "gpu": 134,
-      "memory": 172
+      "date": "1986-09-01",
+      "indexValue": 193.0
     },
     {
-      "quarter": "2026 Q1",
-      "gpu": 145,
-      "memory": 195
+      "date": "1986-12-01",
+      "indexValue": 193.4
     },
     {
-      "quarter": "2026 Q2",
-      "gpu": 154,
-      "memory": 214
+      "date": "1987-03-01",
+      "indexValue": 192.1
     },
     {
-      "quarter": "2026 Q3",
-      "gpu": 160,
-      "memory": 228
+      "date": "1987-06-01",
+      "indexValue": 196.6
     },
     {
-      "quarter": "2026 Q4",
-      "gpu": 165,
-      "memory": 240
+      "date": "1987-09-01",
+      "indexValue": 198.8
+    },
+    {
+      "date": "1987-12-01",
+      "indexValue": 202.0
+    },
+    {
+      "date": "1988-03-01",
+      "indexValue": 202.1
+    },
+    {
+      "date": "1988-06-01",
+      "indexValue": 204.3
+    },
+    {
+      "date": "1988-09-01",
+      "indexValue": 211.4
+    },
+    {
+      "date": "1988-12-01",
+      "indexValue": 213.5
+    },
+    {
+      "date": "1989-03-01",
+      "indexValue": 213.7
+    },
+    {
+      "date": "1989-06-01",
+      "indexValue": 212.2
+    },
+    {
+      "date": "1989-09-01",
+      "indexValue": 208.0
+    },
+    {
+      "date": "1989-12-01",
+      "indexValue": 209.1
+    },
+    {
+      "date": "1990-03-01",
+      "indexValue": 204.7
+    },
+    {
+      "date": "1990-06-01",
+      "indexValue": 199.2
+    },
+    {
+      "date": "1990-09-01",
+      "indexValue": 198.3
+    },
+    {
+      "date": "1990-12-01",
+      "indexValue": 199.8
+    },
+    {
+      "date": "1991-03-01",
+      "indexValue": 198.6
+    },
+    {
+      "date": "1991-06-01",
+      "indexValue": 195.7
+    },
+    {
+      "date": "1991-09-01",
+      "indexValue": 194.0
+    },
+    {
+      "date": "1991-12-01",
+      "indexValue": 194.2
+    },
+    {
+      "date": "1992-03-01",
+      "indexValue": 191.4
+    },
+    {
+      "date": "1992-06-01",
+      "indexValue": 191.2
+    },
+    {
+      "date": "1992-09-01",
+      "indexValue": 191.3
+    },
+    {
+      "date": "1992-12-01",
+      "indexValue": 190.4
+    },
+    {
+      "date": "1993-03-01",
+      "indexValue": 188.3
+    },
+    {
+      "date": "1993-06-01",
+      "indexValue": 187.5
+    },
+    {
+      "date": "1993-09-01",
+      "indexValue": 188.7
+    },
+    {
+      "date": "1993-12-01",
+      "indexValue": 186.0
+    },
+    {
+      "date": "1994-01-01",
+      "indexValue": 185.0
+    },
+    {
+      "date": "1994-02-01",
+      "indexValue": 184.0
+    },
+    {
+      "date": "1994-03-01",
+      "indexValue": 183.7
+    },
+    {
+      "date": "1994-04-01",
+      "indexValue": 183.3
+    },
+    {
+      "date": "1994-05-01",
+      "indexValue": 182.3
+    },
+    {
+      "date": "1994-06-01",
+      "indexValue": 182.0
+    },
+    {
+      "date": "1994-07-01",
+      "indexValue": 179.8
+    },
+    {
+      "date": "1994-08-01",
+      "indexValue": 180.0
+    },
+    {
+      "date": "1994-09-01",
+      "indexValue": 180.1
+    },
+    {
+      "date": "1994-10-01",
+      "indexValue": 179.9
+    },
+    {
+      "date": "1994-11-01",
+      "indexValue": 177.3
+    },
+    {
+      "date": "1994-12-01",
+      "indexValue": 177.3
+    },
+    {
+      "date": "1995-01-01",
+      "indexValue": 177.2
+    },
+    {
+      "date": "1995-02-01",
+      "indexValue": 176.3
+    },
+    {
+      "date": "1995-03-01",
+      "indexValue": 175.8
+    },
+    {
+      "date": "1995-04-01",
+      "indexValue": 175.8
+    },
+    {
+      "date": "1995-05-01",
+      "indexValue": 176.2
+    },
+    {
+      "date": "1995-06-01",
+      "indexValue": 176.1
+    },
+    {
+      "date": "1995-07-01",
+      "indexValue": 173.9
+    },
+    {
+      "date": "1995-08-01",
+      "indexValue": 173.0
+    },
+    {
+      "date": "1995-09-01",
+      "indexValue": 171.7
+    },
+    {
+      "date": "1995-10-01",
+      "indexValue": 170.2
+    },
+    {
+      "date": "1995-11-01",
+      "indexValue": 170.1
+    },
+    {
+      "date": "1995-12-01",
+      "indexValue": 168.6
+    },
+    {
+      "date": "1996-01-01",
+      "indexValue": 167.5
+    },
+    {
+      "date": "1996-02-01",
+      "indexValue": 166.2
+    },
+    {
+      "date": "1996-03-01",
+      "indexValue": 162.5
+    },
+    {
+      "date": "1996-04-01",
+      "indexValue": 160.4
+    },
+    {
+      "date": "1996-05-01",
+      "indexValue": 158.0
+    },
+    {
+      "date": "1996-06-01",
+      "indexValue": 155.6
+    },
+    {
+      "date": "1996-07-01",
+      "indexValue": 154.2
+    },
+    {
+      "date": "1996-08-01",
+      "indexValue": 151.7
+    },
+    {
+      "date": "1996-09-01",
+      "indexValue": 152.3
+    },
+    {
+      "date": "1996-10-01",
+      "indexValue": 150.5
+    },
+    {
+      "date": "1996-11-01",
+      "indexValue": 148.0
+    },
+    {
+      "date": "1996-12-01",
+      "indexValue": 146.2
+    },
+    {
+      "date": "1997-01-01",
+      "indexValue": 141.6
+    },
+    {
+      "date": "1997-02-01",
+      "indexValue": 140.4
+    },
+    {
+      "date": "1997-03-01",
+      "indexValue": 140.8
+    },
+    {
+      "date": "1997-04-01",
+      "indexValue": 137.8
+    },
+    {
+      "date": "1997-05-01",
+      "indexValue": 136.0
+    },
+    {
+      "date": "1997-06-01",
+      "indexValue": 135.8
+    },
+    {
+      "date": "1997-07-01",
+      "indexValue": 134.3
+    },
+    {
+      "date": "1997-08-01",
+      "indexValue": 132.4
+    },
+    {
+      "date": "1997-09-01",
+      "indexValue": 131.1
+    },
+    {
+      "date": "1997-10-01",
+      "indexValue": 128.3
+    },
+    {
+      "date": "1997-11-01",
+      "indexValue": 126.7
+    },
+    {
+      "date": "1997-12-01",
+      "indexValue": 125.1
+    },
+    {
+      "date": "1998-01-01",
+      "indexValue": 123.0
+    },
+    {
+      "date": "1998-02-01",
+      "indexValue": 120.5
+    },
+    {
+      "date": "1998-03-01",
+      "indexValue": 119.0
+    },
+    {
+      "date": "1998-04-01",
+      "indexValue": 117.8
+    },
+    {
+      "date": "1998-05-01",
+      "indexValue": 116.8
+    },
+    {
+      "date": "1998-06-01",
+      "indexValue": 115.0
+    },
+    {
+      "date": "1998-07-01",
+      "indexValue": 113.7
+    },
+    {
+      "date": "1998-08-01",
+      "indexValue": 113.3
+    },
+    {
+      "date": "1998-09-01",
+      "indexValue": 112.5
+    },
+    {
+      "date": "1998-10-01",
+      "indexValue": 111.1
+    },
+    {
+      "date": "1998-11-01",
+      "indexValue": 110.0
+    },
+    {
+      "date": "1998-12-01",
+      "indexValue": 110.4
+    },
+    {
+      "date": "1999-01-01",
+      "indexValue": 110.2
+    },
+    {
+      "date": "1999-02-01",
+      "indexValue": 109.8
+    },
+    {
+      "date": "1999-03-01",
+      "indexValue": 107.8
+    },
+    {
+      "date": "1999-04-01",
+      "indexValue": 106.5
+    },
+    {
+      "date": "1999-05-01",
+      "indexValue": 106.1
+    },
+    {
+      "date": "1999-06-01",
+      "indexValue": 105.1
+    },
+    {
+      "date": "1999-07-01",
+      "indexValue": 102.8
+    },
+    {
+      "date": "1999-08-01",
+      "indexValue": 102.9
+    },
+    {
+      "date": "1999-09-01",
+      "indexValue": 102.9
+    },
+    {
+      "date": "1999-10-01",
+      "indexValue": 102.9
+    },
+    {
+      "date": "1999-11-01",
+      "indexValue": 102.3
+    },
+    {
+      "date": "1999-12-01",
+      "indexValue": 102.4
+    },
+    {
+      "date": "2000-01-01",
+      "indexValue": 102.3
+    },
+    {
+      "date": "2000-02-01",
+      "indexValue": 101.9
+    },
+    {
+      "date": "2000-03-01",
+      "indexValue": 101.5
+    },
+    {
+      "date": "2000-04-01",
+      "indexValue": 101.1
+    },
+    {
+      "date": "2000-05-01",
+      "indexValue": 100.5
+    },
+    {
+      "date": "2000-06-01",
+      "indexValue": 100.0
+    },
+    {
+      "date": "2000-07-01",
+      "indexValue": 99.6
+    },
+    {
+      "date": "2000-08-01",
+      "indexValue": 99.6
+    },
+    {
+      "date": "2000-09-01",
+      "indexValue": 99.3
+    },
+    {
+      "date": "2000-10-01",
+      "indexValue": 98.2
+    },
+    {
+      "date": "2000-11-01",
+      "indexValue": 98.2
+    },
+    {
+      "date": "2000-12-01",
+      "indexValue": 97.8
+    },
+    {
+      "date": "2001-01-01",
+      "indexValue": 97.6
+    },
+    {
+      "date": "2001-02-01",
+      "indexValue": 97.0
+    },
+    {
+      "date": "2001-03-01",
+      "indexValue": 96.4
+    },
+    {
+      "date": "2001-04-01",
+      "indexValue": 94.9
+    },
+    {
+      "date": "2001-05-01",
+      "indexValue": 94.6
+    },
+    {
+      "date": "2001-06-01",
+      "indexValue": 94.2
+    },
+    {
+      "date": "2001-07-01",
+      "indexValue": 93.2
+    },
+    {
+      "date": "2001-08-01",
+      "indexValue": 93.0
+    },
+    {
+      "date": "2001-09-01",
+      "indexValue": 91.7
+    },
+    {
+      "date": "2001-10-01",
+      "indexValue": 91.1
+    },
+    {
+      "date": "2001-11-01",
+      "indexValue": 91.0
+    },
+    {
+      "date": "2001-12-01",
+      "indexValue": 90.3
+    },
+    {
+      "date": "2002-01-01",
+      "indexValue": 90.2
+    },
+    {
+      "date": "2002-02-01",
+      "indexValue": 90.0
+    },
+    {
+      "date": "2002-03-01",
+      "indexValue": 90.1
+    },
+    {
+      "date": "2002-04-01",
+      "indexValue": 90.2
+    },
+    {
+      "date": "2002-05-01",
+      "indexValue": 90.1
+    },
+    {
+      "date": "2002-06-01",
+      "indexValue": 89.8
+    },
+    {
+      "date": "2002-07-01",
+      "indexValue": 88.8
+    },
+    {
+      "date": "2002-08-01",
+      "indexValue": 88.6
+    },
+    {
+      "date": "2002-09-01",
+      "indexValue": 88.4
+    },
+    {
+      "date": "2002-10-01",
+      "indexValue": 87.0
+    },
+    {
+      "date": "2002-11-01",
+      "indexValue": 87.1
+    },
+    {
+      "date": "2002-12-01",
+      "indexValue": 86.6
+    },
+    {
+      "date": "2003-01-01",
+      "indexValue": 86.2
+    },
+    {
+      "date": "2003-02-01",
+      "indexValue": 85.8
+    },
+    {
+      "date": "2003-03-01",
+      "indexValue": 85.3
+    },
+    {
+      "date": "2003-04-01",
+      "indexValue": 85.4
+    },
+    {
+      "date": "2003-05-01",
+      "indexValue": 84.8
+    },
+    {
+      "date": "2003-06-01",
+      "indexValue": 84.7
+    },
+    {
+      "date": "2003-07-01",
+      "indexValue": 84.4
+    },
+    {
+      "date": "2003-08-01",
+      "indexValue": 84.2
+    },
+    {
+      "date": "2003-09-01",
+      "indexValue": 84.4
+    },
+    {
+      "date": "2003-10-01",
+      "indexValue": 83.2
+    },
+    {
+      "date": "2003-11-01",
+      "indexValue": 83.1
+    },
+    {
+      "date": "2003-12-01",
+      "indexValue": 82.3
+    },
+    {
+      "date": "2004-01-01",
+      "indexValue": 82.1
+    },
+    {
+      "date": "2004-02-01",
+      "indexValue": 82.0
+    },
+    {
+      "date": "2004-03-01",
+      "indexValue": 81.8
+    },
+    {
+      "date": "2004-04-01",
+      "indexValue": 80.5
+    },
+    {
+      "date": "2004-05-01",
+      "indexValue": 80.5
+    },
+    {
+      "date": "2004-06-01",
+      "indexValue": 79.7
+    },
+    {
+      "date": "2004-07-01",
+      "indexValue": 79.0
+    },
+    {
+      "date": "2004-08-01",
+      "indexValue": 78.6
+    },
+    {
+      "date": "2004-09-01",
+      "indexValue": 78.2
+    },
+    {
+      "date": "2004-10-01",
+      "indexValue": 77.5
+    },
+    {
+      "date": "2004-11-01",
+      "indexValue": 77.3
+    },
+    {
+      "date": "2004-12-01",
+      "indexValue": 77.2
+    },
+    {
+      "date": "2005-01-01",
+      "indexValue": 76.7
+    },
+    {
+      "date": "2005-02-01",
+      "indexValue": 76.3
+    },
+    {
+      "date": "2005-03-01",
+      "indexValue": 75.8
+    },
+    {
+      "date": "2005-04-01",
+      "indexValue": 75.8
+    },
+    {
+      "date": "2005-05-01",
+      "indexValue": 75.4
+    },
+    {
+      "date": "2005-06-01",
+      "indexValue": 75.2
+    },
+    {
+      "date": "2005-07-01",
+      "indexValue": 73.9
+    },
+    {
+      "date": "2005-08-01",
+      "indexValue": 73.9
+    },
+    {
+      "date": "2005-09-01",
+      "indexValue": 73.0
+    },
+    {
+      "date": "2005-10-01",
+      "indexValue": 72.6
+    },
+    {
+      "date": "2005-11-01",
+      "indexValue": 72.3
+    },
+    {
+      "date": "2005-12-01",
+      "indexValue": 72.2
+    },
+    {
+      "date": "2006-01-01",
+      "indexValue": 71.8
+    },
+    {
+      "date": "2006-02-01",
+      "indexValue": 71.4
+    },
+    {
+      "date": "2006-03-01",
+      "indexValue": 71.3
+    },
+    {
+      "date": "2006-04-01",
+      "indexValue": 70.8
+    },
+    {
+      "date": "2006-05-01",
+      "indexValue": 70.4
+    },
+    {
+      "date": "2006-06-01",
+      "indexValue": 70.2
+    },
+    {
+      "date": "2006-07-01",
+      "indexValue": 70.0
+    },
+    {
+      "date": "2006-08-01",
+      "indexValue": 70.0
+    },
+    {
+      "date": "2006-09-01",
+      "indexValue": 69.7
+    },
+    {
+      "date": "2006-10-01",
+      "indexValue": 69.7
+    },
+    {
+      "date": "2006-11-01",
+      "indexValue": 69.8
+    },
+    {
+      "date": "2006-12-01",
+      "indexValue": 69.7
+    },
+    {
+      "date": "2007-01-01",
+      "indexValue": 68.8
+    },
+    {
+      "date": "2007-02-01",
+      "indexValue": 68.0
+    },
+    {
+      "date": "2007-03-01",
+      "indexValue": 67.4
+    },
+    {
+      "date": "2007-04-01",
+      "indexValue": 66.5
+    },
+    {
+      "date": "2007-05-01",
+      "indexValue": 66.4
+    },
+    {
+      "date": "2007-06-01",
+      "indexValue": 66.2
+    },
+    {
+      "date": "2007-07-01",
+      "indexValue": 66.3
+    },
+    {
+      "date": "2007-08-01",
+      "indexValue": 66.5
+    },
+    {
+      "date": "2007-09-01",
+      "indexValue": 66.6
+    },
+    {
+      "date": "2007-10-01",
+      "indexValue": 66.3
+    },
+    {
+      "date": "2007-11-01",
+      "indexValue": 66.3
+    },
+    {
+      "date": "2007-12-01",
+      "indexValue": 66.0
+    },
+    {
+      "date": "2008-01-01",
+      "indexValue": 64.8
+    },
+    {
+      "date": "2008-02-01",
+      "indexValue": 64.5
+    },
+    {
+      "date": "2008-03-01",
+      "indexValue": 64.3
+    },
+    {
+      "date": "2008-04-01",
+      "indexValue": 64.0
+    },
+    {
+      "date": "2008-05-01",
+      "indexValue": 64.1
+    },
+    {
+      "date": "2008-06-01",
+      "indexValue": 63.4
+    },
+    {
+      "date": "2008-07-01",
+      "indexValue": 62.9
+    },
+    {
+      "date": "2008-08-01",
+      "indexValue": 62.6
+    },
+    {
+      "date": "2008-09-01",
+      "indexValue": 62.2
+    },
+    {
+      "date": "2008-10-01",
+      "indexValue": 61.9
+    },
+    {
+      "date": "2008-11-01",
+      "indexValue": 61.6
+    },
+    {
+      "date": "2008-12-01",
+      "indexValue": 61.3
+    },
+    {
+      "date": "2009-01-01",
+      "indexValue": 60.6
+    },
+    {
+      "date": "2009-02-01",
+      "indexValue": 60.2
+    },
+    {
+      "date": "2009-03-01",
+      "indexValue": 59.7
+    },
+    {
+      "date": "2009-04-01",
+      "indexValue": 60.0
+    },
+    {
+      "date": "2009-05-01",
+      "indexValue": 60.0
+    },
+    {
+      "date": "2009-06-01",
+      "indexValue": 59.8
+    },
+    {
+      "date": "2009-07-01",
+      "indexValue": 59.7
+    },
+    {
+      "date": "2009-08-01",
+      "indexValue": 59.8
+    },
+    {
+      "date": "2009-09-01",
+      "indexValue": 59.8
+    },
+    {
+      "date": "2009-10-01",
+      "indexValue": 59.5
+    },
+    {
+      "date": "2009-11-01",
+      "indexValue": 59.6
+    },
+    {
+      "date": "2009-12-01",
+      "indexValue": 59.2
+    },
+    {
+      "date": "2010-01-01",
+      "indexValue": 59.0
+    },
+    {
+      "date": "2010-02-01",
+      "indexValue": 58.9
+    },
+    {
+      "date": "2010-03-01",
+      "indexValue": 58.5
+    },
+    {
+      "date": "2010-04-01",
+      "indexValue": 58.4
+    },
+    {
+      "date": "2010-05-01",
+      "indexValue": 58.5
+    },
+    {
+      "date": "2010-06-01",
+      "indexValue": 58.4
+    },
+    {
+      "date": "2010-07-01",
+      "indexValue": 58.1
+    },
+    {
+      "date": "2010-08-01",
+      "indexValue": 58.1
+    },
+    {
+      "date": "2010-09-01",
+      "indexValue": 58.2
+    },
+    {
+      "date": "2010-10-01",
+      "indexValue": 58.1
+    },
+    {
+      "date": "2010-11-01",
+      "indexValue": 57.7
+    },
+    {
+      "date": "2010-12-01",
+      "indexValue": 57.6
+    },
+    {
+      "date": "2011-01-01",
+      "indexValue": 56.7
+    },
+    {
+      "date": "2011-02-01",
+      "indexValue": 56.7
+    },
+    {
+      "date": "2011-03-01",
+      "indexValue": 56.5
+    },
+    {
+      "date": "2011-04-01",
+      "indexValue": 56.0
+    },
+    {
+      "date": "2011-05-01",
+      "indexValue": 55.8
+    },
+    {
+      "date": "2011-06-01",
+      "indexValue": 55.8
+    },
+    {
+      "date": "2011-07-01",
+      "indexValue": 55.3
+    },
+    {
+      "date": "2011-08-01",
+      "indexValue": 55.2
+    },
+    {
+      "date": "2011-09-01",
+      "indexValue": 55.1
+    },
+    {
+      "date": "2011-10-01",
+      "indexValue": 54.6
+    },
+    {
+      "date": "2011-11-01",
+      "indexValue": 54.6
+    },
+    {
+      "date": "2011-12-01",
+      "indexValue": 55.0
+    },
+    {
+      "date": "2012-01-01",
+      "indexValue": 55.3
+    },
+    {
+      "date": "2012-02-01",
+      "indexValue": 55.1
+    },
+    {
+      "date": "2012-03-01",
+      "indexValue": 54.9
+    },
+    {
+      "date": "2012-04-01",
+      "indexValue": 54.5
+    },
+    {
+      "date": "2012-05-01",
+      "indexValue": 54.5
+    },
+    {
+      "date": "2012-06-01",
+      "indexValue": 54.5
+    },
+    {
+      "date": "2012-07-01",
+      "indexValue": 54.5
+    },
+    {
+      "date": "2012-08-01",
+      "indexValue": 54.4
+    },
+    {
+      "date": "2012-09-01",
+      "indexValue": 54.7
+    },
+    {
+      "date": "2012-10-01",
+      "indexValue": 54.3
+    },
+    {
+      "date": "2012-11-01",
+      "indexValue": 54.2
+    },
+    {
+      "date": "2012-12-01",
+      "indexValue": 54.2
+    },
+    {
+      "date": "2013-01-01",
+      "indexValue": 54.2
+    },
+    {
+      "date": "2013-02-01",
+      "indexValue": 54.1
+    },
+    {
+      "date": "2013-03-01",
+      "indexValue": 54.0
+    },
+    {
+      "date": "2013-04-01",
+      "indexValue": 53.9
+    },
+    {
+      "date": "2013-05-01",
+      "indexValue": 53.9
+    },
+    {
+      "date": "2013-06-01",
+      "indexValue": 53.9
+    },
+    {
+      "date": "2013-07-01",
+      "indexValue": 54.0
+    },
+    {
+      "date": "2013-08-01",
+      "indexValue": 53.9
+    },
+    {
+      "date": "2013-09-01",
+      "indexValue": 53.8
+    },
+    {
+      "date": "2013-10-01",
+      "indexValue": 53.8
+    },
+    {
+      "date": "2013-11-01",
+      "indexValue": 54.0
+    },
+    {
+      "date": "2013-12-01",
+      "indexValue": 53.9
+    },
+    {
+      "date": "2014-01-01",
+      "indexValue": 53.7
+    },
+    {
+      "date": "2014-02-01",
+      "indexValue": 53.5
+    },
+    {
+      "date": "2014-03-01",
+      "indexValue": 53.4
+    },
+    {
+      "date": "2014-04-01",
+      "indexValue": 53.4
+    },
+    {
+      "date": "2014-05-01",
+      "indexValue": 53.8
+    },
+    {
+      "date": "2014-06-01",
+      "indexValue": 53.8
+    },
+    {
+      "date": "2014-07-01",
+      "indexValue": 53.7
+    },
+    {
+      "date": "2014-08-01",
+      "indexValue": 53.5
+    },
+    {
+      "date": "2014-09-01",
+      "indexValue": 53.5
+    },
+    {
+      "date": "2014-10-01",
+      "indexValue": 53.6
+    },
+    {
+      "date": "2014-11-01",
+      "indexValue": 53.4
+    },
+    {
+      "date": "2014-12-01",
+      "indexValue": 53.4
+    },
+    {
+      "date": "2015-01-01",
+      "indexValue": 53.1
+    },
+    {
+      "date": "2015-02-01",
+      "indexValue": 53.1
+    },
+    {
+      "date": "2015-03-01",
+      "indexValue": 53.0
+    },
+    {
+      "date": "2015-04-01",
+      "indexValue": 52.8
+    },
+    {
+      "date": "2015-05-01",
+      "indexValue": 52.5
+    },
+    {
+      "date": "2015-06-01",
+      "indexValue": 52.3
+    },
+    {
+      "date": "2015-07-01",
+      "indexValue": 52.1
+    },
+    {
+      "date": "2015-08-01",
+      "indexValue": 52.0
+    },
+    {
+      "date": "2015-09-01",
+      "indexValue": 51.8
+    },
+    {
+      "date": "2015-10-01",
+      "indexValue": 51.7
+    },
+    {
+      "date": "2015-11-01",
+      "indexValue": 51.6
+    },
+    {
+      "date": "2015-12-01",
+      "indexValue": 51.5
+    },
+    {
+      "date": "2016-01-01",
+      "indexValue": 51.3
+    },
+    {
+      "date": "2016-02-01",
+      "indexValue": 51.2
+    },
+    {
+      "date": "2016-03-01",
+      "indexValue": 51.2
+    },
+    {
+      "date": "2016-04-01",
+      "indexValue": 51.1
+    },
+    {
+      "date": "2016-05-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2016-06-01",
+      "indexValue": 50.8
+    },
+    {
+      "date": "2016-07-01",
+      "indexValue": 50.7
+    },
+    {
+      "date": "2016-08-01",
+      "indexValue": 50.5
+    },
+    {
+      "date": "2016-09-01",
+      "indexValue": 50.7
+    },
+    {
+      "date": "2016-10-01",
+      "indexValue": 50.5
+    },
+    {
+      "date": "2016-11-01",
+      "indexValue": 50.3
+    },
+    {
+      "date": "2016-12-01",
+      "indexValue": 50.3
+    },
+    {
+      "date": "2017-01-01",
+      "indexValue": 50.3
+    },
+    {
+      "date": "2017-02-01",
+      "indexValue": 50.5
+    },
+    {
+      "date": "2017-03-01",
+      "indexValue": 50.6
+    },
+    {
+      "date": "2017-04-01",
+      "indexValue": 50.6
+    },
+    {
+      "date": "2017-05-01",
+      "indexValue": 50.7
+    },
+    {
+      "date": "2017-06-01",
+      "indexValue": 50.9
+    },
+    {
+      "date": "2017-07-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2017-08-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2017-09-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2017-10-01",
+      "indexValue": 51.1
+    },
+    {
+      "date": "2017-11-01",
+      "indexValue": 51.1
+    },
+    {
+      "date": "2017-12-01",
+      "indexValue": 51.1
+    },
+    {
+      "date": "2018-01-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2018-02-01",
+      "indexValue": 51.2
+    },
+    {
+      "date": "2018-03-01",
+      "indexValue": 51.3
+    },
+    {
+      "date": "2018-04-01",
+      "indexValue": 51.3
+    },
+    {
+      "date": "2018-05-01",
+      "indexValue": 51.2
+    },
+    {
+      "date": "2018-06-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2018-07-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2018-08-01",
+      "indexValue": 50.9
+    },
+    {
+      "date": "2018-09-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2018-10-01",
+      "indexValue": 51.0
+    },
+    {
+      "date": "2018-11-01",
+      "indexValue": 50.8
+    },
+    {
+      "date": "2018-12-01",
+      "indexValue": 50.6
+    },
+    {
+      "date": "2019-01-01",
+      "indexValue": 50.2
+    },
+    {
+      "date": "2019-02-01",
+      "indexValue": 50.1
+    },
+    {
+      "date": "2019-03-01",
+      "indexValue": 49.8
+    },
+    {
+      "date": "2019-04-01",
+      "indexValue": 48.9
+    },
+    {
+      "date": "2019-05-01",
+      "indexValue": 48.8
+    },
+    {
+      "date": "2019-06-01",
+      "indexValue": 48.5
+    },
+    {
+      "date": "2019-07-01",
+      "indexValue": 48.1
+    },
+    {
+      "date": "2019-08-01",
+      "indexValue": 47.9
+    },
+    {
+      "date": "2019-09-01",
+      "indexValue": 47.6
+    },
+    {
+      "date": "2019-10-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2019-11-01",
+      "indexValue": 46.9
+    },
+    {
+      "date": "2019-12-01",
+      "indexValue": 46.9
+    },
+    {
+      "date": "2020-01-01",
+      "indexValue": 46.8
+    },
+    {
+      "date": "2020-02-01",
+      "indexValue": 46.8
+    },
+    {
+      "date": "2020-03-01",
+      "indexValue": 47.1
+    },
+    {
+      "date": "2020-04-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2020-05-01",
+      "indexValue": 47.5
+    },
+    {
+      "date": "2020-06-01",
+      "indexValue": 47.6
+    },
+    {
+      "date": "2020-07-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2020-08-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2020-09-01",
+      "indexValue": 47.1
+    },
+    {
+      "date": "2020-10-01",
+      "indexValue": 46.8
+    },
+    {
+      "date": "2020-11-01",
+      "indexValue": 46.7
+    },
+    {
+      "date": "2020-12-01",
+      "indexValue": 46.6
+    },
+    {
+      "date": "2021-01-01",
+      "indexValue": 46.7
+    },
+    {
+      "date": "2021-02-01",
+      "indexValue": 46.9
+    },
+    {
+      "date": "2021-03-01",
+      "indexValue": 46.9
+    },
+    {
+      "date": "2021-04-01",
+      "indexValue": 47.2
+    },
+    {
+      "date": "2021-05-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2021-06-01",
+      "indexValue": 47.6
+    },
+    {
+      "date": "2021-07-01",
+      "indexValue": 47.8
+    },
+    {
+      "date": "2021-08-01",
+      "indexValue": 48.1
+    },
+    {
+      "date": "2021-09-01",
+      "indexValue": 48.1
+    },
+    {
+      "date": "2021-10-01",
+      "indexValue": 48.2
+    },
+    {
+      "date": "2021-11-01",
+      "indexValue": 48.4
+    },
+    {
+      "date": "2021-12-01",
+      "indexValue": 48.2
+    },
+    {
+      "date": "2022-01-01",
+      "indexValue": 48.5
+    },
+    {
+      "date": "2022-02-01",
+      "indexValue": 48.8
+    },
+    {
+      "date": "2022-03-01",
+      "indexValue": 48.9
+    },
+    {
+      "date": "2022-04-01",
+      "indexValue": 49.2
+    },
+    {
+      "date": "2022-05-01",
+      "indexValue": 49.4
+    },
+    {
+      "date": "2022-06-01",
+      "indexValue": 49.4
+    },
+    {
+      "date": "2022-07-01",
+      "indexValue": 49.3
+    },
+    {
+      "date": "2022-08-01",
+      "indexValue": 49.2
+    },
+    {
+      "date": "2022-09-01",
+      "indexValue": 49.1
+    },
+    {
+      "date": "2022-10-01",
+      "indexValue": 49.4
+    },
+    {
+      "date": "2022-11-01",
+      "indexValue": 49.4
+    },
+    {
+      "date": "2022-12-01",
+      "indexValue": 49.3
+    },
+    {
+      "date": "2023-01-01",
+      "indexValue": 49.0
+    },
+    {
+      "date": "2023-02-01",
+      "indexValue": 48.9
+    },
+    {
+      "date": "2023-03-01",
+      "indexValue": 48.7
+    },
+    {
+      "date": "2023-04-01",
+      "indexValue": 48.3
+    },
+    {
+      "date": "2023-05-01",
+      "indexValue": 48.1
+    },
+    {
+      "date": "2023-06-01",
+      "indexValue": 48.1
+    },
+    {
+      "date": "2023-07-01",
+      "indexValue": 48.0
+    },
+    {
+      "date": "2023-08-01",
+      "indexValue": 47.8
+    },
+    {
+      "date": "2023-09-01",
+      "indexValue": 47.8
+    },
+    {
+      "date": "2023-10-01",
+      "indexValue": 47.7
+    },
+    {
+      "date": "2023-11-01",
+      "indexValue": 47.6
+    },
+    {
+      "date": "2023-12-01",
+      "indexValue": 47.4
+    },
+    {
+      "date": "2024-01-01",
+      "indexValue": 47.4
+    },
+    {
+      "date": "2024-02-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2024-03-01",
+      "indexValue": 47.2
+    },
+    {
+      "date": "2024-04-01",
+      "indexValue": 47.2
+    },
+    {
+      "date": "2024-05-01",
+      "indexValue": 47.2
+    },
+    {
+      "date": "2024-06-01",
+      "indexValue": 47.1
+    },
+    {
+      "date": "2024-07-01",
+      "indexValue": 47.1
+    },
+    {
+      "date": "2024-08-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2024-09-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2024-10-01",
+      "indexValue": 47.4
+    },
+    {
+      "date": "2024-11-01",
+      "indexValue": 47.4
+    },
+    {
+      "date": "2024-12-01",
+      "indexValue": 47.3
+    },
+    {
+      "date": "2025-01-01",
+      "indexValue": 47.1
+    },
+    {
+      "date": "2025-02-01",
+      "indexValue": 47.0
+    },
+    {
+      "date": "2025-03-01",
+      "indexValue": 47.0
+    },
+    {
+      "date": "2025-04-01",
+      "indexValue": 47.9
+    },
+    {
+      "date": "2025-05-01",
+      "indexValue": 47.8
+    },
+    {
+      "date": "2025-06-01",
+      "indexValue": 47.7
+    },
+    {
+      "date": "2025-07-01",
+      "indexValue": 47.7
+    },
+    {
+      "date": "2025-08-01",
+      "indexValue": 48.2
+    },
+    {
+      "date": "2025-09-01",
+      "indexValue": 48.0
+    },
+    {
+      "date": "2025-11-01",
+      "indexValue": 48.3
+    },
+    {
+      "date": "2025-12-01",
+      "indexValue": 48.4
+    },
+    {
+      "date": "2026-01-01",
+      "indexValue": 48.8
+    },
+    {
+      "date": "2026-02-01",
+      "indexValue": 50.4
+    },
+    {
+      "date": "2026-03-01",
+      "indexValue": 50.9
+    },
+    {
+      "date": "2026-04-01",
+      "indexValue": 52.7
+    },
+    {
+      "date": "2026-05-01",
+      "indexValue": 54.4
+    },
+    {
+      "date": "2026-06-01",
+      "indexValue": 55.0
+    },
+    {
+      "date": "2026-07-01",
+      "indexValue": 56.2
+    },
+    {
+      "date": "2026-08-01",
+      "indexValue": 57.6
+    },
+    {
+      "date": "2026-09-01",
+      "indexValue": 58.9
+    },
+    {
+      "date": "2026-10-01",
+      "indexValue": 60.8
+    },
+    {
+      "date": "2026-11-01",
+      "indexValue": 63.3
     }
   ]
 }

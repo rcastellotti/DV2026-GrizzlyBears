@@ -8,7 +8,6 @@ import { ElectricityGenerationMix } from "@/components/charts/ElectricityGenerat
 import { ElectricityGenerationTotals } from "@/components/charts/ElectricityGenerationTotals";
 import { WaffleLitography } from "@/components/charts/WaffleLitography";
 import { MineralPrices } from "@/components/charts/MineralPrices";
-import { TechSp500Share } from "@/components/charts/TechSp500Share";
 import { BondIssuance } from "@/components/charts/BondIssuance";
 import { SoxIndex } from "@/components/charts/SoxIndex";
 import { OpenRouterTokens } from "@/components/charts/OpenRouterTokens";
@@ -29,7 +28,6 @@ const charts = new Map([
   ["electricity-generation-totals", ElectricityGenerationTotals],
   ["wafer-lithography", WaffleLitography],
   ["mineral-prices", MineralPrices],
-  ["tech-sp500-share", TechSp500Share],
   ["bond-issuance", BondIssuance],
   ["sox-index", SoxIndex],
   ["openrouter-tokens", OpenRouterTokens],

@@ -1,39 +1,774 @@
 {
-  "note": "Illustrative placeholder data — replace with sourced figures.",
-  "title": "US data center construction spending",
-  "unit": "USD billions",
-  "series": [
+  "title": "Private data center construction spending",
+  "unit": "USD billions, seasonally adjusted annual rate",
+  "startDate": "2014-01-01",
+  "endDate": "2026-09-01",
+  "note": "Monthly private data center construction spending at a seasonally adjusted annual rate. Source: U.S. Census Bureau, Construction Spending (Value of Construction Put in Place). Values converted from millions to billions of USD; 'p' and 'r' month suffixes in the source CSV mark preliminary and revised figures.",
+  "observations": [
     {
-      "year": "2019",
-      "amountUsdBillions": 9
+      "date": "2014-01-01",
+      "amountUsdBillions": 1.637,
+      "status": null
     },
     {
-      "year": "2020",
-      "amountUsdBillions": 10
+      "date": "2014-02-01",
+      "amountUsdBillions": 1.74,
+      "status": null
     },
     {
-      "year": "2021",
-      "amountUsdBillions": 12
+      "date": "2014-03-01",
+      "amountUsdBillions": 1.68,
+      "status": null
     },
     {
-      "year": "2022",
-      "amountUsdBillions": 15
+      "date": "2014-04-01",
+      "amountUsdBillions": 1.802,
+      "status": null
     },
     {
-      "year": "2023",
-      "amountUsdBillions": 21
+      "date": "2014-05-01",
+      "amountUsdBillions": 1.814,
+      "status": null
     },
     {
-      "year": "2024",
-      "amountUsdBillions": 32
+      "date": "2014-06-01",
+      "amountUsdBillions": 1.747,
+      "status": null
     },
     {
-      "year": "2025",
-      "amountUsdBillions": 48
+      "date": "2014-07-01",
+      "amountUsdBillions": 1.786,
+      "status": null
     },
     {
-      "year": "2026",
-      "amountUsdBillions": 70
+      "date": "2014-08-01",
+      "amountUsdBillions": 1.962,
+      "status": null
+    },
+    {
+      "date": "2014-09-01",
+      "amountUsdBillions": 1.922,
+      "status": null
+    },
+    {
+      "date": "2014-10-01",
+      "amountUsdBillions": 1.826,
+      "status": null
+    },
+    {
+      "date": "2014-11-01",
+      "amountUsdBillions": 1.952,
+      "status": null
+    },
+    {
+      "date": "2014-12-01",
+      "amountUsdBillions": 1.659,
+      "status": null
+    },
+    {
+      "date": "2015-01-01",
+      "amountUsdBillions": 1.921,
+      "status": null
+    },
+    {
+      "date": "2015-02-01",
+      "amountUsdBillions": 1.934,
+      "status": null
+    },
+    {
+      "date": "2015-03-01",
+      "amountUsdBillions": 2.136,
+      "status": null
+    },
+    {
+      "date": "2015-04-01",
+      "amountUsdBillions": 2.308,
+      "status": null
+    },
+    {
+      "date": "2015-05-01",
+      "amountUsdBillions": 3.343,
+      "status": null
+    },
+    {
+      "date": "2015-06-01",
+      "amountUsdBillions": 3.93,
+      "status": null
+    },
+    {
+      "date": "2015-07-01",
+      "amountUsdBillions": 2.684,
+      "status": null
+    },
+    {
+      "date": "2015-08-01",
+      "amountUsdBillions": 2.837,
+      "status": null
+    },
+    {
+      "date": "2015-09-01",
+      "amountUsdBillions": 2.8,
+      "status": null
+    },
+    {
+      "date": "2015-10-01",
+      "amountUsdBillions": 2.754,
+      "status": null
+    },
+    {
+      "date": "2015-11-01",
+      "amountUsdBillions": 2.975,
+      "status": null
+    },
+    {
+      "date": "2015-12-01",
+      "amountUsdBillions": 3.094,
+      "status": null
+    },
+    {
+      "date": "2016-01-01",
+      "amountUsdBillions": 3.155,
+      "status": null
+    },
+    {
+      "date": "2016-02-01",
+      "amountUsdBillions": 3.798,
+      "status": null
+    },
+    {
+      "date": "2016-03-01",
+      "amountUsdBillions": 4.118,
+      "status": null
+    },
+    {
+      "date": "2016-04-01",
+      "amountUsdBillions": 4.415,
+      "status": null
+    },
+    {
+      "date": "2016-05-01",
+      "amountUsdBillions": 4.15,
+      "status": null
+    },
+    {
+      "date": "2016-06-01",
+      "amountUsdBillions": 4.555,
+      "status": null
+    },
+    {
+      "date": "2016-07-01",
+      "amountUsdBillions": 4.247,
+      "status": null
+    },
+    {
+      "date": "2016-08-01",
+      "amountUsdBillions": 4.581,
+      "status": null
+    },
+    {
+      "date": "2016-09-01",
+      "amountUsdBillions": 4.22,
+      "status": null
+    },
+    {
+      "date": "2016-10-01",
+      "amountUsdBillions": 3.703,
+      "status": null
+    },
+    {
+      "date": "2016-11-01",
+      "amountUsdBillions": 3.956,
+      "status": null
+    },
+    {
+      "date": "2016-12-01",
+      "amountUsdBillions": 4.464,
+      "status": null
+    },
+    {
+      "date": "2017-01-01",
+      "amountUsdBillions": 3.988,
+      "status": null
+    },
+    {
+      "date": "2017-02-01",
+      "amountUsdBillions": 4.216,
+      "status": null
+    },
+    {
+      "date": "2017-03-01",
+      "amountUsdBillions": 3.99,
+      "status": null
+    },
+    {
+      "date": "2017-04-01",
+      "amountUsdBillions": 4.233,
+      "status": null
+    },
+    {
+      "date": "2017-05-01",
+      "amountUsdBillions": 5.032,
+      "status": null
+    },
+    {
+      "date": "2017-06-01",
+      "amountUsdBillions": 4.577,
+      "status": null
+    },
+    {
+      "date": "2017-07-01",
+      "amountUsdBillions": 4.665,
+      "status": null
+    },
+    {
+      "date": "2017-08-01",
+      "amountUsdBillions": 4.393,
+      "status": null
+    },
+    {
+      "date": "2017-09-01",
+      "amountUsdBillions": 4.686,
+      "status": null
+    },
+    {
+      "date": "2017-10-01",
+      "amountUsdBillions": 4.963,
+      "status": null
+    },
+    {
+      "date": "2017-11-01",
+      "amountUsdBillions": 5.46,
+      "status": null
+    },
+    {
+      "date": "2017-12-01",
+      "amountUsdBillions": 5.739,
+      "status": null
+    },
+    {
+      "date": "2018-01-01",
+      "amountUsdBillions": 6.078,
+      "status": null
+    },
+    {
+      "date": "2018-02-01",
+      "amountUsdBillions": 6.236,
+      "status": null
+    },
+    {
+      "date": "2018-03-01",
+      "amountUsdBillions": 6.469,
+      "status": null
+    },
+    {
+      "date": "2018-04-01",
+      "amountUsdBillions": 6.562,
+      "status": null
+    },
+    {
+      "date": "2018-05-01",
+      "amountUsdBillions": 6.987,
+      "status": null
+    },
+    {
+      "date": "2018-06-01",
+      "amountUsdBillions": 7.055,
+      "status": null
+    },
+    {
+      "date": "2018-07-01",
+      "amountUsdBillions": 7.452,
+      "status": null
+    },
+    {
+      "date": "2018-08-01",
+      "amountUsdBillions": 7.004,
+      "status": null
+    },
+    {
+      "date": "2018-09-01",
+      "amountUsdBillions": 6.287,
+      "status": null
+    },
+    {
+      "date": "2018-10-01",
+      "amountUsdBillions": 7.864,
+      "status": null
+    },
+    {
+      "date": "2018-11-01",
+      "amountUsdBillions": 7.103,
+      "status": null
+    },
+    {
+      "date": "2018-12-01",
+      "amountUsdBillions": 8.048,
+      "status": null
+    },
+    {
+      "date": "2019-01-01",
+      "amountUsdBillions": 8.116,
+      "status": null
+    },
+    {
+      "date": "2019-02-01",
+      "amountUsdBillions": 8.034,
+      "status": null
+    },
+    {
+      "date": "2019-03-01",
+      "amountUsdBillions": 7.64,
+      "status": null
+    },
+    {
+      "date": "2019-04-01",
+      "amountUsdBillions": 7.849,
+      "status": null
+    },
+    {
+      "date": "2019-05-01",
+      "amountUsdBillions": 8.74,
+      "status": null
+    },
+    {
+      "date": "2019-06-01",
+      "amountUsdBillions": 8.885,
+      "status": null
+    },
+    {
+      "date": "2019-07-01",
+      "amountUsdBillions": 8.826,
+      "status": null
+    },
+    {
+      "date": "2019-08-01",
+      "amountUsdBillions": 8.829,
+      "status": null
+    },
+    {
+      "date": "2019-09-01",
+      "amountUsdBillions": 8.12,
+      "status": null
+    },
+    {
+      "date": "2019-10-01",
+      "amountUsdBillions": 9.123,
+      "status": null
+    },
+    {
+      "date": "2019-11-01",
+      "amountUsdBillions": 9.609,
+      "status": null
+    },
+    {
+      "date": "2019-12-01",
+      "amountUsdBillions": 7.92,
+      "status": null
+    },
+    {
+      "date": "2020-01-01",
+      "amountUsdBillions": 9.443,
+      "status": null
+    },
+    {
+      "date": "2020-02-01",
+      "amountUsdBillions": 9.696,
+      "status": null
+    },
+    {
+      "date": "2020-03-01",
+      "amountUsdBillions": 9.445,
+      "status": null
+    },
+    {
+      "date": "2020-04-01",
+      "amountUsdBillions": 8.932,
+      "status": null
+    },
+    {
+      "date": "2020-05-01",
+      "amountUsdBillions": 8.695,
+      "status": null
+    },
+    {
+      "date": "2020-06-01",
+      "amountUsdBillions": 8.973,
+      "status": null
+    },
+    {
+      "date": "2020-07-01",
+      "amountUsdBillions": 8.75,
+      "status": null
+    },
+    {
+      "date": "2020-08-01",
+      "amountUsdBillions": 9.102,
+      "status": null
+    },
+    {
+      "date": "2020-09-01",
+      "amountUsdBillions": 10.101,
+      "status": null
+    },
+    {
+      "date": "2020-10-01",
+      "amountUsdBillions": 9.29,
+      "status": null
+    },
+    {
+      "date": "2020-11-01",
+      "amountUsdBillions": 9.229,
+      "status": null
+    },
+    {
+      "date": "2020-12-01",
+      "amountUsdBillions": 9.199,
+      "status": null
+    },
+    {
+      "date": "2021-01-01",
+      "amountUsdBillions": 9.257,
+      "status": null
+    },
+    {
+      "date": "2021-02-01",
+      "amountUsdBillions": 9.061,
+      "status": null
+    },
+    {
+      "date": "2021-03-01",
+      "amountUsdBillions": 10.274,
+      "status": null
+    },
+    {
+      "date": "2021-04-01",
+      "amountUsdBillions": 9.401,
+      "status": null
+    },
+    {
+      "date": "2021-05-01",
+      "amountUsdBillions": 9.326,
+      "status": null
+    },
+    {
+      "date": "2021-06-01",
+      "amountUsdBillions": 9.312,
+      "status": null
+    },
+    {
+      "date": "2021-07-01",
+      "amountUsdBillions": 9.752,
+      "status": null
+    },
+    {
+      "date": "2021-08-01",
+      "amountUsdBillions": 10.495,
+      "status": null
+    },
+    {
+      "date": "2021-09-01",
+      "amountUsdBillions": 10.834,
+      "status": null
+    },
+    {
+      "date": "2021-10-01",
+      "amountUsdBillions": 9.686,
+      "status": null
+    },
+    {
+      "date": "2021-11-01",
+      "amountUsdBillions": 10.578,
+      "status": null
+    },
+    {
+      "date": "2021-12-01",
+      "amountUsdBillions": 11.324,
+      "status": null
+    },
+    {
+      "date": "2022-01-01",
+      "amountUsdBillions": 10.959,
+      "status": null
+    },
+    {
+      "date": "2022-02-01",
+      "amountUsdBillions": 10.564,
+      "status": null
+    },
+    {
+      "date": "2022-03-01",
+      "amountUsdBillions": 11.307,
+      "status": null
+    },
+    {
+      "date": "2022-04-01",
+      "amountUsdBillions": 12.16,
+      "status": null
+    },
+    {
+      "date": "2022-05-01",
+      "amountUsdBillions": 12.126,
+      "status": null
+    },
+    {
+      "date": "2022-06-01",
+      "amountUsdBillions": 12.19,
+      "status": null
+    },
+    {
+      "date": "2022-07-01",
+      "amountUsdBillions": 12.751,
+      "status": null
+    },
+    {
+      "date": "2022-08-01",
+      "amountUsdBillions": 13.142,
+      "status": null
+    },
+    {
+      "date": "2022-09-01",
+      "amountUsdBillions": 14.571,
+      "status": null
+    },
+    {
+      "date": "2022-10-01",
+      "amountUsdBillions": 12.816,
+      "status": null
+    },
+    {
+      "date": "2022-11-01",
+      "amountUsdBillions": 13.855,
+      "status": null
+    },
+    {
+      "date": "2022-12-01",
+      "amountUsdBillions": 14.244,
+      "status": null
+    },
+    {
+      "date": "2023-01-01",
+      "amountUsdBillions": 15.589,
+      "status": null
+    },
+    {
+      "date": "2023-02-01",
+      "amountUsdBillions": 17.92,
+      "status": null
+    },
+    {
+      "date": "2023-03-01",
+      "amountUsdBillions": 18.015,
+      "status": null
+    },
+    {
+      "date": "2023-04-01",
+      "amountUsdBillions": 17.943,
+      "status": null
+    },
+    {
+      "date": "2023-05-01",
+      "amountUsdBillions": 18.232,
+      "status": null
+    },
+    {
+      "date": "2023-06-01",
+      "amountUsdBillions": 18.735,
+      "status": null
+    },
+    {
+      "date": "2023-07-01",
+      "amountUsdBillions": 19.641,
+      "status": null
+    },
+    {
+      "date": "2023-08-01",
+      "amountUsdBillions": 20.498,
+      "status": null
+    },
+    {
+      "date": "2023-09-01",
+      "amountUsdBillions": 21.285,
+      "status": null
+    },
+    {
+      "date": "2023-10-01",
+      "amountUsdBillions": 23.72,
+      "status": null
+    },
+    {
+      "date": "2023-11-01",
+      "amountUsdBillions": 23.864,
+      "status": null
+    },
+    {
+      "date": "2023-12-01",
+      "amountUsdBillions": 24.238,
+      "status": null
+    },
+    {
+      "date": "2024-01-01",
+      "amountUsdBillions": 26.412,
+      "status": null
+    },
+    {
+      "date": "2024-02-01",
+      "amountUsdBillions": 28.319,
+      "status": null
+    },
+    {
+      "date": "2024-03-01",
+      "amountUsdBillions": 30.172,
+      "status": null
+    },
+    {
+      "date": "2024-04-01",
+      "amountUsdBillions": 28.069,
+      "status": null
+    },
+    {
+      "date": "2024-05-01",
+      "amountUsdBillions": 32.271,
+      "status": null
+    },
+    {
+      "date": "2024-06-01",
+      "amountUsdBillions": 35.304,
+      "status": null
+    },
+    {
+      "date": "2024-07-01",
+      "amountUsdBillions": 36.124,
+      "status": null
+    },
+    {
+      "date": "2024-08-01",
+      "amountUsdBillions": 36.668,
+      "status": null
+    },
+    {
+      "date": "2024-09-01",
+      "amountUsdBillions": 37.576,
+      "status": null
+    },
+    {
+      "date": "2024-10-01",
+      "amountUsdBillions": 40.048,
+      "status": null
+    },
+    {
+      "date": "2024-11-01",
+      "amountUsdBillions": 40.951,
+      "status": null
+    },
+    {
+      "date": "2024-12-01",
+      "amountUsdBillions": 44.703,
+      "status": null
+    },
+    {
+      "date": "2025-01-01",
+      "amountUsdBillions": 45.341,
+      "status": null
+    },
+    {
+      "date": "2025-02-01",
+      "amountUsdBillions": 46.409,
+      "status": null
+    },
+    {
+      "date": "2025-03-01",
+      "amountUsdBillions": 46.593,
+      "status": null
+    },
+    {
+      "date": "2025-04-01",
+      "amountUsdBillions": 52.818,
+      "status": null
+    },
+    {
+      "date": "2025-05-01",
+      "amountUsdBillions": 48.21,
+      "status": null
+    },
+    {
+      "date": "2025-06-01",
+      "amountUsdBillions": 46.85,
+      "status": null
+    },
+    {
+      "date": "2025-07-01",
+      "amountUsdBillions": 47.81,
+      "status": null
+    },
+    {
+      "date": "2025-08-01",
+      "amountUsdBillions": 49.052,
+      "status": null
+    },
+    {
+      "date": "2025-09-01",
+      "amountUsdBillions": 50.7,
+      "status": null
+    },
+    {
+      "date": "2025-10-01",
+      "amountUsdBillions": 54.26,
+      "status": null
+    },
+    {
+      "date": "2025-11-01",
+      "amountUsdBillions": 53.043,
+      "status": null
+    },
+    {
+      "date": "2025-12-01",
+      "amountUsdBillions": 55.461,
+      "status": null
+    },
+    {
+      "date": "2026-01-01",
+      "amountUsdBillions": 56.211,
+      "status": null
+    },
+    {
+      "date": "2026-02-01",
+      "amountUsdBillions": 57.361,
+      "status": null
+    },
+    {
+      "date": "2026-03-01",
+      "amountUsdBillions": 58.121,
+      "status": null
+    },
+    {
+      "date": "2026-04-01",
+      "amountUsdBillions": 61.859,
+      "status": null
+    },
+    {
+      "date": "2026-05-01",
+      "amountUsdBillions": 65.688,
+      "status": null
+    },
+    {
+      "date": "2026-06-01",
+      "amountUsdBillions": 72.695,
+      "status": null
+    },
+    {
+      "date": "2026-07-01",
+      "amountUsdBillions": 80.718,
+      "status": "revised"
+    },
+    {
+      "date": "2026-08-01",
+      "amountUsdBillions": 88.815,
+      "status": "revised"
+    },
+    {
+      "date": "2026-09-01",
+      "amountUsdBillions": 96.462,
+      "status": "preliminary"
     }
   ]
 }
