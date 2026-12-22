@@ -1,5 +1,6 @@
 import { CapexBarchart } from "@/components/charts/CapexBarchart";
 import { TrainingComputeRidgeline } from "@/components/charts/TrainingComputeRidgeline";
+import { SoxIndex } from "@/components/charts/SoxIndex";
 import { BondIssuance } from "@/components/charts/BondIssuance";
 import { OpenRouterTokens } from "@/components/charts/OpenRouterTokens";
 import { OpenRouterWeeklyTokens } from "@/components/charts/OpenRouterWeeklyTokens";
@@ -44,6 +45,14 @@ export function Introduction() {
           workloads that compute has to support.
         </p>
         <TrainingComputeRidgeline class="w-full" />
+      </Topic>
+      <Topic title="Chip stocks: the SOX index">
+        <p class="text-sm leading-relaxed text-ink-soft">
+          Equity investors have repriced the companies that make the chips. The PHLX Semiconductor
+          Index (SOX) rose more than fivefold from its level just before ChatGPT’s release to a
+          June 2026 peak, then fell back as the rally cooled.
+        </p>
+        <SoxIndex class="w-full" />
       </Topic>
       <Topic title="Hyperscaler capital spending">
         <p class="text-sm leading-relaxed text-ink-soft">
