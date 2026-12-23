@@ -10,6 +10,7 @@ export function CriticalMineralsHeatmap({ class: className = "", detailed = fals
   return (
     <Chart
       detailed={detailed}
+      draft
       id="critical-minerals"
       class={`h-full ${className}`}
       title="Critical minerals production"

@@ -197,6 +197,7 @@ export function MineralPrices({ class: className = "", detailed = false }) {
       id="mineral-prices"
       class={className}
       detailed={detailed}
+      draft
       title="Monthly prices for selected metals and minerals"
       description={`Monthly benchmark prices from ${formatMonth(dates[0])} to ${formatMonth(dates[1])}.`}
       caption={

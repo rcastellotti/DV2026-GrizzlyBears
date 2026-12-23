@@ -124,6 +124,7 @@ export function ElectricityGenerationMix({ class: className = "", detailed = fal
   return (
     <Chart
       detailed={detailed}
+      draft
       id="electricity-generation-mix"
       class={className}
       title="Electricity production by source"

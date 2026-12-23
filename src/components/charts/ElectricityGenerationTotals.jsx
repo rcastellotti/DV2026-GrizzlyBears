@@ -73,6 +73,7 @@ export function ElectricityGenerationTotals({ class: className = "", detailed = 
   return (
     <Chart
       detailed={detailed}
+      draft
       id="electricity-generation-totals"
       class={className}
       title="Total electricity production"

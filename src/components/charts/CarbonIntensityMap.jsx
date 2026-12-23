@@ -59,6 +59,7 @@ export function CarbonIntensityMap({ class: className = "", detailed = false }) 
     <Chart
       id="electricity-carbon-map"
       detailed={detailed}
+      draft
       class={className}
       title="Where does electricity emit the most carbon?"
       description={
@@ -96,10 +97,10 @@ export function CarbonIntensityMap({ class: className = "", detailed = false }) 
           </p>
           <p>
             Countries are filled by their national average, which is not the carbon intensity of any
-            single data centre. Grey countries have no value in the file. {undrawn} countries and
+            single data centre. Countries with no value in the file are grey. {undrawn} countries and
             territories in the data are too small to appear at this map resolution (Singapore,
             Malta, Bahrain, Hong Kong and several island states, among others). They are in the
-            boxplot of Assignment 2, not on the map. The scale tops out well above the rest at
+            boxplot in this chapter, not on the map. The scale tops out well above the rest at
             Turkmenistan, with {Math.round(byIso3.get("TKM").intensityGco2ePerKwh)} gCO₂e/kWh.
           </p>
         </>
@@ -136,7 +137,7 @@ export function CarbonIntensityMap({ class: className = "", detailed = false }) 
           public domain)
         </>
       }
-      sourceNote="Same 2024 Ember values as the boxplot of Assignment 2. Antarctica is left out."
+      sourceNote="Same 2024 Ember values as the boxplot in this chapter. Antarctica is left out."
     >
       <div ref={frame} class="relative" onPointerLeave={() => setHover(null)}>
         <svg

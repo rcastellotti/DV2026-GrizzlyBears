@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import { axisBottom, axisLeft, max, scaleBand, scaleLinear, select } from "d3";
 import quarterlyCapex from "@/data/quarterly-capex.json";
 import { Chart } from "@/components/Chart";
+import { pointTooltip } from "./pointTooltip";
 
 export function CapexBarchart({ class: className = "", detailed = false }) {
   const title = "Hyperscaler aggregate capital spending (MSFT, GOOG, AMZN, META, ORCL)";
   const description = "Combined quarterly capital expenditure, 2016–2026 (USD billions).";
   const takeaway = "Quarterly cash spending accelerated after 2023.";
-  const source = "SEC EDGAR Company Facts and Amazon’s 2017 Q2 10-Q";
   const categoryKey = "quarter";
   const valueKey = "totalUsdBillions";
   const valuePrefix = "$";
@@ -66,7 +66,8 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
           .tickFormat((category) => category.slice(0, 4)),
       );
 
-    svg
+    const tooltip = pointTooltip(svg, plotContainer.current, height);
+    const bars = svg
       .append("g")
       .selectAll("rect")
       .data(reported, (datum) => datum[categoryKey])
@@ -76,11 +77,20 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
       .attr("y", (datum) => y(datum[valueKey]))
       .attr("height", (datum) => y(0) - y(datum[valueKey]))
       .attr("fill", (datum) => (datum[categoryKey] >= highlightAfter ? afterColor : beforeColor))
-      .append("title")
-      .text(
-        (datum) =>
-          `${datum[categoryKey]} · ${valuePrefix}${datum[valueKey].toFixed(1)}${valueSuffix}`,
-      );
+      .attr("tabindex", 0);
+
+    bars
+      .on("pointerenter focus", function (_, datum) {
+        select(this).attr("stroke", "var(--color-ink)").attr("stroke-width", 1);
+        tooltip.show(x(datum[categoryKey]) + x.bandwidth() / 2, y(datum[valueKey]), [
+          `${datum[categoryKey]}`,
+          `${valuePrefix}${datum[valueKey].toFixed(1)}${valueSuffix}`,
+        ]);
+      })
+      .on("pointerleave blur", function () {
+        select(this).attr("stroke", null).attr("stroke-width", null);
+        tooltip.hide();
+      });
 
     const releaseX = x(highlightAfter) - (x.step() - x.bandwidth()) / 2;
     const releaseMarker = svg.append("g").attr("pointer-events", "none");
@@ -126,7 +136,27 @@ export function CapexBarchart({ class: className = "", detailed = false }) {
           </span>
         </>
       }
-      source={source}
+      source={
+        <>
+          <a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces">
+            SEC EDGAR Company Facts
+          </a>
+          {" · "}
+          <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872417000100/amzn-20170630x10q.htm">
+            Amazon 2017 Q2 10-Q
+          </a>
+        </>
+      }
+      sourceNote={
+        <>
+          Extracted by{" "}
+          <a href={`${__REPO__}/blob/HEAD/extractors/capexes.py`}>
+            <code>extractors/capexes.py</code>
+          </a>
+          . Cash paid for property and equipment, grouped by calendar quarter; totals are shown only
+          when all five companies have reported.
+        </>
+      }
     >
       <div ref={plotContainer} class="min-h-[24rem] flex-1">
         <svg ref={svgRef} class="block h-full w-full" />

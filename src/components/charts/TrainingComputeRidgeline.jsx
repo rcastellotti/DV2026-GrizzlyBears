@@ -1,16 +1,5 @@
 import { useEffect, useRef, useState } from "preact/hooks";
-import {
-  area,
-  axisBottom,
-  extent,
-  max,
-  median,
-  range,
-  scaleLinear,
-  select,
-  utcFormat,
-  utcParse,
-} from "d3";
+import { area, axisBottom, extent, max, median, range, scaleLinear, select, utcFormat, utcParse } from "d3";
 import dataset from "@/data/ai-training-compute.json";
 import { Chart, ChartHint } from "@/components/Chart";
 import { pointTooltip } from "./pointTooltip";
@@ -112,8 +101,7 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
     const markers = svg.append("g");
 
     ridges.forEach(({ label, models, median: middle, density }, index) => {
-      const baseline =
-        firstBaseline + index * rowHeight + (index === ridges.length - 1 ? lastRowGap : 0);
+      const baseline = firstBaseline + index * rowHeight + (index === ridges.length - 1 ? lastRowGap : 0);
       const ridge = svg.append("g");
       ridge
         .append("line")
@@ -158,10 +146,7 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
         .attr("x1", x(middle))
         .attr("x2", x(middle))
         .attr("y1", baseline)
-        .attr(
-          "y2",
-          baseline - Math.max(10, densityHeight(estimateDensity(models, bandwidth, middle))),
-        )
+        .attr("y2", baseline - Math.max(10, densityHeight(estimateDensity(models, bandwidth, middle))))
         .attr("stroke", colors[index])
         .attr("stroke-width", 2.5)
         .attr("stroke-dasharray", "3,2")
@@ -204,45 +189,41 @@ export function TrainingComputeRidgeline({ class: className = "", detailed = fal
       id="ai-training-compute"
       detailed={detailed}
       class={className}
-      title="How much computation goes into training AI?"
+      title="How Much Computation Goes Into Training AI?"
       description={`Training-compute distributions for ${dataset.models.length} notable AI models published in ${dataset.startYear}–${dataset.endYear}, grouped into two-year periods. The label n shows how many models are included in each period.`}
       intro="A shift to the right means more computation per model—the workload that chips and data centres must support."
       details={
         <>
           <p>
-            Each ridge shows a smoothed distribution; dots show models and dashed markers show
-            medians. FLOP counts total floating-point operations.
+            Each ridge shows a smoothed distribution; dots show models and dashed markers show medians. FLOP counts
+            total floating-point operations.
           </p>
           <p>
-            Think of each model dot as the center of a small bell curve. Gaussian smoothing adds
-            those bell curves together to show where models cluster. Each ridge has the same total
-            area, so taller peaks show tighter clusters within that period.
+            Think of each model dot as the center of a small bell curve. Gaussian smoothing adds those bell curves
+            together to show where models cluster. Each ridge has the same total area, so taller peaks show tighter
+            clusters within that period.
           </p>
           <p>
-            Bandwidth controls how wide each bell curve is. A smaller bandwidth brings out local
-            bumps, while a larger one blends nearby clusters. Here the bandwidth is {bandwidth}.
+            Bandwidth controls how wide each bell curve is. A smaller bandwidth brings out local bumps, while a larger
+            one blends nearby clusters. Here the bandwidth is {bandwidth}.
           </p>
           <p>
-            This is a selected sample of notable models, not all AI training.{" "}
-            {dataset.excludedMissingCompute} models in the period lack a usable compute value and
-            are excluded.
+            This is a selected sample of notable models, not all AI training. {dataset.excludedMissingCompute} models in
+            the period lack a usable compute value and are excluded.
           </p>
         </>
       }
-      caption={
-        <ChartHint>Hover over or focus a dot to inspect a model’s training compute.</ChartHint>
-      }
+      caption={<ChartHint>Hover over or focus a dot to inspect a model’s training compute.</ChartHint>}
       source={
         <>
-          {" "}
-          <a href="https://epoch.ai/data/ai-models">Epoch AI – Notable AI models</a>
+          <a href="https://epoch.ai/data/ai-models">Epoch AI, ‘Data on AI models’</a>
           {" · "}
-          <a href="https://epoch.ai/data/ai-models-documentation/estimation">
-            Compute estimation methodology
-          </a>{" "}
+          <a href="https://epoch.ai/data/ai-models-documentation/estimation">Compute estimation methodology</a>
+          {" · "}
+          Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
         </>
       }
-      sourceNote={`Publication date determines the period. Only positive, finite training-compute values are included. Downloaded ${downloadDate}.`}
+      sourceNote={`Epoch AI, ‘Data on AI models’. Published online at epoch.ai. Retrieved from ‘https://epoch.ai/data/ai-models’ [online resource]. Accessed ${downloadDate}. Publication date determines the period. Only positive, finite training-compute values are included.`}
     >
       <div ref={scrollArea} class="overflow-x-auto" tabIndex={0}>
         <svg ref={plot} class="block w-full min-w-[660px]" height={height} />

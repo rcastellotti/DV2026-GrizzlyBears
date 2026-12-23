@@ -1,3 +1,5 @@
+import { PageNav } from "@/components/PageNav";
+
 const basePath = import.meta.env.BASE_URL;
 
 export function Home() {
@@ -30,9 +32,9 @@ export function Home() {
         <div class="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
           <a
             class="inline-block border border-ink bg-ink px-4 py-2 tracking-[0.04em] text-paper uppercase hover:bg-blue hover:text-ink text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-graphite"
-            href={`${basePath}assignment1/`}
+            href={`${basePath}introduction/`}
           >
-            Open the notebook
+            Start reading
           </a>
           <p class="text-xs text-ink-faint">
             or{" "}
@@ -42,6 +44,7 @@ export function Home() {
           </p>
         </div>
       </div>
+      <PageNav current="" class="mt-4" />
     </section>
   );
 }
