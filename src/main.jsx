@@ -4,6 +4,7 @@ import { Home } from "./pages/Home";
 import { Introduction } from "./pages/Introduction";
 import { SupplyChain } from "./pages/SupplyChain";
 import { RealWorld } from "./pages/RealWorld";
+import { Access } from "./pages/Access";
 import { Conclusion } from "./pages/Conclusion";
 import { ChartPage } from "./pages/ChartPage";
 import { About } from "./pages/About";
@@ -24,6 +25,7 @@ function App() {
             <Route path={`${basePath}introduction/`} component={Introduction} />
             <Route path={`${basePath}supply-chain/`} component={SupplyChain} />
             <Route path={`${basePath}real-world/`} component={RealWorld} />
+            <Route path={`${basePath}access/`} component={Access} />
             <Route path={`${basePath}conclusion/`} component={Conclusion} />
             <Route path={`${basePath}charts/:slug/`} component={ChartPage} />
             <Route path={`${basePath}about/`} component={About} />
