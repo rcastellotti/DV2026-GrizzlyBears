@@ -1,0 +1,288 @@
+[
+  {
+    "code": "eng",
+    "language": "English",
+    "article1": "All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.",
+    "article1Tokens": {
+      "openai": 33,
+      "mistral": 34
+    },
+    "declarationTokens": {
+      "openai": 1881,
+      "mistral": 1923
+    }
+  },
+  {
+    "code": "ita",
+    "language": "Italian",
+    "article1": "Tutti gli esseri umani nascono liberi ed eguali in dignità e diritti. Essi sono dotati di ragione e di coscienza e devono agire gli uni verso gli altri in spirito di fratellanza.",
+    "article1Tokens": {
+      "openai": 51,
+      "mistral": 39
+    },
+    "declarationTokens": {
+      "openai": 2853,
+      "mistral": 2369
+    }
+  },
+  {
+    "code": "spa",
+    "language": "Spanish",
+    "article1": "Todos los seres humanos nacen libres e iguales en dignidad y derechos y, dotados como están de razón y conciencia, deben comportarse fraternalmente los unos con los otros.",
+    "article1Tokens": {
+      "openai": 38,
+      "mistral": 36
+    },
+    "declarationTokens": {
+      "openai": 2319,
+      "mistral": 2250
+    }
+  },
+  {
+    "code": "fra",
+    "language": "French",
+    "article1": "Tous les êtres humains naissent libres et égaux en dignité et en droits. Ils sont doués de raison et de conscience et doivent agir les uns envers les autres dans un esprit de fraternité.",
+    "article1Tokens": {
+      "openai": 41,
+      "mistral": 40
+    },
+    "declarationTokens": {
+      "openai": 2501,
+      "mistral": 2424
+    }
+  },
+  {
+    "code": "deu_1996",
+    "language": "German",
+    "article1": "Alle Menschen sind frei und gleich an Würde und Rechten geboren. Sie sind mit Vernunft und Gewissen begabt und sollen einander im Geist der Brüderlichkeit begegnen.",
+    "article1Tokens": {
+      "openai": 38,
+      "mistral": 36
+    },
+    "declarationTokens": {
+      "openai": 2381,
+      "mistral": 2247
+    }
+  },
+  {
+    "code": "por_PT",
+    "language": "Portuguese",
+    "article1": "Todos os seres humanos nascem livres e iguais em dignidade e em direitos. Dotados de razão e de consciência, devem agir uns para com os outros em espírito de fraternidade.",
+    "article1Tokens": {
+      "openai": 37,
+      "mistral": 36
+    },
+    "declarationTokens": {
+      "openai": 2279,
+      "mistral": 2177
+    }
+  },
+  {
+    "code": "rus",
+    "language": "Russian",
+    "article1": "Все люди рождаются свободными и равными в своем достоинстве и правах. Они наделены разумом и совестью и должны поступать в отношении друг друга в духе братства.",
+    "article1Tokens": {
+      "openai": 41,
+      "mistral": 42
+    },
+    "declarationTokens": {
+      "openai": 2600,
+      "mistral": 2576
+    }
+  },
+  {
+    "code": "arb",
+    "language": "Arabic",
+    "article1": "يولد جميع الناس أحرارًا متساوين في الكرامة والحقوق. وقد وهبوا عقلاً وضميرًا وعليهم أن يعامل بعضهم بعضًا بروح الإخاء.",
+    "article1Tokens": {
+      "openai": 44,
+      "mistral": 42
+    },
+    "declarationTokens": {
+      "openai": 2211,
+      "mistral": 2076
+    }
+  },
+  {
+    "code": "hin",
+    "language": "Hindi",
+    "article1": "सभी मनुष्यों को गौरव और अधिकारों के मामले में जन्मजात स्वतन्त्रता और समानता प्राप्त है । उन्हें बुद्धि और अन्तरात्मा की देन प्राप्त है और परस्पर उन्हें भाईचारे के भाव से बर्ताव करना चाहिए ।",
+    "article1Tokens": {
+      "openai": 54,
+      "mistral": 53
+    },
+    "declarationTokens": {
+      "openai": 3060,
+      "mistral": 3071
+    }
+  },
+  {
+    "code": "ben",
+    "language": "Bengali",
+    "article1": "সমস্ত মানুষ স্বাধীনভাবে সমান মর্যাদা এবং অধিকার নিয়ে জন্মগ্রহণ করে। তাঁদের বিবেক এবং বুদ্ধি আছে; সুতরাং সকলেরই একে অপরের প্রতি ভ্রাতৃত্বসুলভ মনোভাব নিয়ে আচরণ করা উচিত।",
+    "article1Tokens": {
+      "openai": 56,
+      "mistral": 51
+    },
+    "declarationTokens": {
+      "openai": 3139,
+      "mistral": 2836
+    }
+  },
+  {
+    "code": "cmn_hans",
+    "language": "Chinese",
+    "article1": "人人生而自由，在尊严和权利上一律平等。他们赋有理性和良心，并应以兄弟关系的精神相对待。",
+    "article1Tokens": {
+      "openai": 35,
+      "mistral": 34
+    },
+    "declarationTokens": {
+      "openai": 2220,
+      "mistral": 2175
+    }
+  },
+  {
+    "code": "jpn",
+    "language": "Japanese",
+    "article1": "すべての人間は、生まれながらにして自由であり、かつ、尊厳と権利とについて平等である。人間は、理性と良心とを授けられており、互いに同胞の精神をもって行動しなければならない。",
+    "article1Tokens": {
+      "openai": 72,
+      "mistral": 67
+    },
+    "declarationTokens": {
+      "openai": 3474,
+      "mistral": 3152
+    }
+  },
+  {
+    "code": "ind",
+    "language": "Indonesian",
+    "article1": "Semua orang dilahirkan merdeka dan mempunyai martabat dan hak-hak yang sama. Mereka dikaruniai akal dan hati nurani dan hendaknya bergaul satu sama lain dalam semangat persaudaraan.",
+    "article1Tokens": {
+      "openai": 47,
+      "mistral": 47
+    },
+    "declarationTokens": {
+      "openai": 2770,
+      "mistral": 2890
+    }
+  },
+  {
+    "code": "urd",
+    "language": "Urdu",
+    "article1": "تمام انسان آزاد اور حقوق و عزت کے اعتبار سے برابر پیدا ہوئے ہیں۔ انہیں ضمیر اور عقل ودیعت ہوئی ہے۔ اس لئے انہیں ایک دوسرے کے ساتھ بھائی چارے کا سلوک کرنا چاہیئے۔",
+    "article1Tokens": {
+      "openai": 46,
+      "mistral": 43
+    },
+    "declarationTokens": {
+      "openai": 3000,
+      "mistral": 2895
+    }
+  },
+  {
+    "code": "swh",
+    "language": "Swahili",
+    "article1": "Watu wote wamezaliwa huru, hadhi na haki zao ni sawa. Wote wamejaliwa akili na dhamiri, hivyo yapasa watendeane kindugu.",
+    "article1Tokens": {
+      "openai": 36,
+      "mistral": 45
+    },
+    "declarationTokens": {
+      "openai": 2757,
+      "mistral": 3203
+    }
+  },
+  {
+    "code": "amh",
+    "language": "Amharic",
+    "article1": "የሰው ልጅ ሁሉ ሲወለድ ነጻና በክብርና በመብትም እኩልነት ያለው ነው። የተፈጥሮ ማስተዋልና ሕሊና ስላለው አንዱ ሌላውን በወንድማማችነት መንፈስ መመልከት ይገባዋል።",
+    "article1Tokens": {
+      "openai": 187,
+      "mistral": 64
+    },
+    "declarationTokens": {
+      "openai": 9411,
+      "mistral": 3243
+    }
+  },
+  {
+    "code": "tam",
+    "language": "Tamil",
+    "article1": "மனிதப் பிறிவியினர் சகலரும் சுதந்திரமாகவே பிறக்கின்றனர்; அவர்கள் மதிப்பிலும், உரிமைகளிலும் சமமானவர்கள், அவர்கள் நியாயத்தையும் மனச்சாட்சியையும் இயற்பண்பாகப் பெற்றவர்கள். அவர்கள் ஒருவருடனொருவர் சகோதர உணர்வுப் பாங்கில் நடந்துகொள்ளல் வேண்டும்.",
+    "article1Tokens": {
+      "openai": 76,
+      "mistral": 69
+    },
+    "declarationTokens": {
+      "openai": 4513,
+      "mistral": 3933
+    }
+  },
+  {
+    "code": "mya",
+    "language": "Burmese",
+    "article1": "လူတိုင်းသည် တူညီ လွတ်လပ်သော ဂုဏ်သိက္ခာဖြင့် လည်းကောင်း၊ တူညီလွတ်လပ်သော အခွင့်အရေးများဖြင့် လည်းကောင်း၊ မွေးဖွားလာသူများ ဖြစ်သည်။ ထိုသူတို့၌ ပိုင်းခြား ဝေဖန်တတ်သော ဉာဏ်နှင့် ကျင့်ဝတ် သိတတ်သော စိတ်တို့ရှိကြ၍ ထိုသူတို့သည် အချင်းချင်း မေတ္တာထား၍ ဆက်ဆံကျင့်သုံးသင့်၏။",
+    "article1Tokens": {
+      "openai": 134,
+      "mistral": 123
+    },
+    "declarationTokens": {
+      "openai": 8021,
+      "mistral": 7217
+    }
+  },
+  {
+    "code": "tur",
+    "language": "Turkish",
+    "article1": "Bütün insanlar hür, haysiyet ve haklar bakımından eşit doğarlar. Akıl ve vicdana sahiptirler ve birbirlerine karşı kardeşlik zihniyeti ile hareket etmelidirler.",
+    "article1Tokens": {
+      "openai": 46,
+      "mistral": 40
+    },
+    "declarationTokens": {
+      "openai": 2801,
+      "mistral": 2677
+    }
+  },
+  {
+    "code": "vie",
+    "language": "Vietnamese",
+    "article1": "Tất cả mọi người sinh ra đều được tự do và bình đẳng về nhân phẩm và quyền. Mọi con người đều được tạo hoá ban cho lý trí và lương tâm và cần phải đối xử với nhau trong tình bằng hữu.",
+    "article1Tokens": {
+      "openai": 50,
+      "mistral": 50
+    },
+    "declarationTokens": {
+      "openai": 2915,
+      "mistral": 2846
+    }
+  },
+  {
+    "code": "ell_monotonic",
+    "language": "Greek",
+    "article1": "Όλοι οι άνθρωποι γεννιούνται ελεύθεροι και ίσοι στην αξιοπρέπεια και τα δικαιώματα. Είναι προικισμένοι με λογική και συνείδηση, και οφείλουν να συμπεριφέρονται μεταξύ τους με πνεύμα αδελφοσύνης.",
+    "article1Tokens": {
+      "openai": 71,
+      "mistral": 82
+    },
+    "declarationTokens": {
+      "openai": 4122,
+      "mistral": 4573
+    }
+  },
+  {
+    "code": "pol",
+    "language": "Polish",
+    "article1": "Wszyscy ludzie rodzą się wolni i równi pod względem swej godności i swych praw. Są oni obdarzeni rozumem i sumieniem i powinni postępować wobec innych w duchu braterstwa.",
+    "article1Tokens": {
+      "openai": 53,
+      "mistral": 61
+    },
+    "declarationTokens": {
+      "openai": 3424,
+      "mistral": 3846
+    }
+  }
+]

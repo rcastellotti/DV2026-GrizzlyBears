@@ -1,0 +1,2366 @@
+{
+  "startDate": "2024-01-01",
+  "endDate": "2026-12-23",
+  "models": [
+    {
+      "model": "GPT-4 (Mar 2023)",
+      "organization": "OpenAI",
+      "date": "2023-03-14",
+      "eci": 122.77,
+      "low": 118.86,
+      "high": 126.3,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-4 (Jun 2023)",
+      "organization": "OpenAI",
+      "date": "2023-06-13",
+      "eci": 119.91,
+      "low": 116.01,
+      "high": 123.41,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude 2",
+      "organization": "Anthropic",
+      "date": "2023-07-11",
+      "eci": 117.43,
+      "low": 112.81,
+      "high": 121.53,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Instant",
+      "organization": "Anthropic",
+      "date": "2023-08-09",
+      "eci": 114.31,
+      "low": 107.53,
+      "high": 120.22,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Yi-34B",
+      "organization": "01.AI",
+      "date": "2023-11-02",
+      "eci": 110.19,
+      "low": 104.29,
+      "high": 115.37,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GPT-3.5 Turbo (Nov 2023)",
+      "organization": "OpenAI",
+      "date": "2023-11-06",
+      "eci": 112.23,
+      "low": 106.45,
+      "high": 117.27,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude 2.1",
+      "organization": "Anthropic",
+      "date": "2023-11-21",
+      "eci": 116.5,
+      "low": 111.38,
+      "high": 121.03,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Mixtral 8x7B",
+      "organization": "Mistral AI",
+      "date": "2023-12-11",
+      "eci": 113.41,
+      "low": 108.44,
+      "high": 117.88,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini 1.0 Pro",
+      "organization": "Google DeepMind",
+      "date": "2023-12-13",
+      "eci": 114.58,
+      "low": 109.25,
+      "high": 119.11,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-4 Turbo (Nov 2023)",
+      "organization": "OpenAI",
+      "date": "2024-01-25",
+      "eci": 124.97,
+      "low": 121.78,
+      "high": 128.0,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-3.5 Turbo (Jan 2024)",
+      "organization": "OpenAI",
+      "date": "2024-01-25",
+      "eci": 111.42,
+      "low": 105.61,
+      "high": 116.59,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Mistral Large",
+      "organization": "Mistral AI",
+      "date": "2024-02-26",
+      "eci": 120.36,
+      "low": 116.19,
+      "high": 124.11,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude 3 Opus",
+      "organization": "Anthropic",
+      "date": "2024-02-29",
+      "eci": 125.91,
+      "low": 123.03,
+      "high": 128.6,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude 3 Sonnet",
+      "organization": "Anthropic",
+      "date": "2024-02-29",
+      "eci": 120.13,
+      "low": 116.24,
+      "high": 123.83,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude 3 Haiku",
+      "organization": "Anthropic",
+      "date": "2024-03-07",
+      "eci": 118.14,
+      "low": 113.89,
+      "high": 121.93,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-4 Turbo (Apr 2024)",
+      "organization": "OpenAI",
+      "date": "2024-04-09",
+      "eci": 126.25,
+      "low": 123.16,
+      "high": 129.09,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Mixtral 8x22B",
+      "organization": "Mistral AI",
+      "date": "2024-04-17",
+      "eci": 119.09,
+      "low": 114.93,
+      "high": 122.84,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Llama 3-70B",
+      "organization": "Meta AI",
+      "date": "2024-04-18",
+      "eci": 121.59,
+      "low": 117.78,
+      "high": 125.01,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "phi-3-small 7.4B",
+      "organization": "Microsoft",
+      "date": "2024-04-23",
+      "eci": 116.16,
+      "low": 110.45,
+      "high": 121.88,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "phi-3-medium 14B",
+      "organization": "Microsoft",
+      "date": "2024-04-23",
+      "eci": 114.2,
+      "low": 109.21,
+      "high": 118.78,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "phi-3-mini 3.8B",
+      "organization": "Microsoft",
+      "date": "2024-04-23",
+      "eci": 110.23,
+      "low": 103.8,
+      "high": 116.01,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "DeepSeek-V2 (MoE-236B, May 2024)",
+      "organization": "DeepSeek",
+      "date": "2024-05-07",
+      "eci": 120.66,
+      "low": 113.66,
+      "high": 127.73,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-4o (May 2024)",
+      "organization": "OpenAI",
+      "date": "2024-05-13",
+      "eci": 128.56,
+      "low": 125.79,
+      "high": 131.16,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 1.5 Pro (May 2024)",
+      "organization": "Google DeepMind",
+      "date": "2024-05-14",
+      "eci": 125.91,
+      "low": 122.7,
+      "high": 128.86,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 1.5 Flash (May 2024)",
+      "organization": "Google DeepMind",
+      "date": "2024-05-23",
+      "eci": 120.79,
+      "low": 116.79,
+      "high": 124.27,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen2-72B",
+      "organization": "Alibaba",
+      "date": "2024-06-07",
+      "eci": 122.73,
+      "low": 119.13,
+      "high": 126.08,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude 3.5 Sonnet",
+      "organization": "Anthropic",
+      "date": "2024-06-20",
+      "eci": 130.0,
+      "low": null,
+      "high": null,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemma 2 27B",
+      "organization": "Google DeepMind",
+      "date": "2024-06-24",
+      "eci": 119.05,
+      "low": 114.74,
+      "high": 122.88,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Gemma 2 9B",
+      "organization": "Google DeepMind",
+      "date": "2024-06-24",
+      "eci": 112.06,
+      "low": 105.67,
+      "high": 117.54,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GPT-4o mini",
+      "organization": "OpenAI",
+      "date": "2024-07-18",
+      "eci": 123.4,
+      "low": 119.91,
+      "high": 126.51,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Mistral NeMo",
+      "organization": "Mistral AI",
+      "date": "2024-07-18",
+      "eci": 114.31,
+      "low": 109.19,
+      "high": 118.75,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Llama 3.1-405B",
+      "organization": "Meta AI",
+      "date": "2024-07-23",
+      "eci": 128.24,
+      "low": 125.28,
+      "high": 130.93,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Llama 3.1-70B",
+      "organization": "Meta AI",
+      "date": "2024-07-23",
+      "eci": 125.07,
+      "low": 121.92,
+      "high": 128.02,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Llama 3.1-8B",
+      "organization": "Meta AI",
+      "date": "2024-07-23",
+      "eci": 110.83,
+      "low": 104.48,
+      "high": 116.41,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Mistral Large 2 (Jul 2024)",
+      "organization": "Mistral AI",
+      "date": "2024-07-24",
+      "eci": 126.93,
+      "low": 123.7,
+      "high": 129.82,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-4o (Aug 2024)",
+      "organization": "OpenAI",
+      "date": "2024-08-06",
+      "eci": 127.6,
+      "low": 124.66,
+      "high": 130.34,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "o1-mini",
+      "organization": "OpenAI",
+      "date": "2024-09-12",
+      "eci": 135.18,
+      "low": 132.94,
+      "high": 137.29,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "o1-preview",
+      "organization": "OpenAI",
+      "date": "2024-09-12",
+      "eci": 133.42,
+      "low": 130.94,
+      "high": 135.8,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen2.5-Coder-32B",
+      "organization": "Alibaba",
+      "date": "2024-09-18",
+      "eci": 118.88,
+      "low": 109.95,
+      "high": 127.46,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen2.5-72B",
+      "organization": "Alibaba",
+      "date": "2024-09-19",
+      "eci": 127.56,
+      "low": 124.84,
+      "high": 130.11,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen2.5-7B",
+      "organization": "Alibaba",
+      "date": "2024-09-19",
+      "eci": 116.37,
+      "low": 111.19,
+      "high": 121.0,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Gemini 1.5 Pro (Sept 2024)",
+      "organization": "Google DeepMind",
+      "date": "2024-09-24",
+      "eci": 130.47,
+      "low": 127.92,
+      "high": 132.9,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 1.5 Flash (Sep 2024)",
+      "organization": "Google DeepMind",
+      "date": "2024-09-24",
+      "eci": 127.16,
+      "low": 124.05,
+      "high": 130.11,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Llama 3.2 90B",
+      "organization": "Meta AI",
+      "date": "2024-09-24",
+      "eci": 123.34,
+      "low": 119.52,
+      "high": 126.83,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude 3.5 Sonnet (October 2024)",
+      "organization": "Anthropic",
+      "date": "2024-10-22",
+      "eci": 133.12,
+      "low": 130.81,
+      "high": 135.33,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude 3.5 Haiku",
+      "organization": "Anthropic",
+      "date": "2024-10-22",
+      "eci": 124.62,
+      "low": 121.3,
+      "high": 127.71,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Mistral Large 2 (Nov 2024)",
+      "organization": "Mistral AI",
+      "date": "2024-11-18",
+      "eci": 127.82,
+      "low": 124.69,
+      "high": 130.62,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-4o (Nov 2024)",
+      "organization": "OpenAI",
+      "date": "2024-11-20",
+      "eci": 128.45,
+      "low": 125.58,
+      "high": 131.04,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Llama 3.3 70B",
+      "organization": "Meta AI",
+      "date": "2024-12-06",
+      "eci": 126.55,
+      "low": 123.49,
+      "high": 129.34,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Grok-2 (Dec 2024)",
+      "organization": "xAI",
+      "date": "2024-12-12",
+      "eci": 129.86,
+      "low": 127.06,
+      "high": 132.46,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Phi-4",
+      "organization": "Microsoft Research",
+      "date": "2024-12-12",
+      "eci": 129.7,
+      "low": 126.7,
+      "high": 132.49,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "o1",
+      "organization": "OpenAI",
+      "date": "2024-12-17",
+      "eci": 141.02,
+      "low": 139.37,
+      "high": 142.65,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "DeepSeek-V3",
+      "organization": "DeepSeek",
+      "date": "2024-12-26",
+      "eci": 131.74,
+      "low": 129.15,
+      "high": 134.19,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "DeepSeek-R1",
+      "organization": "DeepSeek",
+      "date": "2025-01-20",
+      "eci": 138.64,
+      "low": 136.73,
+      "high": 140.49,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.0 Flash Thinking (Jan 2025)",
+      "organization": "Google DeepMind,Google",
+      "date": "2025-01-21",
+      "eci": 133.46,
+      "low": 130.49,
+      "high": 136.13,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen2.5-Max",
+      "organization": "Alibaba",
+      "date": "2025-01-25",
+      "eci": 131.24,
+      "low": 128.39,
+      "high": 133.86,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "o3-mini",
+      "organization": "OpenAI",
+      "date": "2025-01-31",
+      "eci": 140.43,
+      "low": 138.6,
+      "high": 142.11,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemini 2.0 Pro",
+      "organization": "Google DeepMind",
+      "date": "2025-02-05",
+      "eci": 135.34,
+      "low": 132.67,
+      "high": 137.92,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.0 Flash (Feb 2025)",
+      "organization": "Google DeepMind,Google",
+      "date": "2025-02-05",
+      "eci": 133.8,
+      "low": 131.43,
+      "high": 136.0,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude 3.7 Sonnet",
+      "organization": "Anthropic",
+      "date": "2025-02-24",
+      "eci": 141.26,
+      "low": 139.54,
+      "high": 142.88,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-4.5",
+      "organization": "OpenAI",
+      "date": "2025-02-27",
+      "eci": 136.7,
+      "low": 134.68,
+      "high": 138.71,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "QwQ-32B",
+      "organization": "Alibaba",
+      "date": "2025-03-05",
+      "eci": 136.35,
+      "low": 133.78,
+      "high": 138.84,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Gemma 3 27B",
+      "organization": "Google DeepMind",
+      "date": "2025-03-12",
+      "eci": 127.43,
+      "low": 124.27,
+      "high": 130.25,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Gemma 3 12B",
+      "organization": "Google DeepMind",
+      "date": "2025-03-12",
+      "eci": 120.61,
+      "low": 115.89,
+      "high": 124.75,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Mistral Small 3.1",
+      "organization": "Mistral AI",
+      "date": "2025-03-17",
+      "eci": 126.31,
+      "low": 123.02,
+      "high": 129.3,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "DeepSeek-V3 (Mar 2025)",
+      "organization": "DeepSeek",
+      "date": "2025-03-24",
+      "eci": 135.35,
+      "low": 133.16,
+      "high": 137.4,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.5 Pro (Mar 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-03-31",
+      "eci": 144.29,
+      "low": 142.28,
+      "high": 146.3,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Llama 4 Scout",
+      "organization": "Meta AI",
+      "date": "2025-04-05",
+      "eci": 128.19,
+      "low": 125.14,
+      "high": 130.88,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "organization": "Meta AI",
+      "date": "2025-04-06",
+      "eci": 132.27,
+      "low": 129.85,
+      "high": 134.52,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Grok 3",
+      "organization": "xAI",
+      "date": "2025-04-09",
+      "eci": 138.18,
+      "low": 136.2,
+      "high": 140.13,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-4.1",
+      "organization": "OpenAI",
+      "date": "2025-04-14",
+      "eci": 136.27,
+      "low": 134.3,
+      "high": 138.14,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-4.1 mini",
+      "organization": "OpenAI",
+      "date": "2025-04-14",
+      "eci": 134.56,
+      "low": 132.27,
+      "high": 136.63,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-4.1 nano",
+      "organization": "OpenAI",
+      "date": "2025-04-14",
+      "eci": 127.02,
+      "low": 123.8,
+      "high": 129.92,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "o3",
+      "organization": "OpenAI",
+      "date": "2025-04-16",
+      "eci": 146.89,
+      "low": 145.4,
+      "high": 148.42,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "o4-mini",
+      "organization": "OpenAI",
+      "date": "2025-04-16",
+      "eci": 145.06,
+      "low": 143.53,
+      "high": 146.58,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemini 2.5 Flash (Apr 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-04-17",
+      "eci": 140.51,
+      "low": 137.97,
+      "high": 142.86,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen3-235B-A22B",
+      "organization": "Alibaba",
+      "date": "2025-04-28",
+      "eci": 138.4,
+      "low": 136.04,
+      "high": 140.67,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3-8B",
+      "organization": "Alibaba",
+      "date": "2025-04-28",
+      "eci": 132.0,
+      "low": 128.96,
+      "high": 134.71,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Qwen3-32B",
+      "organization": "Alibaba",
+      "date": "2025-04-29",
+      "eci": 136.71,
+      "low": 134.3,
+      "high": 138.93,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Qwen3-14B",
+      "organization": "Alibaba",
+      "date": "2025-04-29",
+      "eci": 135.9,
+      "low": 133.31,
+      "high": 138.3,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Qwen3-30B-A3B",
+      "organization": "Alibaba",
+      "date": "2025-04-29",
+      "eci": 134.06,
+      "low": 131.36,
+      "high": 136.56,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Gemini 2.5 Pro (May 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-05-06",
+      "eci": 140.63,
+      "low": 138.28,
+      "high": 142.93,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Mistral Medium 3",
+      "organization": "Mistral AI",
+      "date": "2025-05-07",
+      "eci": 133.09,
+      "low": 130.32,
+      "high": 135.63,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.5 Flash (May 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-05-20",
+      "eci": 141.39,
+      "low": 139.0,
+      "high": 143.58,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude Opus 4",
+      "organization": "Anthropic",
+      "date": "2025-05-22",
+      "eci": 143.14,
+      "low": 141.5,
+      "high": 144.69,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Sonnet 4",
+      "organization": "Anthropic",
+      "date": "2025-05-22",
+      "eci": 142.0,
+      "low": 140.37,
+      "high": 143.56,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "DeepSeek-R1 (May 2025)",
+      "organization": "DeepSeek",
+      "date": "2025-05-28",
+      "eci": 140.85,
+      "low": 138.95,
+      "high": 142.63,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.5 Pro (Jun 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-06-05",
+      "eci": 144.76,
+      "low": 143.26,
+      "high": 146.22,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "o3-pro",
+      "organization": "OpenAI",
+      "date": "2025-06-10",
+      "eci": 147.32,
+      "low": 145.31,
+      "high": 149.33,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.5 Flash (Jun 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-06-17",
+      "eci": 141.48,
+      "low": 139.08,
+      "high": 143.81,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemini 2.5 Flash-Lite (Jun 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-06-17",
+      "eci": 133.07,
+      "low": 129.31,
+      "high": 136.65,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Grok-3 mini",
+      "organization": "xAI",
+      "date": "2025-06-24",
+      "eci": 140.31,
+      "low": 138.35,
+      "high": 142.14,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Grok 4",
+      "organization": "xAI",
+      "date": "2025-07-09",
+      "eci": 146.56,
+      "low": 145.02,
+      "high": 148.11,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Kimi K2 (Jul 2025)",
+      "organization": "Moonshot",
+      "date": "2025-07-12",
+      "eci": 140.45,
+      "low": 137.39,
+      "high": 143.34,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+      "organization": "Alibaba",
+      "date": "2025-07-25",
+      "eci": 143.58,
+      "low": 141.64,
+      "high": 145.55,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3-235B-A22B-Instruct (Jul 2025)",
+      "organization": "Alibaba",
+      "date": "2025-07-25",
+      "eci": 138.35,
+      "low": 135.92,
+      "high": 140.63,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
+      "organization": "Alibaba",
+      "date": "2025-07-29",
+      "eci": 134.52,
+      "low": 131.72,
+      "high": 137.25,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+      "organization": "Alibaba",
+      "date": "2025-07-30",
+      "eci": 138.09,
+      "low": 135.63,
+      "high": 140.49,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude Opus 4.1",
+      "organization": "Anthropic",
+      "date": "2025-08-05",
+      "eci": 144.23,
+      "low": 142.47,
+      "high": 145.93,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "gpt-oss-120b",
+      "organization": "OpenAI",
+      "date": "2025-08-05",
+      "eci": 139.69,
+      "low": 137.82,
+      "high": 141.55,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "gpt-oss-20b",
+      "organization": "OpenAI",
+      "date": "2025-08-05",
+      "eci": 134.74,
+      "low": 132.17,
+      "high": 137.17,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GPT-5",
+      "organization": "OpenAI",
+      "date": "2025-08-07",
+      "eci": 150.0,
+      "low": null,
+      "high": null,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5 mini",
+      "organization": "OpenAI",
+      "date": "2025-08-07",
+      "eci": 145.87,
+      "low": 144.2,
+      "high": 147.49,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-5 nano",
+      "organization": "OpenAI",
+      "date": "2025-08-07",
+      "eci": 138.89,
+      "low": 136.84,
+      "high": 140.82,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "DeepSeek-V3.1",
+      "organization": "DeepSeek",
+      "date": "2025-08-21",
+      "eci": 140.72,
+      "low": 137.51,
+      "high": 143.9,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Grok 4 Fast",
+      "organization": "xAI",
+      "date": "2025-09-19",
+      "eci": 144.29,
+      "low": 142.09,
+      "high": 146.47,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen3-Max",
+      "organization": "Alibaba",
+      "date": "2025-09-24",
+      "eci": 142.19,
+      "low": 140.0,
+      "high": 144.33,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 2.5 Flash (Sep 2025)",
+      "organization": "Google DeepMind",
+      "date": "2025-09-25",
+      "eci": 141.9,
+      "low": 139.12,
+      "high": 144.56,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude Sonnet 4.5",
+      "organization": "Anthropic",
+      "date": "2025-09-29",
+      "eci": 147.14,
+      "low": 145.71,
+      "high": 148.59,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "DeepSeek-V3.2-Exp",
+      "organization": "DeepSeek",
+      "date": "2025-09-29",
+      "eci": 144.44,
+      "low": 142.18,
+      "high": 146.82,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-5 Pro",
+      "organization": "OpenAI",
+      "date": "2025-10-07",
+      "eci": 151.48,
+      "low": 149.49,
+      "high": 153.5,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Haiku 4.5",
+      "organization": "Anthropic",
+      "date": "2025-10-15",
+      "eci": 141.9,
+      "low": 140.08,
+      "high": 143.65,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Kimi K2 Thinking",
+      "organization": "Moonshot",
+      "date": "2025-11-06",
+      "eci": 145.79,
+      "low": 143.95,
+      "high": 147.59,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-5.1",
+      "organization": "OpenAI",
+      "date": "2025-11-13",
+      "eci": 150.67,
+      "low": 149.17,
+      "high": 152.28,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 3 Pro",
+      "organization": "Google DeepMind",
+      "date": "2025-11-18",
+      "eci": 152.7,
+      "low": 151.13,
+      "high": 154.37,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Opus 4.5",
+      "organization": "Anthropic",
+      "date": "2025-11-24",
+      "eci": 151.12,
+      "low": 149.63,
+      "high": 152.71,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "DeepSeek-V3.2",
+      "organization": "DeepSeek",
+      "date": "2025-12-01",
+      "eci": 145.95,
+      "low": 144.4,
+      "high": 147.46,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-5.2 Pro",
+      "organization": "OpenAI",
+      "date": "2025-12-11",
+      "eci": 157.21,
+      "low": 154.89,
+      "high": 159.72,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5.2",
+      "organization": "OpenAI",
+      "date": "2025-12-11",
+      "eci": 154.37,
+      "low": 152.76,
+      "high": 156.16,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 3 Flash",
+      "organization": "Google DeepMind",
+      "date": "2025-12-17",
+      "eci": 152.17,
+      "low": 150.64,
+      "high": 153.79,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Doubao Seed 1.8",
+      "organization": "ByteDance",
+      "date": "2025-12-18",
+      "eci": 145.14,
+      "low": 142.18,
+      "high": 148.42,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GLM-4.7",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2025-12-22",
+      "eci": 143.81,
+      "low": 141.84,
+      "high": 145.82,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Kimi K2.5",
+      "organization": "Moonshot",
+      "date": "2026-01-27",
+      "eci": 148.48,
+      "low": 146.91,
+      "high": 150.05,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "organization": "Anthropic",
+      "date": "2026-02-05",
+      "eci": 155.96,
+      "low": 154.23,
+      "high": 157.84,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GLM-5",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-02-11",
+      "eci": 146.32,
+      "low": 144.62,
+      "high": 147.99,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "MiniMax-M2.5",
+      "organization": "MiniMax",
+      "date": "2026-02-12",
+      "eci": 145.65,
+      "low": 143.51,
+      "high": 147.71,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3.5 397B-A17B",
+      "organization": "Alibaba",
+      "date": "2026-02-13",
+      "eci": 147.58,
+      "low": 145.45,
+      "high": 149.79,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Doubao-Seed-2.0 Pro",
+      "organization": "ByteDance",
+      "date": "2026-02-14",
+      "eci": 149.81,
+      "low": 146.6,
+      "high": 153.35,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
+      "organization": "Alibaba",
+      "date": "2026-02-16",
+      "eci": 146.86,
+      "low": 145.03,
+      "high": 148.67,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Sonnet 4.6",
+      "organization": "Anthropic",
+      "date": "2026-02-17",
+      "eci": 151.88,
+      "low": 150.28,
+      "high": 153.66,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Grok 4.20",
+      "organization": "xAI",
+      "date": "2026-02-17",
+      "eci": 151.69,
+      "low": 150.01,
+      "high": 153.42,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "organization": "Google DeepMind",
+      "date": "2026-02-19",
+      "eci": 155.75,
+      "low": 154.06,
+      "high": 157.61,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen3.5-35B-A3B",
+      "organization": "Alibaba",
+      "date": "2026-02-24",
+      "eci": 143.87,
+      "low": 141.31,
+      "high": 146.5,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "organization": "Alibaba",
+      "date": "2026-02-24",
+      "eci": 139.42,
+      "low": 137.12,
+      "high": 141.67,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
+      "organization": "Alibaba",
+      "date": "2026-02-25",
+      "eci": 144.06,
+      "low": 142.07,
+      "high": 146.11,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemini 3.1 Flash-Lite",
+      "organization": "Google",
+      "date": "2026-03-03",
+      "eci": 144.2,
+      "low": 142.21,
+      "high": 146.19,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-5.4 Pro",
+      "organization": "OpenAI",
+      "date": "2026-03-05",
+      "eci": 160.3,
+      "low": 157.78,
+      "high": 163.12,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5.4",
+      "organization": "OpenAI",
+      "date": "2026-03-05",
+      "eci": 157.69,
+      "low": 155.85,
+      "high": 159.75,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5.4 Mini",
+      "organization": "OpenAI",
+      "date": "2026-03-17",
+      "eci": 149.23,
+      "low": 147.53,
+      "high": 150.89,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-5.4 Nano",
+      "organization": "OpenAI",
+      "date": "2026-03-17",
+      "eci": 146.61,
+      "low": 144.85,
+      "high": 148.36,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen 3.6 Plus",
+      "organization": "Alibaba",
+      "date": "2026-03-31",
+      "eci": 148.59,
+      "low": 146.69,
+      "high": 150.51,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemma 4 31B IT",
+      "organization": "Google DeepMind",
+      "date": "2026-04-02",
+      "eci": 145.85,
+      "low": 144.02,
+      "high": 147.66,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Gemma 4 26B A4B",
+      "organization": "Google DeepMind",
+      "date": "2026-04-02",
+      "eci": 141.17,
+      "low": 138.9,
+      "high": 143.41,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GLM-5.1",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-04-07",
+      "eci": 150.35,
+      "low": 148.46,
+      "high": 152.23,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Muse Spark",
+      "organization": "Meta AI",
+      "date": "2026-04-08",
+      "eci": 151.93,
+      "low": 150.05,
+      "high": 153.91,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen 3.6 35B-A3B",
+      "organization": "Alibaba",
+      "date": "2026-04-14",
+      "eci": 143.91,
+      "low": 142.05,
+      "high": 145.77,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "organization": "Anthropic",
+      "date": "2026-04-16",
+      "eci": 156.92,
+      "low": 155.07,
+      "high": 158.92,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Grok 4.3 Beta",
+      "organization": "xAI",
+      "date": "2026-04-17",
+      "eci": 149.62,
+      "low": 147.82,
+      "high": 151.55,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Kimi K2.6",
+      "organization": "Moonshot",
+      "date": "2026-04-20",
+      "eci": 151.52,
+      "low": 149.71,
+      "high": 153.33,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen 3.6 Max (Preview)",
+      "organization": "Alibaba",
+      "date": "2026-04-20",
+      "eci": 149.23,
+      "low": 147.41,
+      "high": 151.13,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen3.6 27B",
+      "organization": "Alibaba",
+      "date": "2026-04-22",
+      "eci": 146.67,
+      "low": 144.55,
+      "high": 148.83,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GPT-5.5 Pro",
+      "organization": "OpenAI",
+      "date": "2026-04-23",
+      "eci": 163.01,
+      "low": 160.22,
+      "high": 166.08,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5.5",
+      "organization": "OpenAI",
+      "date": "2026-04-23",
+      "eci": 160.16,
+      "low": 158.06,
+      "high": 162.5,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "DeepSeek-V4-Pro",
+      "organization": "DeepSeek",
+      "date": "2026-04-24",
+      "eci": 149.94,
+      "low": 148.26,
+      "high": 151.7,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "organization": "DeepSeek",
+      "date": "2026-04-24",
+      "eci": 146.65,
+      "low": 143.42,
+      "high": 150.1,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen 3.6 Flash",
+      "organization": "Alibaba",
+      "date": "2026-04-27",
+      "eci": 143.98,
+      "low": 142.0,
+      "high": 145.99,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Doubao Seed 2.0 Lite (Apr 2026)",
+      "organization": "ByteDance",
+      "date": "2026-04-28",
+      "eci": 149.23,
+      "low": 146.02,
+      "high": 152.75,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Mistral Medium 3.5",
+      "organization": "Mistral AI",
+      "date": "2026-04-28",
+      "eci": 139.62,
+      "low": 136.69,
+      "high": 142.57,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini 3.5 Flash",
+      "organization": "Google DeepMind",
+      "date": "2026-05-19",
+      "eci": 154.94,
+      "low": 153.12,
+      "high": 156.85,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen3.7-Max",
+      "organization": "Alibaba",
+      "date": "2026-05-19",
+      "eci": 154.38,
+      "low": 152.49,
+      "high": 156.32,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "organization": "Anthropic",
+      "date": "2026-05-28",
+      "eci": 159.6,
+      "low": 157.59,
+      "high": 161.84,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "MiniMax-M3",
+      "organization": "MiniMax",
+      "date": "2026-06-01",
+      "eci": 148.75,
+      "low": 146.67,
+      "high": 150.86,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "organization": "Alibaba",
+      "date": "2026-06-02",
+      "eci": 147.6,
+      "low": 145.6,
+      "high": 149.7,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Nemotron 3 Ultra",
+      "organization": "Nvidia",
+      "date": "2026-06-04",
+      "eci": 146.79,
+      "low": 144.73,
+      "high": 148.82,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemma 4 31B IT QAT",
+      "organization": "Google DeepMind",
+      "date": "2026-06-05",
+      "eci": 145.34,
+      "low": 143.16,
+      "high": 147.55,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Claude Fable 5",
+      "organization": "Anthropic",
+      "date": "2026-06-09",
+      "eci": 163.62,
+      "low": 161.18,
+      "high": 166.31,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Kimi K2.7 Code",
+      "organization": "Moonshot",
+      "date": "2026-06-12",
+      "eci": 151.02,
+      "low": 149.01,
+      "high": 153.07,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GLM-5.2",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "eci": 153.0,
+      "low": 151.3,
+      "high": 154.85,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude Sonnet 5",
+      "organization": "Anthropic",
+      "date": "2026-06-30",
+      "eci": 156.7,
+      "low": 154.79,
+      "high": 158.81,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Grok 4.5",
+      "organization": "xAI",
+      "date": "2026-07-08",
+      "eci": 154.74,
+      "low": 152.99,
+      "high": 156.67,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5.6 Sol",
+      "organization": "OpenAI",
+      "date": "2026-07-09",
+      "eci": 162.92,
+      "low": 160.6,
+      "high": 165.55,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "organization": "OpenAI",
+      "date": "2026-07-09",
+      "eci": 160.56,
+      "low": 158.35,
+      "high": 163.09,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-5.6 Luna",
+      "organization": "OpenAI",
+      "date": "2026-07-09",
+      "eci": 156.71,
+      "low": 154.85,
+      "high": 158.73,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Muse Spark 1.1",
+      "organization": "Meta AI",
+      "date": "2026-07-09",
+      "eci": 154.59,
+      "low": 152.13,
+      "high": 157.27,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Inkling-Small",
+      "organization": "Thinking Machines",
+      "date": "2026-07-15",
+      "eci": 150.49,
+      "low": 148.78,
+      "high": 152.27,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Inkling",
+      "organization": "Thinking Machines",
+      "date": "2026-07-15",
+      "eci": 147.92,
+      "low": 146.35,
+      "high": 149.51,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Kimi K3",
+      "organization": "Moonshot",
+      "date": "2026-07-16",
+      "eci": 158.36,
+      "low": 156.4,
+      "high": 160.52,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini 3.6 Flash",
+      "organization": "Google DeepMind",
+      "date": "2026-07-21",
+      "eci": 154.83,
+      "low": 153.04,
+      "high": 156.74,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemini 3.5 Flash-Lite",
+      "organization": "Google DeepMind",
+      "date": "2026-07-21",
+      "eci": 145.51,
+      "low": 143.87,
+      "high": 147.2,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude Opus 5",
+      "organization": "Anthropic",
+      "date": "2026-07-24",
+      "eci": 164.26,
+      "low": 161.76,
+      "high": 166.94,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen3.7 Flash",
+      "organization": "Alibaba",
+      "date": "2026-07-27",
+      "eci": 144.41,
+      "low": 142.08,
+      "high": 146.73,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "DeepSeek V4 Flash 0731",
+      "organization": "DeepSeek",
+      "date": "2026-07-31",
+      "eci": 154.09,
+      "low": 152.28,
+      "high": 156.08,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen 3.8 Max",
+      "organization": "Alibaba",
+      "date": "2026-08-02",
+      "eci": 157.4,
+      "low": 155.3,
+      "high": 159.59,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Muse Spark 1.2",
+      "organization": "Meta AI",
+      "date": "2026-08-05",
+      "eci": 154.69,
+      "low": 152.41,
+      "high": 157.12,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Grok 4.6",
+      "organization": "xAI",
+      "date": "2026-08-12",
+      "eci": 157.62,
+      "low": 155.66,
+      "high": 159.79,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 3.7 Flash",
+      "organization": "Google DeepMind",
+      "date": "2026-08-13",
+      "eci": 158.32,
+      "low": 156.33,
+      "high": 160.48,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "DeepSeek V4 Pro 0813",
+      "organization": "DeepSeek",
+      "date": "2026-08-13",
+      "eci": 155.68,
+      "low": 153.8,
+      "high": 157.71,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GLM-5.3",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-08-14",
+      "eci": 156.81,
+      "low": 154.83,
+      "high": 159.01,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen 3.8 27B",
+      "organization": "Alibaba",
+      "date": "2026-08-14",
+      "eci": 150.7,
+      "low": 148.92,
+      "high": 152.58,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GLM-5.3-Flash",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-08-20",
+      "eci": 153.42,
+      "low": 151.68,
+      "high": 155.32,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "organization": "Anthropic",
+      "date": "2026-09-01",
+      "eci": 166.26,
+      "low": 163.52,
+      "high": 169.16,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Qwen3.8 Max (0902)",
+      "organization": "Alibaba",
+      "date": "2026-09-01",
+      "eci": 155.64,
+      "low": 153.58,
+      "high": 157.84,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "organization": "Google DeepMind",
+      "date": "2026-09-02",
+      "eci": 158.17,
+      "low": 156.17,
+      "high": 160.26,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Muse Spark 1.3",
+      "organization": "Meta AI",
+      "date": "2026-09-02",
+      "eci": 158.15,
+      "low": 156.19,
+      "high": 160.35,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-6 Astra",
+      "organization": "OpenAI",
+      "date": "2026-09-03",
+      "eci": 169.43,
+      "low": 166.37,
+      "high": 172.84,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "organization": "DeepSeek",
+      "date": "2026-09-09",
+      "eci": 156.66,
+      "low": 154.74,
+      "high": 158.67,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Grok 4.7",
+      "organization": "xAI",
+      "date": "2026-09-21",
+      "eci": 156.2,
+      "low": 154.32,
+      "high": 158.23,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "organization": "Anthropic",
+      "date": "2026-09-22",
+      "eci": 168.29,
+      "low": 165.35,
+      "high": 171.53,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-6 Sol",
+      "organization": "OpenAI",
+      "date": "2026-09-22",
+      "eci": 163.85,
+      "low": 161.35,
+      "high": 166.57,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-6 Luna",
+      "organization": "OpenAI",
+      "date": "2026-09-22",
+      "eci": 156.86,
+      "low": 154.96,
+      "high": 158.83,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "organization": "Anthropic",
+      "date": "2026-09-28",
+      "eci": 165.94,
+      "low": 163.25,
+      "high": 168.92,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "organization": "OpenAI",
+      "date": "2026-09-29",
+      "eci": 168.0,
+      "low": 165.1,
+      "high": 171.29,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Beam 1.0",
+      "organization": "Reflection",
+      "date": "2026-10-05",
+      "eci": 150.88,
+      "low": 148.7,
+      "high": 153.16,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Mistral Large 4 Preview",
+      "organization": "Mistral AI",
+      "date": "2026-10-06",
+      "eci": 152.47,
+      "low": 150.69,
+      "high": 154.28,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "organization": "Anthropic",
+      "date": "2026-10-07",
+      "eci": 160.05,
+      "low": 157.88,
+      "high": 162.42,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Muse Wonder",
+      "organization": "Meta AI",
+      "date": "2026-10-12",
+      "eci": 161.66,
+      "low": 159.39,
+      "high": 164.2,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "organization": "Google DeepMind",
+      "date": "2026-10-13",
+      "eci": 166.5,
+      "low": 163.8,
+      "high": 169.61,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Muse Spark Open",
+      "organization": "Meta AI",
+      "date": "2026-10-15",
+      "eci": 155.25,
+      "low": 153.21,
+      "high": 157.47,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "organization": "DeepSeek",
+      "date": "2026-10-17",
+      "eci": 158.75,
+      "low": 156.64,
+      "high": 161.14,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "organization": "Moonshot",
+      "date": "2026-10-23",
+      "eci": 161.08,
+      "low": 158.81,
+      "high": 163.6,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "organization": "OpenAI",
+      "date": "2026-10-26",
+      "eci": 167.52,
+      "low": 164.51,
+      "high": 170.79,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Mistral Large 4",
+      "organization": "Mistral AI",
+      "date": "2026-10-29",
+      "eci": 153.9,
+      "low": 151.34,
+      "high": 156.51,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Tencent Hy4",
+      "organization": "Tencent",
+      "date": "2026-11-04",
+      "eci": 160.29,
+      "low": 157.97,
+      "high": 162.81,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Inkling 2 Small",
+      "organization": "Thinking Machines",
+      "date": "2026-11-05",
+      "eci": 158.46,
+      "low": 155.92,
+      "high": 161.29,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "organization": "Anthropic",
+      "date": "2026-11-09",
+      "eci": 172.09,
+      "low": 168.64,
+      "high": 175.92,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Muse Ember",
+      "organization": "Meta AI",
+      "date": "2026-11-09",
+      "eci": 158.09,
+      "low": 155.96,
+      "high": 160.36,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "organization": "Google DeepMind",
+      "date": "2026-11-10",
+      "eci": 169.61,
+      "low": 166.55,
+      "high": 173.11,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "organization": "Google DeepMind",
+      "date": "2026-11-12",
+      "eci": 165.63,
+      "low": 162.99,
+      "high": 168.51,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Qwen4-Max",
+      "organization": "Alibaba",
+      "date": "2026-11-16",
+      "eci": 159.55,
+      "low": 157.32,
+      "high": 162.06,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "organization": "OpenAI",
+      "date": "2026-11-17",
+      "eci": 171.04,
+      "low": 167.78,
+      "high": 174.69,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "organization": "OpenAI",
+      "date": "2026-11-17",
+      "eci": 169.33,
+      "low": 166.13,
+      "high": 172.89,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "organization": "Google DeepMind",
+      "date": "2026-11-18",
+      "eci": 170.89,
+      "low": 167.62,
+      "high": 174.55,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Inkling 2 Mini",
+      "organization": "Thinking Machines",
+      "date": "2026-11-20",
+      "eci": 150.96,
+      "low": 149.25,
+      "high": 152.85,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "GLM-5.4",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-11-23",
+      "eci": 157.52,
+      "low": 155.23,
+      "high": 159.91,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Amazon Ergo",
+      "organization": "Amazon",
+      "date": "2026-12-01",
+      "eci": 157.22,
+      "low": 155.04,
+      "high": 159.54,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "organization": "Alibaba",
+      "date": "2026-12-04",
+      "eci": 150.88,
+      "low": 148.81,
+      "high": 152.96,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "organization": "Meta AI",
+      "date": "2026-12-08",
+      "eci": 160.28,
+      "low": 157.86,
+      "high": 162.97,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "organization": "OpenAI",
+      "date": "2026-12-11",
+      "eci": 174.66,
+      "low": 170.54,
+      "high": 179.24,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Mistral 5 Flash Preview",
+      "organization": "Mistral AI,Nvidia",
+      "date": "2026-12-17",
+      "eci": 160.13,
+      "low": 157.7,
+      "high": 162.71,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Mistral 5 Nano Preview",
+      "organization": "Mistral AI,Nvidia",
+      "date": "2026-12-17",
+      "eci": 157.43,
+      "low": 155.23,
+      "high": 159.89,
+      "paid": false,
+      "small": false
+    },
+    {
+      "model": "Gemini Helium",
+      "organization": "Google DeepMind",
+      "date": "2026-12-18",
+      "eci": 166.72,
+      "low": 163.64,
+      "high": 170.2,
+      "paid": true,
+      "small": true
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "organization": "Meta AI",
+      "date": "2026-12-18",
+      "eci": 156.81,
+      "low": 154.58,
+      "high": 159.18,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Muse Glimmer 1.5 INT4",
+      "organization": "Meta AI",
+      "date": "2026-12-18",
+      "eci": 154.76,
+      "low": 152.44,
+      "high": 157.09,
+      "paid": false,
+      "small": true
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "organization": "Anthropic",
+      "date": "2026-12-21",
+      "eci": 174.7,
+      "low": 169.98,
+      "high": 180.18,
+      "paid": true,
+      "small": false
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "organization": "Anthropic",
+      "date": "2026-12-21",
+      "eci": 168.94,
+      "low": 165.36,
+      "high": 172.79,
+      "paid": true,
+      "small": true
+    }
+  ],
+  "invitation": [
+    {
+      "model": "GPT-Ada",
+      "organization": "OpenAI",
+      "date": "2026-12-21",
+      "eci": 177.25,
+      "low": 172.55,
+      "high": 182.73
+    }
+  ]
+}

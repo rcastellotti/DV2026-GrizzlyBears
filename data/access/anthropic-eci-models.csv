@@ -1,0 +1,22 @@
+model,internal_release,score,released
+Claude 3 Opus,2024-02-29,124.1,yes
+Claude 3.5 Sonnet,2024-06-16,129.8,yes
+Claude 3.5 Sonnet (new),2024-10-10,132.6,yes
+Claude 3.7 Sonnet,2025-02-20,140.2,yes
+Claude Opus 4,2025-05-19,143.5,yes
+Claude Sonnet 4.5,2025-09-23,147.2,yes
+Claude Opus 4.5,2025-11-20,151.3,yes
+Claude Opus 4.6,2026-01-25,157.0,yes
+Mythos Preview early snapshot,2026-02-24,163.6,no
+Claude Mythos Preview,2026-04-01,167.1,yes
+Claude Mythos 5,2026-06-02,169.3,yes
+Model 2 early,2026-07-10,171.3,no
+Claude Opus 5,2026-07-18,170.3,yes
+Model 2,2026-08-07,175.1,no
+Claude Mythos 5.1,2026-08-17,173.7,yes
+Claude Opus 5.5,2026-09-09,176.9,yes
+Claude Mythos 5.2,2026-09-22,178.8,yes
+Model 4,2026-09-26,181.2,no
+Model 5,2026-10-21,179.3,no
+Model 6,2026-11-06,182.8,no
+Model 7,2026-11-10,187.1,no

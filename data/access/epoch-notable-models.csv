@@ -1,0 +1,973 @@
+Model,Organization,Publication date,Organization categorization
+Mistral 5 Nano Preview,"Mistral AI,Nvidia",2026-12-17,"Industry,Industry"
+Mistral 5 Flash Preview,"Mistral AI,Nvidia",2026-12-17,"Industry,Industry"
+GPT-6.3 Astra,OpenAI,2026-12-11,Industry
+Qwen4-35B-A3B,Alibaba,2026-12-04,Industry
+Amazon Ergo,Amazon,2026-12-01,Industry
+GLM-5.4,Z.ai (Zhipu AI),2026-11-23,Industry
+Inkling 2 Mini,Thinking Machines,2026-11-20,Industry
+Gemini 4 Neon,Google DeepMind,2026-11-18,Industry
+GPT-6.2 Sol,OpenAI,2026-11-17,Industry
+GPT-6.2 Astra,OpenAI,2026-11-17,Industry
+Qwen4-Max,Alibaba,2026-11-16,Industry
+Gemini 4 Hydrogen,Google DeepMind,2026-11-12,Industry
+Gemini 4 Carbon,Google DeepMind,2026-11-10,Industry
+Muse Ember,Meta AI,2026-11-09,Industry
+Claude Mythos 5.2,Anthropic,2026-11-09,Industry
+Claude Fable 5.2,Anthropic,2026-11-09,Industry
+Inkling 2 Small,Thinking Machines,2026-11-05,Industry
+Tencent Hy4,Tencent,2026-11-04,Industry
+Ripple-65B Preview,Ricursive Intelligence,2026-11-04,Industry
+Genie 4,Google DeepMind,2026-10-27,Industry
+DeepSeek V4.1 Flash 1017,DeepSeek,2026-10-17,Industry
+MAI-Base-2,Microsoft,2026-10-15,Industry
+Grok Voice 3.0,xAI,2026-10-14,Industry
+Gemini 4 Argon,Google DeepMind,2026-10-13,Industry
+Muse Wonder Full,Meta AI,2026-10-12,Industry
+Muse Wonder,Meta AI,2026-10-12,Industry
+Mistral Large 4,Mistral AI,2026-10-06,Industry
+Beam 1.0,Reflection,2026-10-05,Industry
+GPT-6.1 Sol,OpenAI,2026-09-29,Industry
+Claude Sonnet 5.5,Anthropic,2026-09-28,Industry
+MiMo-V2.6 Pro,Xiaomi Corp,2026-09-22,Industry
+GPT-6 Sol,OpenAI,2026-09-22,Industry
+GPT-6 Luna Decisions,OpenAI,2026-09-22,Industry
+GPT-6 Luna,OpenAI,2026-09-22,Industry
+Claude Opus 5.5,Anthropic,2026-09-22,Industry
+Grok 4.7,xAI,2026-09-21,Industry
+Step 5 Preview,StepFun,2026-09-18,Industry
+DeepSeek V4.1 Flash,DeepSeek,2026-09-09,Industry
+Mercury 2.5,Inception Labs,2026-09-08,Industry
+GPT-Image-2.5 Sunburst,OpenAI,2026-09-08,Industry
+GPT-Image-2.5 Flare,OpenAI,2026-09-08,Industry
+ChatGPT Images 2.5,OpenAI,2026-09-08,Industry
+WeatherNext 3,"Google DeepMind,Google Research",2026-09-03,"Industry,Industry"
+OpenEvidence Darwin,OpenEvidence,2026-09-03,
+GPT-6 Astra,OpenAI,2026-09-03,Industry
+Muse Spark 1.3,Meta AI,2026-09-02,Industry
+Gemini 3.8 Flash,Google DeepMind,2026-09-02,Industry
+Claude Fable 5.1,Anthropic,2026-09-01,Industry
+Tencent Hy4 preview,Tencent,2026-08-28,Industry
+GLM-5.3-Flash,Z.ai (Zhipu AI),2026-08-20,Industry
+GEN-1.5,Generalist,2026-08-19,Industry
+GLM-5.3,Z.ai (Zhipu AI),2026-08-14,Industry
+GPT-5.6 Cyber,OpenAI,2026-08-11,Industry
+Qwen3.8-2.4T-A95B,Alibaba,2026-08-08,Industry
+Motif-3,Motif Technologies,2026-08-07,Industry
+SeedRealtime,ByteDance,2026-08-05,Industry
+Muse Spark 1.2,Meta AI,2026-08-05,Industry
+K-EXAONE 2.0,LG AI Research,2026-07-31,Industry
+A.X K2,SK Telecom,2026-07-29,Industry
+Claude Opus 5,Anthropic,2026-07-24,Industry
+Qwen 3.8 Max,Alibaba,2026-07-19,Industry
+Kimi K3,Moonshot,2026-07-16,Industry
+Inkling,Thinking Machines,2026-07-15,Industry
+Tencent Hy3,Tencent,2026-07-06,Industry
+LongCat-2.0,Meituan Inc,2026-06-29,Industry
+Solar Open2 250B,Upstage,2026-06-28,Industry
+Claude Mythos 5,Anthropic,2026-06-09,Industry
+Claude Fable 5,Anthropic,2026-06-09,Industry
+Nemotron 3 Ultra,Nvidia,2026-06-04,Industry
+Qwen3.7-Plus,Alibaba,2026-06-03,Industry
+MAI-Image-2.5-Flash,Microsoft,2026-06-02,Industry
+MAI-Image-2.5,Microsoft,2026-06-02,Industry
+MAI-Code-1-Flash,Microsoft,2026-06-02,Industry
+MiniMax-M3,MiniMax,2026-06-01,Industry
+Claude Opus 4.8,Anthropic,2026-05-28,Industry
+Gemini 3.5 Flash,Google DeepMind,2026-05-19,Industry
+Composer 2.5,Cursor,2026-05-18,Industry
+TML-Interaction-Small,Thinking Machines,2026-05-11,Industry
+GPT-5.5 Cyber,OpenAI,2026-05-07,Industry
+GPT-5.5 Instant,OpenAI,2026-05-05,Industry
+Mistral Medium 3.5,Mistral AI,2026-04-29,Industry
+DeepSeek-V4-Pro,DeepSeek,2026-04-24,Industry
+DeepSeek-V4-Flash,DeepSeek,2026-04-24,Industry
+Tencent Hy3 preview,Tencent,2026-04-23,Industry
+MiMo-V2.5-Pro,Xiaomi Corp,2026-04-23,Industry
+GPT-5.5 Pro,OpenAI,2026-04-23,Industry
+GPT-5.5,OpenAI,2026-04-23,Industry
+MiMo-V2.5,Xiaomi Corp,2026-04-22,Industry
+GPT Image 2,OpenAI,2026-04-21,Industry
+Kimi K2.6,Moonshot,2026-04-20,Industry
+Claude Opus 4.7,Anthropic,2026-04-16,Industry
+Gemini Flash 3.1 TTS,Google DeepMind,2026-04-15,Industry
+GPT-5.4-Cyber,OpenAI,2026-04-14,Industry
+EXAONE 4.5,LG AI Research,2026-04-09,Industry
+Muse Spark,Meta AI,2026-04-08,Industry
+GLM-5.1,Z.ai (Zhipu AI),2026-04-07,Industry
+Claude Mythos Preview,Anthropic,2026-04-07,Industry
+MolmoAct 2,"Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",2026-04-05,"Research collective,Academia,Academia,Academia,Academia,Industry,Industry"
+Qwen 3.6 Plus,Alibaba,2026-04-01,Industry
+Qwen3.5-Omni-Plus,Alibaba,2026-03-29,Industry
+Qwen3.5-Omni-Flash,Alibaba,2026-03-29,Industry
+Composer 2,Cursor,2026-03-19,Industry
+MiMo-V2-Pro,Xiaomi Corp,2026-03-18,Industry
+Nemotron 3 Super,Nvidia,2026-03-11,Industry
+GPT-5.4 Pro,OpenAI,2026-03-05,Industry
+GPT-5.4,OpenAI,2026-03-05,Industry
+Gemini 3.0 Flash-lite,Google DeepMind,2026-03-03,Industry
+SWE 1.6,Cognition,2026-03-01,Industry
+Qwen3.5-122B-A10B,Alibaba,2026-02-24,Industry
+Qwen3.5-35B-A3B,Alibaba,2026-02-24,Industry
+Grok 4.20,xAI,2026-02-17,Industry
+Qwen3.5 397B-A17B,Alibaba,2026-02-15,Industry
+Doubao-Seed-2.0 Pro,ByteDance,2026-02-14,Industry
+Seedance 2.0,ByteDance,2026-02-12,Industry
+GPT-5.3-Codex-Spark,OpenAI,2026-02-12,Industry
+GLM-5,Z.ai (Zhipu AI),2026-02-12,Industry
+GPT-5.3 Codex,OpenAI,2026-02-05,Industry
+Qwen3-Coder-Next,Alibaba,2026-02-02,Industry
+Kimi K2.5,Moonshot,2026-02-02,Industry
+Qwen3-Max-Thinking,Alibaba,2026-01-25,Industry
+Solar Open 100B,Upstage,2025-12-31,Industry
+K-EXAONE,LG AI Research,2025-12-31,Industry
+VAETKI,NC AI,2025-12-30,Industry
+A.X K1,SK Telecom,2025-12-30,Industry
+HyperCLOVA X SEED 32B Think,NAVER,2025-12-29,Industry
+MiniMax-M2.1,MiniMax,2025-12-23,Industry
+GLM-4.7,Z.ai (Zhipu AI),2025-12-22,Industry
+GPT-5.2 Codex,OpenAI,2025-12-18,Industry
+GPT Image 1.5,OpenAI,2025-12-16,Industry
+Nemotron 3-Nano-30B-A3B,Nvidia,2025-12-15,Industry
+GPT-5.2 Pro,OpenAI,2025-12-11,Industry
+GPT-5.2,OpenAI,2025-12-11,Industry
+SIMA 2,Google DeepMind,2025-12-04,Industry
+DeepSeekMath-V2,DeepSeek,2025-11-27,Industry
+Claude Opus 4.5,Anthropic,2025-11-24,Industry
+Olmo 3,Allen Institute for AI,2025-11-20,Research collective
+Gemini 3 Pro Image (Nano Banana Pro),Google DeepMind,2025-11-20,Industry
+Grok 4.1 Fast,xAI,2025-11-19,Industry
+GPT-5.1-Codex-Max,OpenAI,2025-11-19,Industry
+Gemini 3 Pro,Google DeepMind,2025-11-18,Industry
+Gemini 3 Deep Think,Google DeepMind,2025-11-18,Industry
+π0.6 (pi-0.6),Physical Intelligence,2025-11-17,Industry
+P1-235B-A22B,Shanghai AI Lab,2025-11-17,Academia
+Grok 4.1,xAI,2025-11-17,Industry
+GPT-5.1 Instant,OpenAI,2025-11-13,Industry
+GPT-5.1,OpenAI,2025-11-13,Industry
+GPT-5.1-Codex,OpenAI,2025-11-12,Industry
+Meta's Generative Ads Model (GEM),Meta AI,2025-11-10,Industry
+Kaiju Small,Character.ai,2025-11-07,Industry
+Kaiju Medium,Character.ai,2025-11-07,Industry
+Kaiju Large,Character.ai,2025-11-07,Industry
+Kimi K2 Thinking,Moonshot,2025-11-06,Industry
+Tongyi DeepResearch,Alibaba,2025-10-28,Industry
+MiniMax-M2,MiniMax,2025-10-27,Industry
+Veo 3.1,Google DeepMind,2025-10-15,Industry
+Claude Haiku 4.5,Anthropic,2025-10-15,Industry
+Ling-1T,Ant Group,2025-10-10,Industry
+GPT-5 Pro,OpenAI,2025-10-07,Industry
+Sora 2.0,OpenAI,2025-09-30,Industry
+GLM-4.6,"Z.ai (Zhipu AI),Tsinghua University",2025-09-30,"Industry,Academia"
+Claude Sonnet 4.5,Anthropic,2025-09-29,Industry
+Gemini Robotics-ER 1.5,Google DeepMind,2025-09-25,Industry
+Qwen3-VL-235B-A22B,Alibaba,2025-09-23,Industry
+Qwen3-Omni-30B-A3B,Alibaba,2025-09-22,Industry
+AgentFounder-30B,Alibaba,2025-09-16,Industry
+Qwen3-Max,Alibaba,2025-09-05,Industry
+LongCat-Flash,Meituan Inc,2025-09-01,Industry
+Gemini 2.5 Flash Image (Nano Banana),Google,2025-08-26,Industry
+GPT-5 nano,OpenAI,2025-08-07,Industry
+GPT-5 mini,OpenAI,2025-08-07,Industry
+GPT-5,OpenAI,2025-08-07,Industry
+gpt-oss-120b,OpenAI,2025-08-05,Industry
+gpt-oss-20b,OpenAI,2025-08-05,Industry
+Claude Opus 4.1,Anthropic,2025-08-05,Industry
+Qwen Image,Alibaba,2025-08-04,Industry
+Hierarchical Reasoning Model (HPM),Sapient Intelligence,2025-08-04,
+MindLink-72B,Kunlun Inc.,2025-08-01,Industry
+Gemini 2.5 Deep Think,"Google,Google DeepMind",2025-08-01,"Industry,Industry"
+GLM-4.5,"Z.ai (Zhipu AI),Tsinghua University",2025-07-28,"Industry,Academia"
+Qwen3-235B-A22B-Thinking (Jul 2025),Alibaba,2025-07-25,Industry
+Qwen3-235B-A22B (Jul 2025),Alibaba,2025-07-25,Industry
+Qwen3-Coder-480B-A35B,Alibaba,2025-07-22,Industry
+EXAONE 4.0 (32B),LG AI Research,2025-07-15,Industry
+Gemini Embedding,Google DeepMind,2025-07-14,Industry
+Kimi K2,Moonshot,2025-07-11,Industry
+Grok 4 Heavy,xAI,2025-07-10,Industry
+Grok 4,xAI,2025-07-09,Industry
+EXAONE Path 2.0,LG AI Research,2025-07-09,Industry
+FGN,Google DeepMind,2025-06-12,Industry
+Seed-1.6-Thinking,ByteDance,2025-06-11,Industry
+Qwen3 Embedding,Alibaba,2025-06-05,Industry
+Gemini 2.5 Pro (Jun 2025),Google DeepMind,2025-06-05,Industry
+DeepSeek-R1 (May 2025),DeepSeek,2025-05-28,Industry
+Claude Sonnet 4,Anthropic,2025-05-22,Industry
+Claude Opus 4,Anthropic,2025-05-22,Industry
+Veo 3,Google DeepMind,2025-05-21,Industry
+Imagen 4,Google,2025-05-20,Industry
+Seed1.5-VL,ByteDance,2025-05-11,Industry
+Gemini 2.5 Pro (May 2025),Google DeepMind,2025-05-06,Industry
+Qwen3-235B-A22B,Alibaba,2025-04-29,Industry
+gpt-image-1,OpenAI,2025-04-23,Industry
+π0.5 (pi-0.5),Physical Intelligence,2025-04-22,Industry
+Pangu Ultra,Huawei,2025-04-10,Industry
+Llama 4 Scout,Meta AI,2025-04-05,Industry
+Llama 4 Maverick,Meta AI,2025-04-05,Industry
+Llama 4 Behemoth (preview),Meta AI,2025-04-05,Industry
+GPT-4o (Mar 2025),OpenAI,2025-03-27,Industry
+Gemini 2.5 Pro (Mar 2025),Google DeepMind,2025-03-25,Industry
+DeepSeek-V3 (Mar 2025),DeepSeek,2025-03-24,Industry
+Diffusion Renderer,"Nvidia,University of Toronto,Vector Institute,University of Illinois Urbana-Champaign (UIUC)",2025-03-22,"Industry,Academia,Academia,Academia"
+o1-pro,OpenAI,2025-03-19,Industry
+EXAONE Deep 32B,LG AI Research,2025-03-16,Industry
+ERNIE-4.5-VL-424B-A47B (文心大模型4.5),Baidu,2025-03-16,Industry
+Cohere Command A,Cohere,2025-03-13,Industry
+Hunyuan-TurboS,Tencent,2025-03-11,Industry
+QwQ-32B,Alibaba,2025-03-06,Industry
+Mistral OCR,Mistral AI,2025-03-06,Industry
+Mercury,Inception Labs,2025-02-27,Industry
+GPT-4.5,OpenAI,2025-02-27,Industry
+Claude 3.7 Sonnet,Anthropic,2025-02-24,Industry
+Grok 3,xAI,2025-02-17,Industry
+o3-mini,OpenAI,2025-01-31,Industry
+GPT-4o (Jan 2025),OpenAI,2025-01-29,Industry
+Computer-Using Agent (CUA),OpenAI,2025-01-23,Industry
+Kimi k1.5,Moonshot,2025-01-22,Industry
+Doubao-1.5-pro,ByteDance,2025-01-22,Industry
+Eagle 2,"Nvidia,Nanjing University,Tsinghua University,Hong Kong Polytechnic University,Johns Hopkins University,New York University (NYU)",2025-01-20,"Industry,Academia,Academia,Academia,Academia,Academia"
+DeepSeek-R1,DeepSeek,2025-01-20,Industry
+INTELLECT-MATH,Prime Intellect,2025-01-17,Industry
+Stable Point Aware 3D (SPAR3D),"Stability AI,University of Illinois Urbana-Champaign (UIUC)",2025-01-08,"Industry,Academia"
+Eurus-2-7B-PRIME,"Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",2025-01-02,"Academia,Academia,Academia,Academia,Academia"
+STORM-B/8,"University of Southern California,Georgia Institute of Technology,Stanford University,Nvidia",2024-12-31,"Academia,Academia,Academia,Industry"
+DeepSeek-V3,DeepSeek,2024-12-24,Industry
+o3,OpenAI,2024-12-20,Industry
+Veo 2,Google DeepMind,2024-12-16,Industry
+Apollo 7B,"Meta AI,Stanford University",2024-12-13,"Industry,Academia"
+Gemini 2.0 Pro,Google DeepMind,2024-12-11,Industry
+Sora Turbo,OpenAI,2024-12-09,Industry
+EXAONE 3.5 32B,LG AI Research,2024-12-09,Industry
+Llama 3.3 70B,Meta AI,2024-12-06,Industry
+o1,OpenAI,2024-12-05,Industry
+NVILA 15B,"Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,University of California San Diego,University of Washington,Tsinghua University",2024-12-05,"Industry,Academia,Academia,Academia,Academia,Academia"
+Infinity,ByteDance,2024-12-05,Industry
+Amazon Nova Pro,Amazon,2024-12-03,Industry
+Fugatto 1,Nvidia,2024-11-25,Industry
+GPT-4o (Nov 2024),OpenAI,2024-11-20,Industry
+Suno v4,Suno,2024-11-19,Industry
+Pixtral Large,Mistral AI,2024-11-18,Industry
+k0-math,Moonshot,2024-11-16,Industry
+Gemini-Exp-1114,Google DeepMind,2024-11-15,Industry
+SeedEdit,ByteDance,2024-11-11,Industry
+Hunyuan-Large,Tencent,2024-11-06,Industry
+Doubao-pro,ByteDance,2024-10-28,Industry
+NVLM-X 72B,Nvidia,2024-10-22,Industry
+NVLM-H 72B,Nvidia,2024-10-22,Industry
+NVLM-D 72B,Nvidia,2024-10-22,Industry
+Claude 3.5 Sonnet (October 2024),Anthropic,2024-10-22,Industry
+Yi-Lightning,01.AI,2024-10-16,Industry
+CHAI-1,Chai discovery,2024-10-15,Industry
+Llama-3.1-Nemotron-70B-Instruct,"Nvidia,Meta AI",2024-10-12,"Industry,Industry"
+RDT-1B,Tsinghua University,2024-10-10,Academia
+Palmyra X 004,Writer,2024-10-09,Industry
+GR-2,ByteDance,2024-10-08,Industry
+Movie Gen Video,Meta AI,2024-10-04,Industry
+PixelDance,ByteDance,2024-09-24,Industry
+Llama 3.2 11B,Meta AI,2024-09-24,Industry
+Telechat2-115B,China Telecom,2024-09-20,Industry
+Qwen2.5-72B,Alibaba,2024-09-19,Industry
+Qwen2.5 Instruct (72B),Alibaba,2024-09-19,Industry
+Oryx 34B,"Tsinghua University,Tencent,Nanyang Technological University",2024-09-19,"Academia,Industry,Academia"
+Qwen2.5-32B,Alibaba,2024-09-17,Industry
+o1-preview,OpenAI,2024-09-12,Industry
+o1-mini,OpenAI,2024-09-12,Industry
+DeepSeek-V2.5,DeepSeek,2024-09-06,Industry
+Hunyuan Turbo,Tencent,2024-09-05,Industry
+Harrison.rad.1,Harrison.ai,2024-09-05,Industry
+AlphaProteo,Google DeepMind,2024-09-05,Industry
+Hairuo,Inspur,2024-08-29,Industry
+GLM-4-Plus,Z.ai (Zhipu AI),2024-08-29,Industry
+Jamba 1.5-Large,AI21 Labs,2024-08-22,Industry
+Grok-2,xAI,2024-08-13,Industry
+Table Tennis Agent,Google DeepMind,2024-08-07,Industry
+LLaVA-OV-72B,"ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)",2024-08-06,"Industry,Academia,Academia,Academia"
+GPT-4o (Aug 2024),OpenAI,2024-08-06,Industry
+AFM-server,Apple,2024-07-29,Industry
+AFM-on-device,Apple,2024-07-29,Industry
+Mistral Large 2,Mistral AI,2024-07-24,Industry
+Llama 3.1-405B,Meta AI,2024-07-23,Industry
+GPT-4o mini,OpenAI,2024-07-18,Industry
+Mathstral,Mistral AI,2024-07-16,Industry
+DeepL LLM,DeepL,2024-07-16,Industry
+SenseChat 5.5,SenseTime,2024-07-06,Industry
+Ernie 4.0 Turbo,Baidu,2024-06-28,Industry
+ESM3 (98B),"EvolutionaryScale,University of California (UC) Berkeley",2024-06-25,"Industry,Academia"
+Cambrian-1-34B,New York University (NYU),2024-06-24,Academia
+Claude 3.5 Sonnet,Anthropic,2024-06-20,Industry
+DeepSeek-Coder-V2 236B,DeepSeek,2024-06-17,Industry
+Nemotron-4 340B,Nvidia,2024-06-14,Industry
+OpenVLA,"Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence",2024-06-13,"Academia,Academia,Industry,Industry,Academia,Industry"
+Qwen2-72B,Alibaba,2024-06-07,Industry
+ALLaM adapted 70B,Saudi Data and Artificial Intelligence Authority,2024-05-21,"Industry,Government"
+Octo-Base,"University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind",2024-05-20,"Academia,Academia,Academia,Industry"
+GLM-4 (0520),Z.ai (Zhipu AI),2024-05-20,Industry
+Yi-Large,01.AI,2024-05-13,Industry
+GPT-4o,OpenAI,2024-05-13,Industry
+AlphaFold 3,"Google DeepMind,Isomorphic Labs",2024-05-08,"Industry,Industry"
+VILA1.5-13B,"Nvidia,Massachusetts Institute of Technology (MIT)",2024-05-03,"Industry,Academia"
+GenCast,Google DeepMind,2024-05-01,Industry
+Llama 3-70B,Meta AI,2024-04-18,Industry
+Reka Core,Reka AI,2024-04-15,Industry
+GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,Industry
+ReALM,Apple,2024-03-29,Industry
+DBRX,Databricks,2024-03-27,Industry
+MM1-30B,Apple,2024-03-14,Industry
+ManiGaussian,"Tsinghua University,Nanyang Technological University,Carnegie Mellon University (CMU)",2024-03-13,"Academia,Academia,Academia"
+Inflection-2.5,Inflection AI,2024-03-07,Industry
+Claude 3 Sonnet,Anthropic,2024-03-04,Industry
+Claude 3 Opus,Anthropic,2024-03-04,Industry
+Aramco Metabrain AI,Saudi Aramco,2024-03-04,"Industry,Government"
+Mistral Large,Mistral AI,2024-02-26,Industry
+MegaScale (Production),"ByteDance,Peking University",2024-02-23,"Industry,Academia"
+Stable Diffusion 3,Stability AI,2024-02-22,Industry
+Sora,OpenAI,2024-02-15,Industry
+Gemini 1.5 Pro,Google DeepMind,2024-02-15,Industry
+Aya,"Cohere Labs (formerly Cohere for AI),Brown University,Cohere,Carnegie Mellon University (CMU),Massachusetts Institute of Technology (MIT)",2024-02-12,"Industry,Academia,Industry,Academia,Academia"
+Qwen1.5-72B,Alibaba,2024-02-04,Industry
+Qwen-VL-Max,Alibaba,2024-01-25,Industry
+AlphaGeometry,"Google DeepMind,New York University (NYU)",2024-01-17,"Industry,Academia"
+Palmyra X 003,Writer,2024-01-01,Industry
+Kimi Explorer,Moonshot,2024-01-01,Industry
+CoRe,Tsinghua University,2023-12-29,Academia
+GQA-8-XXL,Google Research,2023-12-23,Industry
+nekomata-14b,rinna,2023-12-21,Industry
+Gemini Nano-2,Google DeepMind,2023-12-19,Industry
+Gemini Nano-1,Google DeepMind,2023-12-19,Industry
+FunSearch,Google DeepMind,2023-12-14,Industry
+CogAgent,"Tsinghua University,Z.ai (Zhipu AI)",2023-12-14,"Academia,Industry"
+VILA-13B,"Nvidia,Massachusetts Institute of Technology (MIT)",2023-12-12,"Industry,Academia"
+W.A.L.T,"Stanford University,Google Research,Georgia Institute of Technology",2023-12-11,"Academia,Industry,Academia"
+Mixtral 8x7B,Mistral AI,2023-12-11,Industry
+SeamlessM4T,"Facebook,INRIA,University of California (UC) Berkeley",2023-12-08,"Industry,Academia,Academia"
+Llama Guard,Meta AI,2023-12-07,Industry
+Gemini 1.0 Ultra,Google DeepMind,2023-12-06,Industry
+Gemini 1.0 Pro,Google DeepMind,2023-12-06,Industry
+Mamba-24M (SC09),"Carnegie Mellon University (CMU),Princeton University",2023-12-01,"Academia,Academia"
+Qwen-72B,Alibaba,2023-11-30,Industry
+PPLX-70B-Online,Perplexity,2023-11-29,Industry
+GNoME for crystal discovery,Google DeepMind,2023-11-29,Industry
+Inflection-2,Inflection AI,2023-11-22,Industry
+Claude 2.1,Anthropic,2023-11-21,Industry
+AndesGPT,Oppo Mobile Telecommunications,2023-11-16,Industry
+Nemotron-3-8B,Nvidia,2023-11-15,Industry
+Qwen-Audio-Chat,Alibaba,2023-11-14,Industry
+GraphCast,Google DeepMind,2023-11-14,Industry
+Volcano 13B,"Korea University,Korea Advanced Institute of Science and Technology (KAIST),LG",2023-11-13,"Academia,Academia,Industry"
+SPHINX (Llama 2 13B),"Shanghai AI Lab,Chinese University of Hong Kong (CUHK),ShanghaiTech University",2023-11-13,"Academia,Academia,Academia"
+RoFormer,Zhuiyi Technology,2023-11-08,Industry
+MultiBand Diffusion,"Meta AI,Hebrew University of Jerusalem,LORIA",2023-11-08,"Industry,Academia,Academia"
+OmniVec,TensorTour,2023-11-07,Industry
+mPLUG-Owl2,Alibaba,2023-11-07,Industry
+GPT-4 Turbo (Nov 2023),OpenAI,2023-11-06,Industry
+CogVLM-17B,"Tsinghua University,Z.ai (Zhipu AI),Beihang University",2023-11-06,"Academia,Industry,Academia"
+LLaVA 1.5,"University of Wisconsin Madison,Microsoft Research",2023-11-05,"Academia,Industry"
+Grok-1,xAI,2023-11-04,Industry
+RT-Trajectory,"Google DeepMind,University of California San Diego,Stanford University",2023-11-03,"Industry,Academia,Academia"
+BLUUMI,"University of Turku,Hugging Face",2023-11-03,"Academia,Industry"
+Yi-34B,01.AI,2023-11-02,Industry
+Cohere Embed,Cohere,2023-11-02,Industry
+Skywork-13B,Kunlun Inc.,2023-10-30,Industry
+ChatGLM3-6B,Z.ai (Zhipu AI),2023-10-27,Industry
+DiT-XL/2 + CADS,"ETH Zurich,Disney Research",2023-10-26,"Academia,Industry"
+CODEFUSION (Python),"Microsoft,Microsoft Research",2023-10-26,"Industry,Industry"
+DALL·E 3,OpenAI,2023-10-19,Industry
+PaLI-3,"Google DeepMind,Google Research,Google Cloud",2023-10-17,"Industry,Industry,Industry"
+ERNIE 4.0,Baidu,2023-10-17,Industry
+RT-2-X,Google DeepMind,2023-10-13,Industry
+Ferret (13B),"Columbia University,Apple",2023-10-11,"Academia,Industry"
+RoseTTAFold All-Atom (RFAA),"University of Washington,Seoul National University,University of Sheffield",2023-10-09,"Academia,Academia,Academia"
+FinGPT-13B,"University of California Los Angeles (UCLA),Columbia University,New York University (NYU)",2023-10-07,"Academia,Academia,Academia"
+CTM (CIFAR-10),"Stanford University,Sony",2023-10-01,"Academia,Industry"
+GPT-3.5 Turbo Instruct,OpenAI,2023-09-28,Industry
+Amazon Titan,Amazon,2023-09-28,Industry
+Show-1,National University of Singapore,2023-09-27,Academia
+GPT-4V,OpenAI,2023-09-25,Industry
+AlphaMissense,Google DeepMind,2023-09-22,Industry
+Robot Parkour,"Shanghai Qi Zhi institute,Stanford University,Carnegie Mellon University (CMU),Tsinghua University",2023-09-12,"Academia,Academia,Academia"
+Falcon-180B,Technology Innovation Institute,2023-09-06,Government
+Swift,Intel Labs,2023-08-30,Industry
+Jais,"Cerebras Systems,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Inception G42",2023-08-29,"Industry,Academia,Industry"
+PeptideBERT,Carnegie Mellon University (CMU),2023-08-28,Academia
+Qwen-VL,Alibaba,2023-08-24,Industry
+GGNN,"Westlake University,Tsinghua University,Toyota Technological Institute at Chicago",2023-08-05,"Academia,Academia,Academia"
+RT-2,Google DeepMind,2023-07-28,Industry
+AudioLM,Google Research,2023-07-26,Industry
+Llama 2-70B,Meta AI,2023-07-18,Industry
+Llama 2-7B,Meta AI,2023-07-18,Industry
+GPT3-2.7B (FlashAttention-2),"Stanford University,Princeton University",2023-07-18,"Academia,Academia"
+Claude 2,Anthropic,2023-07-11,Industry
+xTrimoPGLM -100B,"Tsinghua University,BioMap Research",2023-07-06,"Academia,Industry"
+InternLM,"Shanghai AI Lab,SenseTime",2023-07-06,"Academia,Industry"
+Pangu-Weather,Huawei,2023-07-05,Industry
+Stable Diffusion XL (SDXL),Stability AI,2023-07-04,Industry
+HyenaDNA,"Stanford University,Harvard University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",2023-06-27,"Academia,Academia,Academia,Academia"
+ERNIE 3.5,Baidu,2023-06-27,Industry
+GPT-4 (Jun 2023),OpenAI,2023-06-13,Industry
+GPT-3.5 Turbo,OpenAI,2023-06-13,Industry
+MusicGen,Meta AI,2023-06-08,Industry
+LTM-1,Magic,2023-06-06,Industry
+PaLI-X,Google Research,2023-05-29,Industry
+DPO on Pythia-2.8B,"Stanford University,CZ Biohub Network",2023-05-29,"Academia,Academia"
+Goat-7B,National University of Singapore,2023-05-23,Academia
+CodeT5+,Salesforce,2023-05-20,Industry
+ONE-PEACE,"Alibaba,Huazhong University of Science and Technology",2023-05-18,"Industry,Academia"
+CoEdiT-xxl,"University of Minnesota,Grammarly",2023-05-17,"Academia,Industry"
+Med-PaLM 2,"Google Research,DeepMind",2023-05-16,"Industry,Industry"
+InstructBLIP,"Salesforce Research,Hong Kong University of Science and Technology (HKUST),Nanyang Technological University",2023-05-11,"Industry,Academia,Academia"
+PaLM 2,Google,2023-05-10,Industry
+StarCoder,"Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich",2023-05-09,"Industry,Industry,Academia,Academia,Academia,Academia,Academia,Academia,Industry,Academia,Academia,Government,Government,Academia,Academia,Academia,Academia,Industry,Academia,Industry,Academia,Academia,Academia,Academia,Industry,Industry,Industry,Academia,Academia,Government,Academia,Research collective,Government"
+ImageBind,Meta AI,2023-05-09,Industry
+Agile Soccer Robot,Google DeepMind,2023-04-26,Industry
+LLaVA,"University of Wisconsin Madison,Microsoft Research,Columbia University",2023-04-17,"Academia,Industry,Academia"
+DINOv2,"Facebook AI Research,INRIA",2023-04-14,"Industry,Academia"
+Incoder-6.7B,"Facebook AI Research,University of Washington,University of California (UC) Berkeley,Carnegie Mellon University (CMU),Toyota Technological Institute at Chicago",2023-04-09,"Industry,Academia,Academia,Academia,Academia"
+Segment Anything Model,Meta AI,2023-04-05,Industry
+BloombergGPT,"Bloomberg,Johns Hopkins University",2023-03-30,"Industry,Academia"
+VideoMAE V2,"Nanjing University,Shenzhen Institute of Advanced Technology,Shanghai AI Lab",2023-03-29,"Academia,Academia"
+SigLIP 400M,Google DeepMind,2023-03-27,Industry
+Firefly,Adobe,2023-03-21,Industry
+PanGu-Σ,Huawei Noah's Ark Lab,2023-03-20,Industry
+Gen-2,Runway,2023-03-20,Industry
+LEP-AD,"King Abdullah University of Science and Technology (KAUST),Karolinska Institute",2023-03-15,"Academia,Academia"
+GPT-4 (Mar 2023),OpenAI,2023-03-15,Industry
+Falcon-40B,Technology Innovation Institute,2023-03-15,Government
+Claude,Anthropic,2023-03-14,Industry
+PaLM-E,"Google,TU Berlin",2023-03-06,"Industry,Academia"
+AudioGen,"Meta AI,Hebrew University of Jerusalem",2023-03-05,"Industry,Academia"
+DiT-XL/2,"New York University (NYU),University of California (UC) Berkeley",2023-03-02,"Academia,Academia"
+LLaMA-65B,Meta AI,2023-02-24,Industry
+BASIC-L + Lion,"Google,University of California Los Angeles (UCLA)",2023-02-13,"Industry,Academia"
+ViT-22B,Google,2023-02-10,Industry
+ProteinDT,"University of California (UC) Berkeley,California Institute of Technology,University of Toronto,University of Wisconsin Madison,Texas A&M,Nvidia,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2023-02-09,"Academia,Academia,Academia,Academia,Academia,Industry,Academia"
+Gen-1,Runway,2023-02-06,Industry
+BLIP-2 (Q-Former),Salesforce Research,2023-01-30,Industry
+DDPM-IP (CelebA),Utrecht University,2023-01-27,Academia
+MusicLM,Google,2023-01-26,Industry
+Ankh_large,"Technical University of Munich,Columbia University",2023-01-16,"Academia,Academia"
+Nucleotide Transformer,"Nvidia,Technical University of Munich,InstaDeep",2023-01-15,"Industry,Academia,Industry"
+DreamerV3,"DeepMind,University of Toronto",2023-01-10,"Industry,Academia"
+VALL-E,Microsoft,2023-01-05,Industry
+Hybrid H3-2.7B,"Stanford University,University at Buffalo",2022-12-28,"Academia,Academia"
+CaLM,University of Oxford,2022-12-19,Academia
+RT-1,Google,2022-12-13,Industry
+TranceptEve,"University of Oxford,Harvard Medical School",2022-12-10,"Academia,Academia"
+Vega v2,"Wuhan University,JD Explore Academy,Shanghai AI Lab,Nanyang Technological University,Washington University in St Louis,Chongqing University of Posts and Telecommunications,University of Sydney",2022-12-04,"Academia,Academia,Academia,Academia,Academia,Academia"
+DeepNash,DeepMind,2022-12-01,Industry
+DiT-XL/2 + Discriminator Guidance,"Korea Advanced Institute of Science and Technology (KAIST),NAVER",2022-11-28,"Academia,Industry"
+Discriminator Guidance,"Korea Advanced Institute of Science and Technology (KAIST),NAVER",2022-11-28,"Academia,Industry"
+ALM 1.0,Beijing Academy of Artificial Intelligence / BAAI,2022-11-28,Academia
+CICERO,Meta AI,2022-11-22,Industry
+AR-LDM,"Alibaba,University of Waterloo,Vector Institute",2022-11-20,"Industry,Academia,Academia"
+Fusion in Encoder,Samsung,2022-11-18,Industry
+Galactica,Meta AI,2022-11-16,Industry
+EVA-01,"Beijing Academy of Artificial Intelligence / BAAI,Huazhong University of Science and Technology,Zhejiang University (ZJU),Beijing Institute of Technology",2022-11-14,"Academia,Academia,Academia,Academia"
+AltCLIP_M9,Beijing Academy of Artificial Intelligence / BAAI,2022-11-12,Academia
+InternImage,"Shanghai AI Lab,Tsinghua University,Nanjing University,SenseTime,Chinese University of Hong Kong (CUHK)",2022-11-10,"Academia,Academia,Academia,Industry,Academia"
+mT0-13B,"Hugging Face,BigScience",2022-11-03,"Industry,Research collective"
+Mogrifier RLSTM (WT2),DeepMind,2022-11-03,Industry
+eDiff-I,Nvidia,2022-11-02,Industry
+EnCodec,Meta AI,2022-10-24,Industry
+U-PaLM (540B),Google,2022-10-20,Industry
+LMSI-Palm,"Google,University of Illinois Urbana-Champaign (UIUC)",2022-10-20,"Industry,Academia"
+Flan-PaLM 540B,Google,2022-10-20,Industry
+GenSLM,"University of Chicago,Nvidia,Harvard University,Cerebras Systems,Technical University of Munich,California Institute of Technology",2022-10-11,"Academia,Industry,Academia,Industry,Academia,Academia"
+Diplodocus,"Meta AI,Massachusetts Institute of Technology (MIT)",2022-10-11,"Industry,Academia"
+Phenaki,"University College London (UCL),University of Michigan,Google Brain",2022-10-05,"Academia,Academia,Industry"
+AlphaTensor,DeepMind,2022-10-05,Industry
+DiffDock,Massachusetts Institute of Technology (MIT),2022-10-04,Academia
+Make-A-Video,Meta AI,2022-09-29,Industry
+Whisper,OpenAI,2022-09-21,Industry
+SauTech,"Saudi Data and Artificial Intelligence Authority,Saudi Company for Artificial Intelligence",2022-09-14,"Industry,Government,Industry,Government"
+PaLI,Google,2022-09-14,Industry
+BEIT-3,Microsoft,2022-08-22,Industry
+BlenderBot 3,"McGill University,Meta AI,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2022-08-10,"Academia,Industry,Academia"
+GLM-130B,Tsinghua University,2022-08-04,Academia
+AlexaTM 20B,Amazon,2022-08-02,Industry
+OmegaPLM,"Massachusetts Institute of Technology (MIT),Westlake University",2022-07-22,"Academia,Academia"
+ESM2-15B,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia"
+BLOOM-176B,"Hugging Face,BigScience",2022-07-11,"Industry,Research collective"
+NLLB,Meta AI,2022-07-06,Industry
+CodeT5-large,Salesforce,2022-07-05,Industry
+Minerva (540B),Google,2022-06-29,Industry
+ProGen2-xlarge,"Salesforce Research,Columbia University,Johns Hopkins University",2022-06-27,"Industry,Academia,Academia"
+Parti,Google Research,2022-06-22,Industry
+CoCa,Google Research,2022-06-14,Industry
+MetaLM,Microsoft Research,2022-06-13,Industry
+DITTO,"Tsinghua University,Apple,Westlake University,Chinese University of Hong Kong (CUHK)",2022-06-06,"Academia,Industry,Academia,Academia"
+Diffusion-GAN,"UT Austin,Microsoft",2022-06-05,"Academia,Industry"
+CogVideo,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2022-05-29,"Academia,Academia"
+Tranception,"University of Oxford,Harvard Medical School,Cohere",2022-05-27,"Academia,Academia,Industry"
+GPT-2 Medium (FlashAttention),"Stanford University,University at Buffalo",2022-05-27,"Academia,Academia"
+Imagen,Google Brain,2022-05-23,Industry
+SimCSE,"Princeton University,Tsinghua University",2022-05-18,"Academia,Academia"
+Gato,DeepMind,2022-05-12,Industry
+UL2,"Google Research,Google Brain",2022-05-10,"Industry,Industry"
+DeBERTaV3large + KEAR,Microsoft,2022-05-04,Industry
+OPT-175B,Meta AI,2022-05-02,Industry
+Flamingo,DeepMind,2022-04-29,Industry
+XMC-GAN,Google Research,2022-04-14,Industry
+Sparse all-MLP,Meta AI,2022-04-14,Industry
+Stable Diffusion (LDM-KL-8-G),"Runway,Ludwig Maximilian University of Munich,Heidelberg University",2022-04-13,"Industry,Academia,Academia"
+BERT-RBP,Waseda University,2022-04-07,Academia
+DALL·E 2,OpenAI,2022-04-06,Industry
+PaLM (540B),Google Research,2022-04-04,Industry
+Chinchilla,DeepMind,2022-03-29,Industry
+Make-A-Scene,Meta AI,2022-03-24,Industry
+"Segatron-XL large, M=384 + HCP","Microsoft Research,University of Waterloo",2022-03-21,"Industry,Academia"
+GPT-3.5 (davinci-002),OpenAI,2022-03-15,Industry
+ViT-G (model soup),"University of Washington,Columbia University,Google,Meta AI,Tel Aviv University",2022-03-10,"Academia,Academia,Industry,Industry,Academia"
+MegaSyn,Collaborations Pharmaceuticals,2022-03-07,Industry
+Statement Curriculum Learning,OpenAI,2022-03-02,Industry
+DeepNet,Microsoft Research,2022-03-01,Industry
+PolyCoder,Carnegie Mellon University (CMU),2022-02-26,Academia
+FourCastNet,"Nvidia,NERSC, Lawrence Berkeley National Laboratory,University of Michigan,Rice University,California Institute of Technology,Purdue University",2022-02-22,"Industry,Government,Academia,Academia,Academia,Academia"
+ST-MoE,"Google,Google Brain,Google Research",2022-02-17,"Industry,Industry,Industry"
+Midjourney V1,Midjourney,2022-02-15,Industry
+ProteinBERT,"Hebrew University of Jerusalem,Ben-Gurion University of the Negev,Deep Trading",2022-02-10,"Academia,Academia,Industry"
+LaMDA,Google,2022-02-10,Industry
+GPT-NeoX-20B,EleutherAI,2022-02-09,Research collective
+MaskGIT (ImageNet),Google Research,2022-02-08,Industry
+RETRO-7B,DeepMind,2022-02-07,Industry
+AlphaCode,DeepMind,2022-02-02,Industry
+InstructGPT 175B,OpenAI,2022-01-27,Industry
+InstructGPT 6B,OpenAI,2022-01-27,Industry
+InstructGPT 1.3B,OpenAI,2022-01-27,Industry
+OntoProtein,Zhejiang University (ZJU),2022-01-23,Academia
+AbLang (heavy sequences),University of Oxford,2022-01-22,Academia
+data2vec (vision),Meta AI,2022-01-20,Industry
+data2vec (speech),Meta AI,2022-01-20,Industry
+data2vec (language),Meta AI,2022-01-20,Industry
+Detic,"Meta AI,University of Texas at Austin",2022-01-07,"Industry,Academia"
+ERNIE-ViLG,Baidu,2021-12-31,Industry
+ERNIE 3.0 Titan,"Baidu,Peng Cheng Laboratory",2021-12-23,"Industry,Academia"
+XGLM-7.5B,"Meta AI,Facebook AI Research",2021-12-20,"Industry,Industry"
+LDM-1.45B,"Heidelberg University,Runway",2021-12-20,"Academia,Industry"
+Contriever,"Meta AI,University College London (UCL),PSL University,Université Grenoble Alpes",2021-12-16,"Industry,Academia,Academia,Academia"
+LongT5,Google Research,2021-12-15,Industry
+GLaM,Google,2021-12-13,Industry
+Gopher (280B),DeepMind,2021-12-08,Industry
+Student of Games,DeepMind,2021-12-06,Industry
+T-NLRv5 XXL,Microsoft,2021-12-03,Industry
+NÜWA,"Microsoft Research,Peking University",2021-11-24,"Industry,Academia"
+Florence,Microsoft,2021-11-22,Industry
+BASIC-L,Google,2021-11-19,Industry
+Swin Transformer V2 (SwinV2-G),Microsoft Research Asia,2021-11-18,Industry
+AliceMind-MMU,Alibaba,2021-11-17,Industry
+ViT-G/14 (LiT),Google Research,2021-11-15,Industry
+Masked Autoencoders ViT-H,Facebook AI Research,2021-11-11,Industry
+Projected GAN,Heidelberg University,2021-11-01,Academia
+CodeT5-base,"Salesforce,Nanyang Technological University",2021-11-01,"Industry,Academia"
+S4,Stanford University,2021-10-31,Academia
+EfficientZero,"Tsinghua University,University of California (UC) Berkeley,Shanghai Qi Zhi institute",2021-10-30,"Academia,Academia"
+Eve,"Harvard Medical School,University of Oxford",2021-10-27,"Academia,Academia"
+base LM+GNN+kNN,"Shannon.AI,Nanjing University,Nanyang Technological University,Zhejiang University (ZJU)",2021-10-17,"Industry,Academia,Academia,Academia"
+Yuan 1.0,Inspur,2021-10-12,Industry
+Megatron-Turing NLG 530B,"Microsoft,Nvidia",2021-10-11,"Industry,Industry"
+AlphaFold-Multimer,"Google DeepMind,DeepMind",2021-10-04,"Industry,Industry"
+Turing ULRv5,Microsoft,2021-09-28,Industry
+TrOCR,"Beihang University,Microsoft Research Asia",2021-09-21,"Academia,Industry"
+PLATO-XL,Baidu,2021-09-20,Industry
+HyperCLOVA 204B,NAVER,2021-09-10,Industry
+PermuteFormer,Peking University,2021-09-06,Academia
+MEB,Microsoft,2021-09-04,Industry
+FLAN 137B,Google Research,2021-09-03,Industry
+XLMR-XXL,Facebook AI Research,2021-08-17,Industry
+DNABERT,Northeastern University,2021-08-15,Academia
+Zidong Taichu,"Chinese Academy of Sciences,Wuhan AI Computing Center",2021-08-11,"Academia,Government"
+Jurassic-1-Jumbo,AI21 Labs,2021-08-11,Industry
+W2v-BERT,"Google Brain,Massachusetts Institute of Technology (MIT)",2021-08-07,"Industry,Academia"
+YOLOX-X,Megvii Inc,2021-08-06,Industry
+6-Act Tether,"Facebook AI Research,Georgia Institute of Technology",2021-08-03,"Industry,Academia"
+SEER,"Facebook AI Research,INRIA",2021-07-29,"Industry,Academia"
+HuBERT,Facebook AI Research,2021-07-27,Industry
+GOAT,DeepMind,2021-07-27,Industry
+Codex,OpenAI,2021-07-07,Industry
+ERNIE 3.0,Baidu,2021-07-05,Industry
+Adaptive Input Transformer + RD,"Microsoft Research Asia,Soochow University",2021-06-28,"Industry,Academia"
+Fold2Seq,"IBM,Texas A&M",2021-06-24,"Industry,Academia"
+EfficientNetV2-XL,"Google,Google Brain",2021-06-23,"Industry,Industry"
+StyleGAN3-T,"Nvidia,Aalto University",2021-06-21,"Industry,Academia"
+StyleGAN3-R,"Nvidia,Aalto University",2021-06-21,"Industry,Academia"
+Denoising Diffusion Probabilistic Models (LSUN Bedroom),University of California (UC) Berkeley,2021-06-11,Academia
+ALIGN,Google Research,2021-06-11,Industry
+DeBERTa,Microsoft,2021-06-10,Industry
+EMDR,"Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),McGill University,DeepMind",2021-06-09,"Academia,Academia,Industry"
+CoAtNet,"Google,Google Research,Google Brain",2021-06-09,"Industry,Industry,Industry"
+ViT-G/14,"Google Brain,Google Research",2021-06-08,"Industry,Industry"
+ByT5-XXL,"Google,Google Research",2021-05-28,"Industry,Industry"
+Transformer local-attention (NesT-B),"Google Cloud,Google Research",2021-05-26,"Industry,Industry"
+CogView,"Tsinghua University,Alibaba DAMO Academy",2021-05-26,"Academia,Industry"
+MedBERT,"Peng Cheng Laboratory,University of Texas at Houston",2021-05-20,"Academia,Academia"
+ADM,OpenAI,2021-05-11,Industry
+ProtT5-XL-U50,"Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University",2021-05-04,"Academia,Industry,Government,Industry,Academia"
+ProtBERT-BFD,"Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology",2021-05-04,"Academia,Industry,Academia,Industry,Government"
+PLUG,Alibaba,2021-04-19,Industry
+Unicorn,Allen Institute for AI,2021-03-24,Research collective
+M6-T,Alibaba,2021-03-05,Industry
+Generative BST,Facebook AI Research,2021-03-05,Industry
+Meta Pseudo Labels,"Google Brain,Google AI",2021-03-01,"Industry,Industry"
+SRU++ Large,ASAPP,2021-02-24,Industry
+Rational DQN Average,TU Darmstadt,2021-02-18,Academia
+MSA Transformer,"Facebook AI Research,University of California (UC) Berkeley,New York University (NYU)",2021-02-13,"Industry,Academia,Academia"
+top-down frozen classifier,"University of Edinburgh,Toshiba Cambridge Research Laboratory",2021-02-09,"Academia,Industry"
+DLWP,"University of Washington,Microsoft Research",2021-02-09,"Academia,Industry"
+DeiT-B,"Meta AI,Sorbonne University",2021-01-15,"Industry,Academia"
+Switch,Google,2021-01-11,Industry
+BigSSL,"Google,Apple",2021-01-10,"Industry,Industry"
+DALL-E,OpenAI,2021-01-05,Industry
+CLIP (ViT L/14@336px),OpenAI,2021-01-05,Industry
+CLIP (ResNet-50),OpenAI,2021-01-05,Industry
+ERNIE-Doc (247M),Baidu,2020-12-31,Industry
+CT-MoS (WT2),"Google,National Tsing Hua University",2020-12-25,"Industry,Academia"
+DensePhrases,"Korea University,Princeton University",2020-12-23,"Academia,Academia"
+VQGAN + CLIP,Heidelberg University,2020-12-17,Academia
+ESM1b,"Facebook AI Research,New York University (NYU)",2020-12-15,"Industry,Academia"
+CPM-Large,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2020-12-01,"Academia,Academia"
+AlphaFold 2,DeepMind,2020-11-30,Industry
+KEPLER,"Tsinghua University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),HEC,CIFAR AI Research,Princeton University,University of Montreal / Université de Montréal",2020-11-23,"Academia,Academia,Academia,Research collective,Academia,Academia"
+wave2vec 2.0 LARGE,Facebook,2020-10-22,Industry
+ViT-Huge/14,"Google Brain,Google Research",2020-10-22,"Industry,Industry"
+ViT-Base/32,Google Brain,2020-10-22,Industry
+German ELECTRA Large,"deepset,Bayerische Staatsbibliothek Muenchen",2020-10-21,"Industry,Government"
+mT5-XXL,"Google,Google Research",2020-10-20,"Industry,Industry"
+Conformer + Wav2vec 2.0 + Noisy Student,"Google,Google Research,Google Brain",2020-10-20,"Industry,Industry,Industry"
+LUKE,"University of Washington,National Institute of Informatics",2020-10-02,Academia
+ProBERTa,"University of Illinois Urbana-Champaign (UIUC),Reed College",2020-09-01,"Academia,Academia"
+ERNIE-GEN (large),Baidu,2020-08-06,Industry
+DeLighT,"University of Washington,Allen Institute for AI,Facebook AI Research",2020-08-03,"Academia,Research collective,Industry"
+EfficientDet,Google Brain,2020-07-27,Industry
+Hopfield Networks (2020),"Johannes Kepler University Linz,Institute of Advanced Research in Artificial Intelligence,University of Oslo",2020-07-16,"Academia,Academia,Academia"
+SemExp,"Carnegie Mellon University (CMU),Facebook AI Research",2020-07-02,"Academia,Industry"
+GShard (dense),Google,2020-06-30,Industry
+GPT-3 175B (davinci),OpenAI,2020-05-28,Industry
+DETR,Facebook,2020-05-26,Industry
+Retrieval-Augmented Generator,"Facebook,New York University (NYU),University College London (UCL)",2020-05-22,"Industry,Academia,Academia"
+Conformer,Google,2020-05-16,Industry
+ContextNet,Google,2020-05-07,Industry
+NAS+ESS (23M),"Northeastern University (China),NiuTrans Research,Kingsoft",2020-05-06,"Academia,Industry"
+UnifiedQA,"Allen Institute for AI,University of Washington",2020-05-02,"Research collective,Academia"
+Once for All,"MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT),IBM",2020-04-29,"Academia,Industry,Academia,Industry"
+Go-explore,"Uber AI,OpenAI",2020-04-27,"Industry,Industry"
+CURL,University of California (UC) Berkeley,2020-04-08,Academia
+Agent57,DeepMind,2020-03-30,Industry
+MetNet,Google,2020-03-24,Industry
+ELECTRA,"Stanford University,Google,Google Brain",2020-03-23,"Academia,Industry,Industry"
+Tensor-Transformer(1core)+PN (WT103),University of California (UC) Berkeley,2020-03-17,Academia
+Routing Transformer (WT-103),Google Research,2020-03-12,Industry
+TransformerXL + spectrum control,"University of California Los Angeles (UCLA),JD.com",2020-03-11,"Academia,Industry"
+TCAN (WT2),"Nanjing University,Ant Group",2020-02-28,"Academia,Industry"
+Feedback Transformer,"LORIA,University of Lorraine,Facebook AI Research",2020-02-21,"Academia,Academia,Industry"
+FFN SwiGLU,Google,2020-02-14,Industry
+Turing-NLG,Microsoft,2020-02-13,Industry
+SimCLR,Google Brain,2020-02-13,Industry
+ALBERT-xxlarge,"Toyota Technological Institute at Chicago,Google",2020-02-09,"Academia,Industry"
+TaLK Convolution,Carleton University,2020-02-08,Academia
+Perceiver IO (optical flow),DeepMind,2020-02-08,Industry
+Theseus 6/768,"University of California San Diego,Beihang University,Microsoft",2020-02-07,"Academia,Academia,Industry"
+Meena,Google Brain,2020-01-28,Industry
+ContextNet + Noisy Student,Google,2020-01-19,Industry
+AlphaFold,DeepMind,2020-01-15,Industry
+Big Transfer (BiT-L),Google Brain,2019-12-24,Industry
+DD-PPO,"Georgia Institute of Technology,Facebook AI Research,Oregon State University,Simon Fraser University",2019-12-19,"Academia,Industry,Academia,Academia"
+OpenAI Five Rerun,OpenAI,2019-12-13,Industry
+OpenAI Five,OpenAI,2019-12-13,Industry
+MMLSTM (WT-2),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,"Academia,Academia"
+MMLSTM (PTB),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,"Academia,Academia"
+StarGAN v2,"NAVER,Yonsei University,Swiss Federal Institute of Technology",2019-12-04,"Industry,Academia,Academia"
+StyleGAN2,"Nvidia,Aalto University",2019-12-03,"Industry,Academia"
+Transformer-XL DeFINE (141M),"University of Washington,Allen Institute for AI",2019-11-27,"Academia,Research collective"
+Photo-Geometric Autoencoder,University of Oxford,2019-11-25,Academia
+Transformer - LibriVox + Decoding/Rescoring,Facebook,2019-11-19,Industry
+MuZero,DeepMind,2019-11-19,Industry
+MoCo,Facebook AI,2019-11-13,Industry
+Noisy Student (L2),"Carnegie Mellon University (CMU),Google",2019-11-11,"Academia,Industry"
+Sandwich Transformer,"Allen Institute for AI,Facebook AI Research",2019-11-10,"Research collective,Industry"
+CamemBERT,"Facebook,INRIA,Sorbonne University",2019-11-10,"Industry,Academia,Academia"
+XLM-RoBERTa,Facebook AI,2019-11-05,Industry
+Base LM + kNN LM + Continuous Cache,"Stanford University,Facebook AI Research",2019-11-01,"Academia,Industry"
+AlphaStar,DeepMind,2019-10-30,Industry
+BART-large,Facebook AI,2019-10-29,Industry
+T5-11B,Google,2019-10-23,Industry
+T5-3B,Google,2019-10-23,Industry
+M4-50B,Google,2019-10-11,Industry
+DistilBERT,Hugging Face,2019-10-02,Industry
+AlphaX-1,"Facebook AI Research,Brown University",2019-10-02,"Industry,Academia"
+ALBERT,"Toyota Technological Institute at Chicago,Google Research",2019-09-26,"Academia,Industry"
+Adaptive Inputs + LayerDrop,"Facebook AI Research,LORIA",2019-09-25,"Industry,Academia"
+Megatron-LM (8.3B),Nvidia,2019-09-17,Industry
+Megatron-LM (1.2B),Nvidia,2019-09-17,Industry
+Megatron-BERT,Nvidia,2019-09-17,Industry
+UDSMProt,Fraunhofer Heinrich Hertz Institute,2019-09-04,Research collective
+"Mogrifier (d2, MoS2, MC) + dynamic eval","DeepMind,University of Oxford",2019-09-04,"Industry,Academia"
+trRosetta,"Nankai University,University of Washington,Tianjin University,Harvard University",2019-08-22,"Academia,Academia,Academia,Academia"
+EN^2AS with performance reward,"Beijing Institute of Technology,University of Technology Sydney,Monash University",2019-07-22,"Academia,Academia,Academia"
+Pluribus,Facebook AI Research,2019-07-11,Industry
+BigBiGAN,Google,2019-07-04,Industry
+RoBERTa Large,"Facebook,University of Washington",2019-07-01,"Industry,Academia"
+Walking Minotaur robot,"University of California (UC) Berkeley,Google Brain",2019-06-19,"Academia,Industry"
+LaNet-L (CIFAR-10),"Brown University,Facebook",2019-06-17,"Academia,Industry"
+PG-SWGAN,ETH Zurich,2019-06-15,Academia
+FixRes ResNeXt-101 WSL,Facebook AI,2019-06-14,Industry
+Char-CNN-BiLSTM,Capital One,2019-06-13,Industry
+AWD-LSTM + MoS + Partial Shuffled,University of Texas at Austin,2019-06-10,Academia
+Transformer-XL Large + Phrase Induction,"Massachusetts Institute of Technology (MIT),University of Illinois Urbana-Champaign (UIUC)",2019-06-04,"Academia,Academia"
+XLNet,"Carnegie Mellon University (CMU),Google Brain",2019-06-01,"Academia,Industry"
+XLM,Facebook,2019-06-01,Industry
+DLRM-2020,Facebook AI,2019-05-31,Industry
+EfficientNet-L2,Google,2019-05-28,Industry
+CPC v2,"DeepMind,University of California (UC) Berkeley",2019-05-22,"Industry,Academia"
+AWD-LSTM-DRILL + dynamic evaluation† (WT2),IDIAP,2019-05-14,Academia
+ResNeXt-101 Billion-scale,Facebook AI,2019-05-02,Industry
+RaptorX-Contact,Toyota Technological Institute at Chicago,2019-05-02,Academia
+Neuro-Symbolic Concept Learner,"Massachusetts Institute of Technology (MIT),Tsinghua University,MIT-IBM Watson AI Lab,DeepMind",2019-04-26,"Academia,Academia,Academia,Industry,Industry"
+MuseNet,OpenAI,2019-04-25,Industry
+BERT-Large-CAS (PTB+WT2+WT103),Amazon,2019-04-20,Industry
+Transformer-XL + RMS dynamic eval,University of Edinburgh,2019-04-17,Academia
+WeNet (Penn Treebank),Amazon,2019-04-08,Industry
+True-Regularization+Finetune+Dynamic-Eval,"Mobvoi,Williams College",2019-04-08,"Industry,Academia"
+Cross-lingual alignment,"Tel Aviv University,Massachusetts Institute of Technology (MIT)",2019-04-04,"Academia,Academia"
+SciBERT,Allen Institute for AI,2019-03-26,Research collective
+NMT Transformer 437M,"Google,Bar-Ilan University",2019-02-28,"Industry,Academia"
+KataGo,Jane Street,2019-02-27,Industry
+GPT-2 (1.5B),OpenAI,2019-02-14,Industry
+SDE,"Carnegie Mellon University (CMU),Google Brain,Monash University",2019-02-09,"Academia,Industry,Academia"
+Hanabi 4 player,"DeepMind,University of Oxford,Carnegie Mellon University (CMU),Google Brain",2019-02-01,"Industry,Academia,Academia,Industry"
+MT-DNN,Microsoft,2019-01-31,Industry
+Transformer-XL (257M),"Carnegie Mellon University (CMU),Google Brain",2019-01-09,"Academia,Industry"
+Transformer ELMo,"Allen Institute for AI,University of Washington",2019-01-01,"Research collective,Academia"
+StyleGAN,Nvidia,2018-12-12,Industry
+SPN (ImageNet 128),"Google Brain,DeepMind",2018-12-04,"Industry,Industry"
+GPipe (Transformer),Google,2018-11-16,Industry
+Multi-cell LSTM,University of Hyderabad,2018-11-15,Academia
+Fine-tuned-AWD-LSTM-DOC (fin),Samsung R&D Institute Russia,2018-11-12,Industry
+Mesh-TensorFlow Transformer 4.9B (language),Google Brain,2018-11-05,Industry
+Mesh-TensorFlow Transformer 2.9B (translation),Google Brain,2018-11-05,Industry
+MemoReader,"Samsung,Korea University",2018-10-31,"Industry,Academia"
+TrellisNet,"Carnegie Mellon University (CMU),Bosch Center for Artificial Intelligence,Intel Labs",2018-10-15,"Academia,Industry,Industry"
+MetaMimic,Google,2018-10-11,Industry
+BERT-Large,Google,2018-10-11,Industry
+Transformer (Adaptive Input Embeddings) WT103,Facebook AI Research,2018-09-28,Industry
+LSTM+NeuralCache,"KU Leuven,ESAT - PSI,Apple",2018-09-24,"Academia,Academia,Industry"
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2018)","Peking University,Microsoft Research Asia",2018-09-18,"Academia,Industry"
+Transformer + Simple Recurrent Unit,"ASAPP,Cornell University,Google,Princeton University",2018-09-17,"Industry,Academia,Industry,Academia"
+NetSurfP-2.0,"Technical University of Denmark,University of Copenhagen,Universidad Nacional de San Martín,AIMST University",2018-09-10,"Academia,Academia,Academia,Academia"
+(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2),"NTT Communication Science Laboratories,Tohoku University",2018-08-30,"Industry,Academia"
+Big Transformer for Back-Translation,"Facebook AI Research,Google Brain",2018-08-28,"Industry,Industry"
+AWD-LSTM-MoS+PDR + dynamic evaluation (WT2),IBM,2018-08-14,Industry
+Big-Little Net (speech),IBM,2018-07-10,Industry
+Big-Little Net,IBM,2018-07-10,Industry
+FTW (For The Win),DeepMind,2018-07-03,Industry
+MobileNetV2,Google,2018-06-18,Industry
+Relational Memory Core,"DeepMind,University College London (UCL)",2018-06-05,"Industry,Academia"
+GPT-1,OpenAI,2018-06-01,Industry
+aLSTM(depth-2)+RecurrentPolicy (WT2),"University of Manchester,Alan Turing Institute",2018-05-22,"Academia,Government"
+Dropout-LSTM+Noise(Bernoulli) (WT2),"Columbia University,New York University (NYU),Princeton University",2018-05-03,"Academia,Academia,Academia"
+ResNeXt-101 32x48d,Facebook,2018-05-02,Industry
+YOLOv3,University of Washington,2018-04-08,Academia
+4 layer QRNN (h=2500),Salesforce Research,2018-03-22,Industry
+Chinese - English translation,Microsoft,2018-03-01,Industry
+TCN (P-MNIST),"Carnegie Mellon University (CMU),Intel Labs",2018-02-15,"Academia,Industry"
+DeepLabV3+,Google,2018-02-07,Industry
+IMPALA,DeepMind,2018-02-05,Industry
+QRNN,Salesforce Research,2018-02-01,Industry
+ELMo,"University of Washington,Allen Institute for AI",2018-02-01,"Academia,Research collective"
+T-DMCA,Google Brain,2018-01-30,Industry
+AlphaZero,DeepMind,2017-12-05,Industry
+DL scaling speech,Baidu,2017-12-01,Industry
+DL scaling LM,Baidu,2017-12-01,Industry
+DL scaling Image,Baidu,2017-12-01,Industry
+TriNet,"Visual Computing Institute,RWTH Aachen University",2017-11-21,Academia
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",Carnegie Mellon University (CMU),2017-11-10,Academia
+VQ-VAE,DeepMind,2017-11-02,Industry
+Fraternal dropout + AWD-LSTM 3-layer (WT2),"Jagiellonian University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",2017-10-31,"Academia,Academia,Academia"
+DCN+,Salesforce Research,2017-10-31,Industry
+S-Norm,"University of Washington,Allen Institute for AI",2017-10-29,"Academia,Research collective"
+PhraseCond,"Carnegie Mellon University (CMU),University of Pittsburgh",2017-10-28,"Academia,Academia"
+ProgressiveGAN,Nvidia,2017-10-27,Industry
+AlphaGo Master,DeepMind,2017-10-19,Industry
+AlphaGo Zero,DeepMind,2017-10-18,Industry
+Rainbow DQN,DeepMind,2017-10-06,Industry
+AWD-LSTM+WT+Cache+IOG (WT2),NTT Communication Science Laboratories,2017-09-26,Industry
+LSTM + dynamic eval,University of Edinburgh,2017-09-21,Academia
+ISS,"Duke University,Microsoft",2017-09-15,"Academia,Industry"
+PyramidNet,Korea Advanced Institute of Science and Technology (KAIST),2017-09-06,Academia
+SENet (ImageNet),"Chinese Academy of Sciences,University of Oxford",2017-09-05,"Academia,Academia"
+GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2),Ben-Gurion University of the Negev,2017-08-29,Academia
+Libratus,Carnegie Mellon University (CMU),2017-08-19,Academia
+NeuMF (Pinterest),"Shandong University,Texas A&M,National University of Singapore,Columbia University",2017-08-16,"Academia,Academia,Academia,Academia"
+EI-REHN-1000D,Korea Advanced Institute of Science and Technology (KAIST),2017-08-14,Academia
+OpenAI TI7 DOTA 1v1,OpenAI,2017-08-11,Industry
+RetinaNet-R101,Facebook AI Research,2017-08-07,Industry
+RetinaNet-R50,Facebook AI Research,2017-08-07,Industry
+AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2),Salesforce Research,2017-08-07,Industry
+GSM,"Peking University,Microsoft Research",2017-07-30,"Academia,Industry"
+ConvS2S (ensemble of 8 models),Meta AI,2017-07-25,Industry
+PSPNet,Chinese University of Hong Kong (CUHK),2017-07-21,Academia
+NASNet-A,Google Brain,2017-07-21,Industry
+AWD-LSTM,"DeepMind,University of Oxford",2017-07-18,"Industry,Academia"
+JFT,"Google Research,Carnegie Mellon University (CMU)",2017-07-10,"Industry,Academia"
+DeepLoc,"Technical University of Denmark,University of Copenhagen",2017-07-07,"Academia,Academia"
+ShuffleNet v1,Megvii Inc,2017-07-03,Industry
+NoisyNet-Dueling,DeepMind,2017-06-30,Industry
+DeepLabV3,Google,2017-06-17,Industry
+HRA,"Maluuba,Microsoft",2017-06-13,"Industry,Industry"
+Transformer,"Google Research,Google Brain",2017-06-12,"Industry,Industry"
+EDSR,Seoul National University,2017-06-10,Academia
+Reading Twice for NLU,DeepMind,2017-06-08,Industry
+PointNet++,Stanford University,2017-06-07,Academia
+Inflated 3D ConvNet,"DeepMind,University of Oxford",2017-06-01,"Industry,Academia"
+SRGAN,Twitter,2017-05-25,Industry
+Mnemonic Reader,"Fudan University,Microsoft Research",2017-05-08,"Academia,Industry"
+DeepLab (2017),"Johns Hopkins University,Google,University College London (UCL)",2017-04-27,"Academia,Industry,Academia"
+MobileNet,Google,2017-04-17,Industry
+WGAN-GP,"Courant Institute of Mathematical Sciences,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2017-03-31,"Academia,Academia"
+Mask R-CNN,Facebook AI Research,2017-03-30,Industry
+Prototypical networks,"University of Toronto,Twitter",2017-03-15,"Academia,Industry"
+DnCNN,"Harbin Institute of Technology,Hong Kong Polytechnic University,ULSee Inc.,Xi’an Jiaotong University",2017-02-01,"Academia,Academia,Industry,Academia"
+MoE-Multi,"Jagiellonian University,Google Brain",2017-01-23,"Academia,Industry"
+OR-WideResNet,"Duke University,University of Chinese Academy of Sciences",2017-01-07,"Academia,Academia"
+DeepStack,"University of Alberta,Charles University,Czech Technical University",2017-01-06,"Academia,Academia,Academia"
+YOLOv2,"University of Washington,Allen Institute for AI",2016-12-25,"Academia,Research collective"
+EnhanceNet,Max Planck Institute for Intelligent Systems,2016-12-23,Academia
+3DMM-CNN,University of Southern California,2016-12-15,Academia
+HR-ResNet101,Carnegie Mellon University (CMU),2016-12-13,Academia
+GAN-Advancer,OpenAI,2016-12-05,Industry
+PointNet,Stanford University,2016-12-02,Academia
+Elastic weight consolidation,DeepMind,2016-12-02,Industry
+Image-to-image cGAN,University of California (UC) Berkeley,2016-11-21,Academia
+PolyNet,Chinese University of Hong Kong (CUHK),2016-11-17,Academia
+ResNeXt-101 (64×4d),"University of California San Diego,Facebook",2016-11-16,"Academia,Industry"
+ResNeXt-50,"University of California San Diego,Facebook",2016-11-16,"Academia,Industry"
+DAC-CSR,"Jiangnan University,University of Surrey",2016-11-16,"Academia,Academia"
+DTN (Domain Transfer Network),Facebook AI Research,2016-11-07,Industry
+DLDL (PASCAL),University of Oxford,2016-11-06,Academia
+NASv3 (CIFAR-10),Google Brain,2016-11-05,Industry
+NAS with base 8 and shared embeddings,Google Brain,2016-11-05,Industry
+BIDAF,"University of Washington,Allen Institute for AI",2016-11-05,"Academia,Research collective"
+VD-LSTM+REAL Large,"Salesforce Research,Stanford University",2016-11-04,"Industry,Academia"
+SPIDER2,"Griffith University,University of Iowa,Dezhou University",2016-10-28,"Academia,Academia,Academia"
+GAWWN,"University of Michigan,Max Planck Institute for Informatics",2016-10-08,"Academia,Academia"
+Xception,Google,2016-10-07,Industry
+Pointer Sentinel-LSTM (medium),"MetaMind Inc,Salesforce",2016-09-26,"Industry,Industry"
+GNMT,Google,2016-09-26,Industry
+Wide Residual Network,Université Paris-Est,2016-09-19,Academia
+ResNet-1001,Microsoft,2016-09-17,Industry
+ResNet-200,Microsoft Research Asia,2016-09-17,Industry
+Youtube recommendation model,Google,2016-09-15,Industry
+WaveNet,Google DeepMind,2016-09-12,Industry
+MS-ensemble-speech-recognition,Microsoft,2016-09-12,Industry
+LF-MMI,"Johns Hopkins University,Cornell University",2016-09-08,"Academia,Academia"
+DenseNet-264,"Tsinghua University,Facebook AI Research,Cornell University",2016-08-25,"Academia,Industry,Academia"
+SimpleNet,"Sensifai,Islamic Azad University,Technicolor R&I,Institute for Research in Fundamental Sciences (IPM)",2016-08-22,"Industry,Academia"
+Character-enriched word2vec,Facebook AI Research,2016-07-15,Industry
+CCL,"SenseTime,Chinese University of Hong Kong (CUHK),Chinese Academy of Sciences",2016-06-27,"Industry,Academia,Academia"
+R-FCN,"Tsinghua University,Microsoft Research",2016-06-21,"Academia,Industry"
+Segmental RNN,"University of Edinburgh,Carnegie Mellon University (CMU),University of Washington",2016-06-20,"Academia,Academia,Academia"
+CMS-RCNN,IEEE,2016-06-17,Industry
+PixelCNN,Google DeepMind,2016-06-16,Industry
+LRR-4X,UC Irvine,2016-05-08,Academia
+Gated HORNN (3rd order),York University,2016-04-30,Academia
+Dueling DQN,Google DeepMind,2016-04-05,Industry
+Template Adaptation,University of Oxford,2016-03-12,Academia
+Named Entity Recognition model,Carnegie Mellon University (CMU),2016-03-04,Academia
+Double DQN,Google DeepMind,2016-03-02,Industry
+SqueezeNet,"DeepScale,University of California (UC) Berkeley,Stanford University",2016-02-24,"Academia,Academia"
+Inceptionv4,Google,2016-02-23,Industry
+Inception-ResNet-V2,Google,2016-02-23,Industry
+A3C FF hs,"Google,University of Montreal / Université de Montréal",2016-02-04,"Industry,Academia"
+AlphaGo Lee,DeepMind,2016-01-27,Industry
+"Variational (untied weights, MC) LSTM (Large)",University of Cambridge,2015-12-16,Academia
+Advantage Learning,Google DeepMind,2015-12-15,Industry
+ResNet-152 (ImageNet),Microsoft,2015-12-10,Industry
+ResNet-110 (CIFAR-10),Microsoft,2015-12-10,Industry
+ResNet-101 (ImageNet),Microsoft,2015-12-10,Industry
+SSD,,2015-12-08,
+Inception v3,"Google,University College London (UCL)",2015-12-02,"Industry,Academia"
+Netflix Recommender System,Netflix,2015-12-01,Industry
+Multi-scale Dilated CNN,"Princeton University,Intel Labs",2015-11-23,"Academia,Industry"
+3DDFA,"Chinese Academy of Sciences,Michigan State University",2015-11-23,"Academia,Academia"
+SAF R-CNN,"Beijing Institute of Technology,Sun Yat-sen University,Panasonic R&D,National University of Singapore",2015-10-28,"Academia,Academia,Industry,Academia"
+AlphaGo Fan,DeepMind,2015-10-01,Industry
+Deep Deterministic Policy Gradients,Google DeepMind,2015-09-09,Industry
+BPE,University of Edinburgh,2015-08-31,Academia
+DCNN,"University of Maryland,Rutgers University",2015-08-07,"Academia,Academia"
+Deep CNN + COTS,IEEE,2015-07-26,Industry
+CompACT-Deep,University of California San Diego,2015-07-19,Academia
+BatchNorm,Google,2015-06-15,Industry
+YOLO,"University of Washington,Allen Institute for AI,Facebook AI Research",2015-06-08,"Academia,Research collective,Industry"
+CFSS,"SenseTime,Chinese University of Hong Kong (CUHK),Shenzhen Institute of Advanced Technology",2015-06-07,"Industry,Academia"
+Faster R-CNN,Microsoft Research,2015-06-04,Industry
+U-Net,University of Freiburg,2015-05-18,Academia
+Fast R-CNN,Microsoft Research,2015-04-30,Industry
+TC-DNN-BLSTM-DNN,Carnegie Mellon University (CMU),2015-04-06,Academia
+genCNN + dyn eval,"Chinese Academy of Sciences,Huawei Noah's Ark Lab,Dublin City University",2015-03-17,"Academia,Industry,Academia"
+DQN-2015,Google,2015-02-25,Industry
+TRPO,University of California (UC) Berkeley,2015-02-19,Academia
+"MSRA (C, PReLU)",Microsoft Research,2015-02-06,Industry
+VGG-Face,University of Oxford,2015-01-01,Academia
+ADAM (CIFAR-10),"University of Amsterdam,OpenAI,University of Toronto",2014-12-22,"Academia,Industry,Academia"
+Fractional Max-Pooling,University of Warwick,2014-12-18,Academia
+SNM-skip,Google,2014-12-03,Industry
+TA-CNN,Chinese University of Hong Kong (CUHK),2014-11-29,Academia
+Cascaded LNet-ANet,Chinese University of Hong Kong (CUHK),2014-11-28,Academia
+Fully Convolutional Networks,University of California (UC) Berkeley,2014-11-14,Academia
+SC-NLM,University of Toronto,2014-11-10,Academia
+LRCN,"UT Austin,University of Massachusetts Lowell,University of California (UC) Berkeley",2014-11-07,"Academia,Academia,Academia"
+Spatially-Sparse CNN,University of Warwick,2014-09-23,Academia
+Deeply-supervised nets,Microsoft Research,2014-09-18,Industry
+GoogLeNet / InceptionV1,"Google,University of Michigan,University of North Carolina",2014-09-17,"Industry,Academia,Academia"
+SPN-4+KN5,"Singapore University of Technology & Design,DSO National Laboratories",2014-09-14,"Academia,Government"
+Seq2Seq LSTM,Google,2014-09-10,Industry
+VGG19,University of Oxford,2014-09-04,Academia
+VGG16,University of Oxford,2014-09-04,Academia
+RNNsearch-50*,"Jacobs University Bremen,University of Montreal / Université de Montréal",2014-09-01,"Academia,Academia"
+NPD,IEEE,2014-08-06,Industry
+ACF-WIDER,Chinese Academy of Sciences,2014-07-15,Academia
+SmooCT,University College London (UCL),2014-07-01,Academia
+Multiresolution CNN,"Google,Stanford University",2014-06-23,"Industry,Academia"
+DeepFace,"Tel Aviv University,Facebook",2014-06-23,"Academia,Industry"
+RNN-WER,"DeepMind,University of Toronto",2014-06-22,"Industry,Academia"
+Fragment embedding,Stanford University,2014-06-21,Academia
+SPPNet,"Microsoft,Xi’an Jiaotong University,University of Science and Technology of China (USTC)",2014-06-18,"Industry,Academia,Academia"
+GANs,University of Montreal / Université de Montréal,2014-06-10,Academia
+Two-stream ConvNets for action recognition,University of Oxford,2014-06-09,Academia
+GRUs,"University of Montreal / Université de Montréal,Jacobs University,University of Maine",2014-06-03,"Academia,Academia,Academia"
+Dropout: SVHN,University of Toronto,2014-06-01,Academia
+AdaRNN,Beihang University,2014-06-01,Academia
+Paragraph Vector,Google,2014-05-14,Industry
+HyperNEAT,University of Texas at Austin,2014-03-05,Academia
+GloVe (32B),Stanford University,2014-01-01,Academia
+GloVe (6B),Stanford University,2014-01-01,Academia
+OverFeat,New York University (NYU),2013-12-21,Academia
+Image generation,University of Amsterdam,2013-12-20,Academia
+DQN,DeepMind,2013-12-19,Industry
+Network in Network,National University of Singapore,2013-12-16,Academia
+RNN for 1B words,Google,2013-12-11,Industry
+TransE,"Universite de Technologie de Compiègne – CNRS,Google",2013-12-05,"Academia,Industry"
+DeViSE,Google,2013-12-05,Industry
+Visualizing CNNs,New York University (NYU),2013-11-12,Academia
+R-CNN (T-net),University of California (UC) Berkeley,2013-11-11,Academia
+Word2Vec (small),Google,2013-10-16,Industry
+Word2Vec (large),Google,2013-10-16,Industry
+RNTN,Stanford University,2013-10-01,Academia
+RCTM,University of Oxford,2013-10-01,Academia
+Hierarchical Scene Labeling (Stanford Background),New York University (NYU),2013-08-01,Academia
+ReLU-Speech,"Google,University of Toronto,New York University (NYU)",2013-05-26,"Industry,Academia,Academia"
+Multilingual DNN,Google,2013-05-26,Industry
+Selective Search,"University of Trento,University of Amsterdam",2013-04-02,"Academia,Academia"
+PreTrans-3L-250H,University of Toronto,2013-03-22,Academia
+DistBelief NNLM,Google,2013-01-16,Industry
+DNN EM segmentation,"IDSIA,SUPSI",2012-12-03,"Academia,Academia"
+DistBelief Vision,Google,2012-12-03,Industry
+DistBelief Speech,Google,2012-12-03,Industry
+Bayesian automated hyperparameter tuning,"University of Toronto,University of Sherbrooke,Harvard University",2012-12-02,"Academia,Academia,Academia"
+RNN+LDA+KN5+cache,"Microsoft,Brno University of Technology",2012-12-01,"Industry,Academia"
+AlexNet,University of Toronto,2012-09-30,Academia
+LSTM LM,RWTH Aachen University,2012-09-09,Academia
+Context-dependent RNN,"Microsoft Research,Brno University of Technology",2012-07-27,"Industry,Academia"
+Unsupervised High-level Feature Learner,Google,2012-07-12,Industry
+Dropout (TIMIT),University of Toronto,2012-06-03,Academia
+Dropout (MNIST),University of Toronto,2012-06-03,Academia
+Dropout (ImageNet),University of Toronto,2012-06-03,Academia
+Dropout (CIFAR),University of Toronto,2012-06-03,Academia

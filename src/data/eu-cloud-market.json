@@ -1,0 +1,59 @@
+{
+  "year": 2024,
+  "shares": [
+    {
+      "name": "Amazon, Microsoft and Google",
+      "percent": 70
+    },
+    {
+      "name": "European providers",
+      "percent": 15
+    },
+    {
+      "name": "Other providers",
+      "percent": 15
+    }
+  ],
+  "years": [
+    {
+      "year": 2017,
+      "market": 9.3,
+      "european": 2.7
+    },
+    {
+      "year": 2018,
+      "market": 12.7,
+      "european": 3.1
+    },
+    {
+      "year": 2019,
+      "market": 18.0,
+      "european": 3.7
+    },
+    {
+      "year": 2020,
+      "market": 23.5,
+      "european": 4.4
+    },
+    {
+      "year": 2021,
+      "market": 31.0,
+      "european": 5.1
+    },
+    {
+      "year": 2022,
+      "market": 42.9,
+      "european": 6.4
+    },
+    {
+      "year": 2023,
+      "market": 49.7,
+      "european": 7.6
+    },
+    {
+      "year": 2024,
+      "market": 60.9,
+      "european": 9.1
+    }
+  ]
+}

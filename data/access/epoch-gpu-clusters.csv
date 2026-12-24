@@ -1,0 +1,483 @@
+Name,Owner,Users,Country,Sector,First Operational Date,H100 equivalents
+xAI Colossus Memphis Phase 3,xAI,xAI,United States of America,Private,2025-07-22,275795.85649723833
+xAI Colossus Memphis Phase 2,xAI,xAI,United States of America,Private,2025-02-18,200000.000002945
+xAI Colossus Memphis Phase 1,xAI,xAI,United States of America,Private,2024-09-02,100000.00000147166
+Meta 100k,Meta AI,Meta,United States of America,Private,2024-10-30,100000.00000147166
+OpenAI/Microsoft Goodyear Arizona,"Microsoft,OpenAI",OpenAI,United States of America,Private,2024-10-02,100000.00000147166
+Oracle OCI Supercluster H200s,Oracle,Cloud,United States of America,Private,2024-11-21,65536.0000009646
+Tesla Cortex Phase 1,Tesla,Tesla,United States of America,Private,2024-11-15,50000.00000073623
+Lawrence Livermore NL El Capitan Phase 2,US Department of Energy,"US Government,Lawrence Livermore NL,Scientific Research",United States of America,Public,2024-11-18,44143.351592362786
+CoreWeave H200s,CoreWeave,CoreWeave,United States of America,Private,2024-08-28,42000.00000061847
+Meta GenAI 2024b,Meta AI,Meta,United States of America,Private,2024-03-12,24576.000000361928
+Meta GenAI 2024a,Meta AI,Meta,United States of America,Private,2024-03-12,24576.000000361928
+"""Jupiter, Jülich""","EuroHPC JU,Julich Supercomputing Center",,Germany,Public,2025-06-10,23536.00000034651
+Oracle OCI MI300x,Oracle,Cloud,United States of America,Private,2024-11-15,21648.570793648592
+NexGen Cloud Hyperstack AQ Compute Supercomputer,NexGen Cloud,Cloud,Norway,Private,2024-04-19,16384.00000024128
+Oracle OCI Supercluster H100s,Oracle,"Cloud,Cohere,xAI",United States of America,Private,2024-04-15,16384.00000024128
+Microsoft Azure Eagle,Microsoft,Cloud,United States of America,Private,2023-11-15,14400.000000212056
+NVIDIA CoreWeave Eos-DFW Phase 1,"Nvidia,CoreWeave","NVIDIA,CoreWeave",United States of America,Private,2023-11-08,10752.000000158252
+Alps Supercomputer Phase 2,ETH Domain,Swiss Universities,Switzerland,Public,2024-09-17,10752.000000158252
+Oracle OCI Supercluster A100s,Oracle,Cloud,United States of America,Private,2023-11-15,10332.103082516944
+Imbue 10k Cluster,Imbue,Imbue,United States of America,Private,2023-09-07,10000.000000147247
+Tesla 10k H100 Cluster,Tesla,Tesla,United States of America,Private,2023-08-28,10000.000000147247
+Anonymized Chinese System,,,China,Public/Private,2024-10-15,10000
+Anonymized Chinese System,,,China,Private,2025-02-15,10000
+Sesterce Nordics,Sesterce,Cloud,,Private,2024-06-29,8192.000000120572
+Nebius 8k Finland Phase 1,Nebius AI,Cloud,Finland,Private,2024-05-10,8000.000000117801
+Magic G4 Google Cloud Rental,Google,Magic,United States of America,Private,,8000.000000117801
+Anonymized Chinese System,,,China,Public/Private,2024-03-15,8000
+Anonymized Chinese System,,,China,Private,2024-08-15,8000
+Microsoft GPT-4 cluster,"Microsoft,OpenAI",OpenAI,United States of America,Private,2022-04-30,7882.769075406651
+Aramco Groq Inference Cluster,Saudi Aramco,"Saudi Aramco,Cloud",Saudi Arabia,Private,2025-01-15,7475.366346749768
+Oak Ridge NL Frontier,US Department of Energy,"US Government,Academia,Industry",United States of America,Public,2022-05-30,7282.99949480149
+Alps Supercomputer Phase 1,ETH Domain,Swiss Universities,Switzerland,Public,2024-06-01,6400.000000094244
+AIST ABCI 3.0,National Institute of Advanced Industrial Science and Technology (AIST),"industry,academia,and government in Japan",Japan,Public,2025-01-20,6128.0000000902255
+Anonymized Chinese System,,,China,Private,2022-08-15,6000
+University of Bristol Isambard-AI,UK Research and Innovation,U.K. government’s Frontier AI Taskforce,United Kingdom,Public,2025-06-15,5448.000000080245
+Meta Research SuperCluster (RSC-1) Phase 2,Meta AI,Meta,United States of America,Private,2023-05-18,5044.972208260219
+Anonymized Chinese System,,,China,Public/Private,2024-06-15,5000
+Anonymized Chinese System,,,China,Public/Private,2025-02-15,5000
+Nebius ISEG2,Nebius AI,Cloud,Iceland,Private,2025-06-15,4992.0000000734735
+NVIDIA Eos Phase 2,Nvidia,NVIDIA,United States of America,Private,2023-11-01,4608.000000067861
+Lawrence Livermore NL Tuolumne,US Department of Energy,"Lawrence Livermore NL,Scientific Research",United States of America,Public,2024-11-18,4566.553613003071
+Google Oklahoma TPU v4 Pods,Google,Google,United States of America,Private,2022-05-12,4553.410813609226
+Mare Nostrum 5,"Barcelona Supercomputing Center,EuroHPC JU",European science and industry communities,Spain,Public,2023-11-01,4480.000000065971
+Together AI H100 Cluster,Together,Cloud,United States of America,Private,2023-10-16,4424.000000065149
+EuroHPC Leonardo,EuroHPC JU,"European researchers,academia,and industry",Italy,Public,2022-11-22,4358.855987936838
+Amazon Titan training cluster,Amazon,Amazon,United States of America,Private,2023-01-15,4338.676099103813
+Google Hypercomputer TPU v5p pod,Google,"Google,Cloud",,Private,2023-12-06,4156.28095003594
+Yotta Shakti Cloud NM1 Phase 1,Yotta Data Services,Cloud,India,Private,2024-05-15,4096.0000000603195
+Sesterce Synapse Phase 2,Sesterce,Cloud,France,Private,2025-01-15,4096.0000000603195
+Sesterce H100s Phase 2,Sesterce,Cloud,France,Private,2024-07-06,4096.0000000603195
+ExxonMobil Discovery 6,ExxonMobil,ExxonMobil,United States of America,Private,2025-06-15,4032.0000000593445
+CoreWeave LiquidLab,CoreWeave,CoreWeave,United States of America,Private,,4000.0000000589002
+Microsoft Azure ND H100 v5 VM,Microsoft,"Cloud,Azure",United States of America,Private,2023-03-13,4000.0000000589002
+Sweden 4k H100 Cluster,,Cloud,Sweden,Private,2025-01-14,4000.0000000589002
+Nebius Kansas City Phase 1,Nebius AI,Cloud,United States of America,Private,2025-04-15,4000.0000000589002
+Anonymized Chinese System,,,China,Private,2023-09-15,4000
+Anonymized Chinese System,,,China,Public/Private,2024-08-15,4000
+Anonymized Chinese System,,,China,Public/Private,2024-05-15,4000
+Gemini 1.0 Ultra training cluster A,Google,Google,United States of America,Private,2023-08-20,3984.234461908105
+Vultr Chicago Cluster,Vultr,Cloud,United States of America,Private,2024-12-11,3963.971702938611
+NFDG Andromeda Phase 2,Nat Friedman and Daniel Gross,Startups they invest in,United States of America,Private,2024-07-15,3874.1586660499647
+XTX Markets Cluster,XTX Markets,XTX Markets,,Private,2023-03-27,3153.1076301626354
+Novo Nordisk Gefion,"Novo Nordisk Foundation,Danish Centre for AI Innovation,Export and Investment Fund of Denmark",Public and private research; cloud,Denmark,Private,2024-10-23,3031.8342597717624
+Anonymized Chinese System,,,China,Public,,3000
+Anonymized Chinese System,,,China,Public,2021-03-15,3000
+Anonymized Chinese System,,,China,Private,2024-01-15,3000
+Anonymized Chinese System,,,China,Private,2021-07-15,3000
+Anonymized Chinese System,,,China,Private,2025-01-15,3000
+CEA EXA1-HE Phase 3,French Alternative Energies and Atomic Energy Commission (CEA),Military Applications Division of the French Alternative Energies and Atomic Energy Commission,France,Public,2025-06-15,2688.0000000395844
+Eni HPC6,Eni,Eni,Italy,Private,2024-11-18,2687.7736230815135
+Los Alamos NL Venado,US Department of Energy,Los Alamos National Laboratory,United States of America,Public,2024-04-16,2560.000000037698
+Meta Research SuperCluster 2 (RSC-2),Meta AI,"Meta,Primarily vision applications at Meta",United States of America,Private,2023-10-31,2522.48610413013
+NFDG Andromeda Phase 1,Nat Friedman and Daniel Gross,Startups they invest in,United States of America,Private,2023-06-13,2512.000000036976
+Samsung SSC4,Samsung,Samsung,South Korea,Private,2025-06-15,2496.0000000367363
+Tesla A100 Cluster Phase 2,Tesla,Tesla,United States of America,Private,2022-08-16,2320.6872157997213
+EuroHPC LUMI,EuroHPC JU,"Researchers,Cloud",Finland,Public,2022-09-15,2305.354219336614
+Lawrence Berkeley NL NERSC Perlmutter,US Department of Energy,Scientific research,United States of America,Public,2021-05-17,2260.147549300599
+Sesterce H100s Phase 1,Sesterce,Cloud,,Private,2024-07-06,2048.0000000301593
+Northern Data Group Taiga Cloud Island 4,Northern Data Group,Cloud,,Private,2024-03-30,2048.0000000301593
+AIST ABCI-Q,National Institute of Advanced Industrial Science and Technology (AIST),,Japan,Public,2025-06-15,2048.0000000301593
+Northern Data Group Taiga Cloud NO1 Island 2,Northern Data Group,Cloud,Norway,Private,2024-03-30,2048.0000000301593
+Sesterce Synapse Phase 1,Sesterce,Cloud,France,Private,2024-09-30,2048.0000000301593
+NVIDIA Israel-1 Phase 2,Nvidia,NVIDIA,Israel,Private,2024-11-20,2048.0000000301593
+Northern Data Group Taiga Cloud Island 3,Northern Data Group,Cloud,,Private,2024-03-30,2048.0000000301593
+Northern Data Group Taiga Cloud NO1 Island 1,Northern Data Group,Cloud,Norway,Private,2024-03-30,2048.0000000301593
+Northern Data Group Njored Taiga Cloud Island 5,Northern Data Group,Cloud,United Kingdom,Private,2024-03-30,2048.0000000301593
+Horizon Compute Baobab Phase 2,Horizon Compute,Cloud,United States of America,Private,2025-03-01,2048.0000000301593
+SoftBank CHIE-2,Softbank,Softbank,Japan,Private,2024-10-31,2040.0000000300324
+SoftBank CHIE-3,Softbank,Softbank,Japan,Private,2024-10-31,2040.0000000300324
+Sakura's H100s Phase 1,Sakura Internet,Cloud,Japan,Public/Private,2024-07-31,2016.0000000296884
+Quebec 2k H100 Cluster,,Cloud,Canada,Private,2025-01-14,2000.0000000294335
+Anonymized Chinese System,,,China,Public/Private,2024-09-15,2000
+Anonymized Chinese System,,,China,Public,2024-03-15,2000
+Anonymized Chinese System,,,China,Private,2024-10-15,2000
+Anonymized Chinese System,,,China,Private,2021-04-15,2000
+Anonymized Chinese System,,,China,Public/Private,2024-06-15,2000
+Meta Research SuperCluster (RSC-1) Phase 1,Meta AI,Meta,United States of America,Private,2022-01-24,1917.089439138883
+CEA EXA1-HE Phase 2,French Alternative Energies and Atomic Energy Commission (CEA),Military Applications Division of the French Alternative Energies and Atomic Energy Commission,France,Public,2024-04-17,1908.0000000280777
+Tesla A100 Cluster Phase 1,Tesla,Tesla,United States of America,Private,2021-06-20,1816.1899949736808
+Microsoft Azure Meta AI Rental,Microsoft,Meta,United States of America,Private,2022-05-27,1702.6781202878253
+Argonne NL Aurora,US Department of Energy,Argonne National Laboratory and general scientific community,United States of America,Public,2024-05-13,1688.781162228007
+Jean Zay Supercomputer Phase 4,GENCI,Researchers in academia and industry,France,Public,2024-09-15,1587.1692774362077
+Nebius ISEG,Nebius AI,Cloud,Finland,Private,2023-11-01,1520.0000000223818
+Sandia NL El Dorado,US Department of Energy,"Scientific Research,Sandia NL",United States of America,Public,2024-11-18,1506.3284487336496
+NVIDIA Selene Phase 2,Nvidia,NVIDIA,United States of America,Private,2020-11-30,1412.592218312862
+Meta 2017 V100 Cluster,Meta AI,Meta,United States of America,Private,2017-10-01,1389.590702395391
+TensorWave MI300X Cluster 1 Phase 1,TensorWave,Cloud,United States of America,Private,2024-04-01,1321.3239009795366
+Core42 SuperPOD,G42,"Cloud,G42",United Arab Emirates,Public/Private,2024-10-30,1272.0000000187285
+Tesla Training Cluster,Tesla,Tesla,United States of America,Private,2021-08-20,1271.3329964815769
+Ezra-1 Stability AI AWS Cluster,Amazon,Stability AI,,Private,2022-07-20,1261.2430520650546
+JUWELS-Booster,Julich Supercomputing Center,Academic research in Europe,Germany,Public,2020-11-16,1180.523496732893
+Huawei Pangu Ultra MoE 910Bs,,Huawei,,,,1139.9696816741844
+JCAHPC Miyabi,Joint Center for Advanced High Performance Computing (JCAHPC),Scientific Research,Japan,Public,2025-01-15,1120.0000000164925
+Lawrence Livermore NL Sierra,US Department of Energy,"Lawrence Livermore NL,Scientific Research",United States of America,Public,2018-06-01,1091.4603335178444
+Ubilink.AI Supercomputer,Ubilink AI,Cloud,Taiwan,Private,2024-11-18,1024.0000000150794
+LeptonAI H100 Cluster,Lepton AI,Cloud,United States of America,Private,2024-08-20,1024.0000000150794
+IBM Blue Vela,IBM,IBM,United States of America,Private,2024-07-07,1024.0000000150794
+SIAM AI HGX,SIAM AI,Cloud,Thailand,Private,2024-09-12,1024.0000000150794
+Horizon Compute Baobab Phase 1,Horizon Compute,Cloud,United States of America,Private,2024-02-15,1024.0000000150794
+NVIDIA Helios,Nvidia,NVIDIA,,Private,2023-11-15,1024.0000000150794
+GreenNode Bangkok Cluster,VNG Corporation,Cloud,Thailand,Private,2024-06-25,1024.0000000150794
+NVIDIA Eos Phase 1,Nvidia,NVIDIA,United States of America,Private,2023-05-22,1024.0000000150794
+Ori Global Cloud H100 Cluster,Ori Industries,Cloud,,Private,2024-10-16,1024.0000000150794
+Sustainable Metal Cloud Singapore Phase 1,SMC - Sustainable Metal Cloud,Cloud,Singapore,Private,2024-05-30,1024.0000000150794
+Denvr Dataworks H100,Denvr Dataworks,Cloud,United States of America,Private,2024-10-15,1024.0000000150794
+NVIDIA Israel-1 Phase 1,Nvidia,NVIDIA,Israel,Private,2023-11-23,1024.0000000150794
+Scaleway Nabuchodonosor,Iliad SA,"Scaleway,Cloud",France,Private,2023-10-05,1016.0000000149575
+Hut 8 H100 Cluster,Hut 8,Cloud,United States of America,Private,2024-09-26,1000.0000000147247
+Voltage Park Texas Phase 1,Voltage Park,Cloud,United States of America,Private,2024-02-27,1000.0000000147247
+NHN Cloud's National AI Data Center,NHN Corporation,Cloud,South Korea,Public/Private,2023-11-01,1000.0000000147247
+Anonymized Chinese System,,,China,Public/Private,2024-01-15,1000
+Anonymized Chinese System,,,China,Public,2024-11-15,1000
+Anonymized Chinese System,,,China,Public/Private,2022-07-15,1000
+Anonymized Chinese System,,,China,Public,2020-09-15,1000
+Anonymized Chinese System,,,China,Public/Private,2024-12-15,1000
+Anonymized Chinese System,,,China,Public/Private,2024-09-15,1000
+TSUBAME4.0,Tokyo Institute of Technology,Cloud,Japan,Public,2024-04-01,960.0000000141367
+Intel Stability Gaudi 2,Intel,Stability AI,United States of America,Private,2024-03-11,909.5502779315291
+Anonymized Chinese System,,,China,Public,2024-03-15,900
+Paper on PaLM,Google,Google,United States of America,Private,2022-04-05,853.7645275517368
+Microsoft Ares/Maia,Microsoft,Cloud,United States of America,Private,2023-11-15,827.892875201677
+Iris Energy Prince George cluster,IREN,Cloud,Canada,Private,2024-04-30,816.0000000120199
+Anonymized Chinese System,,,China,Public/Private,2024-01-15,800
+NVIDIA Selene Phase 1,Nvidia,NVIDIA,United States of America,Private,2020-06-22,706.2961091564309
+NAVER Corp Sejong,NAVER,"NAVER,Cloud",South Korea,Private,2023-11-15,706.2961091564309
+Argonne NL Polaris,US Department of Energy,Argonne National Laboratory and general scientific community,United States of America,Public,2021-11-01,706.2961091564309
+Microsoft Azure Voyager-EUS2,Microsoft,"Cloud,Azure",United States of America,Private,2021-11-01,665.9363314903499
+Softbank SuperPOD,Softbank,Softbank,Japan,Private,2023-09-30,645.756442657314
+Petrobras Pegasus (Pégaso),Petrobras,Petrobras,Brazil,Public/Private,2022-11-01,635.6664982407935
+Azure OpenAI GPT-3 Cluster,"Microsoft,OpenAI",OpenAI,United States of America,Private,2020-04-15,631.6321374524499
+ND A100 v4,Microsoft,Cloud,United States of America,Private,2021-06-01,630.6215260325272
+ExxonMobil Discovery 5,ExxonMobil,ExxonMobil,United States of America,Private,2022-11-01,630.6215260325272
+Anonymized Chinese System,,,China,Public,2019-12-15,600
+Google TPU v4 Pod,Google,Google,United States of America,Private,2021-05-19,569.1763517011531
+NVIDIA Taipei-1,Nvidia,"Cloud,NVIDIA",Taiwan,Private,2024-06-01,558.8276907611325
+Samsung SSC-21,Samsung,Samsung,South Korea,Private,2021-11-01,554.9469429086291
+Tesla Auto-Labeling Cluster,Tesla,Tesla,United States of America,Private,2021-08-20,552.4244568044976
+DeepL Mercury,DeepL,DeepL,Sweden,Private,2023-08-02,544.0000000080087
+Lawrence Livermore NL El Capitan Phase 1,US Department of Energy,"US Government,Lawrence Livermore NL,Scientific Research",United States of America,Public,2024-06-01,507.3948458892298
+Lawrence Livermore NL RZAdams,US Department of Energy,"Lawrence Livermore NL,Researchers",United States of America,Public,2024-06-01,507.3948458892298
+Ahrefs Yep1,Ahrefs,Ahrefs,United States of America,Private,2024-06-01,504.00000000741784
+Recursion BioHive-2,Recursion Pharmaceuticals,"Recursion Pharmaceuticals,Pharmaceutical Research",United States of America,Private,2024-05-13,504.00000000741784
+Yandex Chervonenkis,Yandex,Yandex,Russia,Private,2021-11-01,501.9747347218914
+BNY Mellon Supercomputer,BNY Mellon,BNY Mellon,,Private,2024-03-18,500.0000000073623
+Anonymized Chinese System,,,China,Private,2023-01-15,500
+Anonymized Chinese System,,,China,Public,2021-08-15,500
+Anonymized Chinese System,,,China,Public,2020-11-15,500
+Anonymized Chinese System,,,China,,2023-08-15,500
+Saudi Aramco Dammam-7,Saudi Aramco,Saudi Aramco,Saudi Arabia,Private,2021-01-21,499.7473471523815
+AGH Cyfronet Helios,AGH University of Krakow,"AGH University of Krakow,Researchers in Poland,Cloud",Poland,Public,2024-06-01,464.00000000683394
+Eni HPC5,Eni,Eni,Italy,Private,2020-02-21,459.828196065384
+CSIRO Virga,CSIRO,"Researchers,Academia,Healthcare",Australia,Public,2024-07-11,448.00000000659713
+SURF Snellius Phase 3,SURF,"Academia,Researchers",Netherlands,Public,2024-07-11,442.80949975386926
+Saudi Aramco Tuwaiq-1,Saudi Aramco,Saudi Aramco,Saudi Arabia,Private,2024-06-01,416.00000000612255
+Microsoft Azure Pioneer-WUS2,Microsoft,"Cloud,Azure",United States of America,Private,2021-06-01,413.6877210773397
+Microsoft Azure Pioneer-WEU,Microsoft,"Cloud,Azure",Netherlands,Private,2021-06-01,413.6877210773397
+Microsoft Azure Pioneer-EUS,Microsoft,"Cloud,Azure",United States of America,Private,2021-06-01,413.6877210773397
+Microsoft Azure Pioneer-SCUS,Microsoft,"Cloud,Azure",United States of America,Private,2021-06-01,413.6877210773397
+Anonymized Chinese System,,,China,Public/Private,2023-05-15,400
+Anonymized Chinese System,,,Hong Kong,Public,2024-04-15,400
+Anonymized Chinese System,,,China,Public/Private,2022-04-15,400
+Anonymized Chinese System,,,China,,2023-08-15,400
+Anonymized Chinese System,,,China,,2023-06-15,400
+Anonymized Chinese System,,,China,Public,2018-03-15,400
+Anonymized Chinese System,,,China,Public/Private,2024-03-15,400
+Anonymized Chinese System,,,China,Public,2021-07-15,400
+Princeton Della Phase 2,Princeton University,Academia,United States of America,Public,2024-03-15,395.6382011174993
+Core42 AI-03,G42,"Cloud,G42",United Arab Emirates,Public/Private,2025-06-15,395.1086407334574
+Microsoft Explorer-WUS3,Microsoft,"Cloud,Azure",United States of America,Private,2023-06-01,371.58160687762984
+Naver DGX Superpod,NAVER,NAVER,South Korea,Private,2020-10-05,353.1480545782183
+University of Florida HiPerGator 3.0 Superpod,University of Florida,University of Florida,United States of America,Public,2021-01-31,353.1480545782183
+PCSS Poznan Proxima,Polish Academy of Sciences,Academia,Poland,Public,2024-06-01,348.0000000051227
+Yandex Lyapunov,Yandex,Yandex,Russia,Private,2021-11-01,345.5805962658242
+Yandex Galushkin,Yandex,Yandex,Russia,Private,2021-11-01,343.05811016169656
+NVIDIA SATURN V Phase 2,Nvidia,NVIDIA,United States of America,Private,2018-03-26,333.5017685748941
+SK Telecom Titan Phase 2,SK Telecom,SK Telecom,South Korea,Private,2023-02-14,327.92319353691437
+Gcore data center Phase 1,"Gcore,NHN Corporation",Cloud,South Korea,Private,2024-04-15,320.00000000471215
+Wroclaw Centre for Networking and Supercomputing Lem,Wroclaw Tech (Wrocław University of Science and Technology),"Academia,Researchers",Poland,Public,2024-06-01,304.0000000044739
+AIST ABCI 2.0,National Institute of Advanced Industrial Science and Technology (AIST),"industry,academia,and government in Japan",Japan,Public,2021-05-30,302.69833249561333
+Anonymized Chinese System,,,China,Public/Private,2024-03-15,300
+Anonymized Chinese System,,,China,Public,2020-09-15,300
+Anonymized Chinese System,,,China,Public/Private,2023-12-15,300
+Anonymized Chinese System,,,China,Public/Private,2021-07-15,300
+NEC Corp Japan Supercomputer,NEC Corporation,NEC,Japan,Private,2023-07-24,292.60838807909363
+AIST ABCI 1.0,National Institute of Advanced Industrial Science and Technology (AIST),"industry,academia,and government in Japan",Japan,Public,2018-06-01,274.8863062193055
+GENCI Adastra,GENCI,"Academic research in Europe,Industry in France",France,Public,2022-06-01,261.6553815096622
+MPT-30B training cluster,MosaicML,,,,2023-06-20,256.0000000037698
+Google MLPerf 0.7 Submission,Google,Google,United States of America,Private,2020-07-29,254.57705912451675
+EuroHPC MeluXina,EuroHPC JU,"European researchers,Cloud",Luxembourg,Public,2021-06-07,252.24861041301094
+KT SuperPOD,KT,KT,South Korea,Private,2023-06-01,249.7261243088812
+SberCloud Christofari Neo,SberCloud,Cloud,Russia,Private,2021-11-01,249.7261243088812
+Cineca Marconi-100,Cineca,Academic research in Europe,Italy,Public,2020-04-20,249.62102072121044
+Opera Iceland KEF-1 SuperPOD,Opera,Opera,Iceland,Private,2024-02-28,248.0000000036531
+Fastweb NeXXt AI Factory,Fastweb,"Cloud,Fastweb",Italy,Private,2024-07-09,248.0000000036531
+Condor Galaxy 1 (CG-1),"G42,Cerebras Systems",Cloud,United States of America,Public/Private,2023-11-13,242.54674078174307
+FZJ JURECA,Julich Supercomputing Center,"Academia,Researchers",Germany,Public,2021-06-23,242.15866599649075
+Max-Planck-Gesellschaft Raven,Max Planck Society,"Academia,Max Planck Society",Germany,Public,2021-06-01,242.15866599649075
+NSC Berzelius Phase 2,Linköping University,Swedish academic research groups,Sweden,Public,2023-06-01,237.1136937882306
+Karlsruher Institut für Technologie HoreKa,Karlsruhe Institute of Technology,Academia,Germany,Public,2021-06-01,233.32996463203506
+Paper on AlphaZero,Google,Google,United States of America,Private,2017-12-05,232.4406265825018
+KT Internal MI250 Cluster,KT,KT,South Korea,Private,2022-12-15,232.2385042985166
+Petrobras Gaia,Petrobras,Petrobras,Brazil,Public/Private,2023-06-01,221.97877716344988
+NSTDA Supercomputer Center (ThaiSC) LANTA,National Science and Technology Development Agency (NSTDA),"Academia,NSTDA,Thai Government",Thailand,Public,2022-11-01,221.97877716344988
+TotalEnergies Pangea III,TotalEnergies,TotalEnergies,France,Private,2019-06-18,213.74431531390957
+University of Illinois NCSA Delta,University of Illinois Urbana-Champaign (UIUC),University of Illinois,United States of America,Public,2022-10-11,211.84436584445376
+AIRAWAT-PSAI Phase 2,Center for Development of Advanced Computing (C-DAC),Cloud,India,Public,2023-05-23,206.84386053866982
+MSU-270,Moscow State Univeristy,"Academia,Researchers",Russia,Public,2023-09-02,202.1222839847841
+NVIDIA Cambridge-1,Nvidia,"Biomedical scientific community,including companies and the UK gov,NVIDIA",United Kingdom,Private,2021-06-01,201.79888833040883
+Calcul Québec Narval,Compute Canada,Academia,Canada,Public,2021-11-01,200.53764527834502
+Lawrence Livermore NL Lassen Phase 2,US Department of Energy,Lawrence Livermore NL,United States of America,Public,2020-08-19,200.10106114493658
+Anonymized Chinese System,,,China,Private,2023-07-15,200
+Anonymized Chinese System,,,China,Public,2023-06-15,200
+Anonymized Chinese System,,,China,Public/Private,2023-04-15,200
+Anonymized Chinese System,,,China,Private,2023-09-15,200
+Anonymized Chinese System,,,China,Public/Private,2022-05-15,200
+Anonymized Chinese System,,,China,Public/Private,2022-05-15,200
+Anonymized Chinese System,,,China,Public/Private,2021-09-15,200
+hessian.AI fortytwo,hessian.AI,"Academia,Industry",Germany,Public,2023-06-15,199.27640222627883
+Japanese Research Institute 2 Supercomputer 1,,,Japan,,2022-06-01,196.75391612214872
+EuroHPC Karolina,EuroHPC JU,European researchers,Czechia,Public,2021-06-01,181.61899949736957
+Lawrence Livermore NL Lassen Phase 1,US Department of Energy,Lawrence Livermore NL,United States of America,Public,2018-11-01,172.8145528069905
+Jean Zay Supercomputer Phase 2,GENCI,Researchers in academia and industry,France,Public,2020-06-01,170.2880242571809
+Oracle 2020 A100 Cluster,Oracle,Cloud,United States of America,Private,2020-09-30,161.43911066432713
+Los Alamos NL Chicoma,US Department of Energy,Los Alamos National Laboratory,United States of America,Public,2021-12-20,161.43911066432713
+Aleph Alpha alpha ONE,Aleph Alpha,"German Government Agencies,Private Sector,Aleph Alpha",Germany,Private,2022-06-01,161.43911066432713
+NSC Berzelius Phase 1,Linköping University,Swedish academic research groups,Sweden,Public,2021-03-23,151.34916624780664
+Pawsey Supercomputing Centre Setonix,Pawsey Supercomputing Centre,Academia,Australia,Public,2022-07-01,148.63264275105197
+University of Edinburgh DiRAC Tursa,Distributed Research using Advanced Computing (DiRAC),Academia,United Kingdom,Public,2021-11-01,141.25922183128736
+MosaicML MPT training cluster,MosaicML,,,,2023-03-05,138.7367357271561
+Petrobras Dragão,Petrobras,Petrobras,Brazil,Public/Private,2021-06-01,137.44315310965385
+Jean Zay Supercomputer Phase 3,GENCI,Researchers in academia and industry,France,Public,2022-06-01,131.1692774147658
+AWS Fast BERT Training,Amazon,Amazon,United States of America,Private,2019-12-03,129.35826175026193
+Taiwania 2,National Applied Research Laboratories Taiwan,Taiwan Cloud,Taiwan,Public,2018-11-01,127.33703891041411
+NVIDIA In-house DGX A100 Cluster,Nvidia,NVIDIA,United States of America,Private,2020-05-14,126.12430520650648
+AGH Cyfronet Athena,AGH University of Krakow,"AGH University of Krakow,Researchers in Poland,Cloud",Poland,Public,2022-06-01,121.07933299824536
+Indiana University Bloomington Jetstream2,Indiana University Bloomington,"Academia,Researchers",United States of America,Public,2022-02-20,113.51187468585499
+University of Tokyo Wisteria/BDEC-01 (Aquarius),University of Tokyo,Academia,Japan,Public,2021-06-01,113.51187468585499
+NSCC ASPIRE 2A Phase 2,National Supercomputing Center Singapore,Cloud,Singapore,Public,2022-11-01,110.98938858172492
+Osaka University SQUID,Osaka University,"Osaka University,Academia,Researchers",Japan,Public,2021-05-01,105.94441637346466
+PARAM Siddhi-AI Phase 1,Center for Development of Advanced Computing (C-DAC),Cloud,India,Public,2020-11-01,105.94441637346466
+Recursion BioHive-1,Recursion Pharmaceuticals,"Recursion Pharmaceuticals,Pharmaceutical Research",United States of America,Private,2021-04-15,100.89944416520522
+University of Cambridge Wilkes-3,University of Cambridge,"Academia,Researchers",United Kingdom,Public,2021-06-01,100.89944416520522
+Leonardo SpA davinci-1,Leonardo SpA,"Aerospace, Defense, and Security,Leonardo SpA",Italy,Public/Private,2020-11-01,100.89944416520522
+Anonymized Chinese System,,,China,Public,2023-05-15,100
+Anonymized Chinese System,,,China,Public,2021-05-15,100
+Anonymized Chinese System,,,China,Private,2019-11-15,100
+Anonymized Chinese System,,,China,Private,2022-10-15,100
+Anonymized Chinese System,,,China,Public/Private,,100
+Anonymized Chinese System,,,China,Public/Private,2021-06-15,100
+Anonymized Chinese System,,,China,Public/Private,2023-06-15,100
+Anonymized Chinese System,,,China,Private,2022-09-15,100
+Anonymized Chinese System,,,China,Public,2018-03-15,100
+Princeton Della Phase 1,Princeton University,Academia,United States of America,Public,2023-02-01,99.63820111313939
+NVIDIA DGX SuperPOD 2019,Nvidia,NVIDIA,,Private,2019-06-17,97.01869631269646
+RPI AiMOS,Rensselaer Polytechnic Institute,"Researchers,Academia",United States of America,Public,2019-12-11,95.5027791828106
+Google TensorFlow Research Cloud,Google,"Google,Cloud",United States of America,Private,2017-05-17,95.20768064819367
+SURF Snellius Phase 1,SURF,"Academia,Researchers",Netherlands,Public,2021-09-16,90.80949974868403
+Anonymized Chinese System,,,China,Public,2017-11-15,90
+Anonymized Chinese System,,,China,Private,2018-11-15,90
+Anonymized Chinese System,,,China,Private,2018-11-15,90
+Anonymized Chinese System,,,China,Private,2018-11-15,90
+U.S. Army Jean,US Department of Defense,"US Department of Defense,US Army",United States of America,Public,2021-05-30,88.28701364455384
+TU Dresden AlphaCentauri,Technische Universität Dresden,"Academia,Researchers",Germany,Public,2021-02-28,85.76452754042411
+University of Minnesota Agate,University of Minnesota,"Academia,Researchers",United States of America,Public,2021-11-01,83.2420414362937
+G42 Artemis,G42,Scientific research and cloud,United Arab Emirates,Public/Private,2019-11-01,81.85952501383768
+JAMSTEC ZettaScaler-2.2 Gyoukou,Japan Agency for Marine-Earth Science and Technology,Japan Agency for Marine-Earth Science and Technology,Japan,Public,2017-11-15,81.05103587789907
+Indiana University Big Red 200,Indiana University Bloomington,Indiana University,United States of America,Public,2021-11-30,80.71955533216355
+NSCC ASPIRE 2A Phase 1,National Supercomputing Center Singapore,Cloud,Singapore,Public,2022-06-01,80.71955533216355
+Universitaet Frankfurt Goethe-NHR,Goethe University Frankfurt,"Academia,Researchers",Germany,Public,2023-06-01,80.48509348274128
+Anonymized Chinese System,,,China,Public/Private,,80
+Anonymized Chinese System,,,China,Private,2020-07-15,80
+Anonymized Chinese System,,,China,Public,2023-04-15,80
+TACC Lonestar6,University of Texas at Austin,"Academia,Researchers",United States of America,Public,2022-11-14,79.45831228009851
+Microsoft Azure Immunity Bio,Microsoft,Cloud,United States of America,Private,2020-04-01,78.95401718155685
+Eni HPC4 Phase 2,Eni,Eni,Italy,Private,2021-10-30,78.82769075406587
+SberCloud Christofari,SberCloud,Cloud,Russia,Private,2019-11-09,75.79585649429404
+EuroHPC Vega,"EuroHPC JU,Institute of Information Science (IZUM)","Cloud,European researchers",Slovenia,Public,2021-04-01,75.6745831239033
+Anonymized Chinese System,,,China,Public,2018-12-15,70
+Petrobras Atlas,Petrobras,Petrobras,Brazil,Public/Private,2020-06-01,68.72157655482691
+Japan Atomic Energy Agency and Quantum and Radiological Science and Technology HPE SGI8600,Japan Atomic Energy Agency,"Japan Atomic Energy Agency,National Institutes for Quantum and Radiological Science and Technology",Japan,Public,2020-11-01,68.72157655482691
+Jean Zay Supercomputer Phase 1,GENCI,Researchers in academia and industry,France,Public,2019-06-01,65.94239515003603
+Preferred Networks MN-2,Preferred Networks Inc,Preferred Networks,Japan,Private,2019-07-30,64.67913087513097
+Google TPUv3 POD Generic,Google,Google,,Private,2019-05-07,63.644264781129166
+Texas A&M Grace,Texas A&M,Academia,United States of America,Public,2021-11-01,63.06215260325272
+SiDi IARA,SiDi,SiDi,Brazil,Private,2021-06-01,63.06215260325272
+Argonne NL Sophia (Formerly Theta),US Department of Energy,Argonne National Laboratory and general scientific community,United States of America,Public,2020-05-30,60.539666499122674
+Atos Spartan2,,Cloud,France,Private,2020-11-01,60.539666499122674
+Commissariat a l'Energie Atomique Topaze,French Alternative Energies and Atomic Energy Commission (CEA),"Researchers,Industry",France,Public,2021-06-23,60.539666499122674
+Dell Rattler,Dell Technologies,Dell,United States of America,Private,2021-11-01,60.539666499122674
+High-Performance Computing Center Stuttgart Hawk,University of Stuttgart,"Academia,Industry",Germany,Public,2021-09-20,60.539666499122674
+MIT LLSC TX-GAIA,US Department of Defense,MIT,United States of America,Public,2019-09-26,56.59423951574004
+Nagoya University Flow Type II (Furo),Nagoya University,Academia,Japan,Public,2020-07-30,55.83628095079686
+CSCS Piz Daint Phase 2,ETH Domain,"Swiss Universities,Academia",Switzerland,Public,2017-06-01,54.9071248113187
+Japanese Research Institute 1 Supercomputer 1,,,Japan,,2019-06-01,52.5517938360439
+Microsoft Azure ND v2 Largest Stated,Microsoft,"Cloud,Azure",United States of America,Private,2019-11-18,50.53057099619643
+MTS Grom,MTS,"MTS,Cloud",Russia,Private,2021-06-01,50.449722082602605
+NVIDIA Tethys,Nvidia,NVIDIA,United States of America,Private,2021-11-01,50.449722082602605
+Vingroup VinAI Research Superpod,Vingroup,VinAI Research,Vietnam,Private,2021-05-30,50.449722082602605
+Anonymized Chinese System,,,China,Private,2019-11-15,50
+Anonymized Chinese System,,,China,Public,2021-10-15,50
+Simon Fraser University/Compute Canada Cedar,Compute Canada,"Academia,Researchers",Canada,Public,2020-06-01,48.509348156348224
+SAKURA Internet 2019 V100 Supercomputer,Sakura Internet,Cloud,Japan,Private,2019-06-01,48.509348156348224
+Petrobras Fênix Phase 2,Petrobras,Petrobras,Brazil,Public/Private,2020-06-01,45.47751389657645
+Samsung SSC-21 Scalable Module,Samsung,Samsung,South Korea,Private,2021-11-01,45.40474987434201
+Calcul Québec Béluga,Compute Canada,Academia,Canada,Public,2019-04-26,43.456291056728816
+NCI Australia Gadi,National Computational Infrastructure Australia,"Academia,Researchers",Australia,Public,2020-01-23,40.42445679695716
+PLUG training cluster,,,,,2021-04-19,40.3597776660821
+Anonymized Chinese System,,,China,Private,2019-07-15,40
+Anonymized Chinese System,,,China,Public,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Public,2020-07-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2018-06-15,40
+Anonymized Chinese System,,,China,Private,2018-07-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Public/Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2020-07-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2019-06-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Private,2020-06-15,40
+Anonymized Chinese System,,,China,Public/Private,2020-11-15,40
+Anonymized Chinese System,,,China,Private,2019-11-15,40
+RPI Supercomputer 2,Rensselaer Polytechnic Institute,"Researchers,Academia",United States of America,Public,2020-06-01,38.403233957108974
+Microsoft Research Hypercluster,Microsoft,Microsoft,United States of America,Private,2019-11-01,36.38201111726117
+Petrobras Fênix Phase 1,Petrobras,Petrobras,Brazil,Public/Private,2019-06-01,36.38201111726117
+NVIDIA Circe,Nvidia,NVIDIA,United States of America,Private,2018-11-01,36.38201111726117
+TACC Frontera,University of Texas at Austin,"Academia,Researchers",United States of America,Public,2019-08-31,32.353713997444636
+University of Oxford Jade2,University of Oxford,Academia,United Kingdom,Public,2020-11-01,31.83425972760378
+MIT Supercloud,Massachusetts Institute of Technology (MIT),"Academia,MIT",United States of America,Public,2020-09-21,30.82364830767983
+Anonymized Chinese System,,,China,Public/Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-06-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Public,2019-07-15,30
+Anonymized Chinese System,,,China,Private,2018-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Public,2020-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-07-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2020-06-15,30
+Anonymized Chinese System,,,China,Private,2020-06-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-06-15,30
+Anonymized Chinese System,,,China,Public/Private,2020-11-15,30
+Anonymized Chinese System,,,China,Public/Private,2020-06-15,30
+Anonymized Chinese System,,,China,Private,2019-06-15,30
+Anonymized Chinese System,,,China,Private,2020-06-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Public,2020-07-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2017-11-15,30
+Anonymized Chinese System,,,China,Private,2020-06-15,30
+Anonymized Chinese System,,,China,Private,2018-06-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2020-06-15,30
+Anonymized Chinese System,,,China,Private,2020-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2020-11-15,30
+Anonymized Chinese System,,,China,Public,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Private,2017-11-15,30
+Anonymized Chinese System,,,China,Private,2019-11-15,30
+Anonymized Chinese System,,,China,Public,2018-08-15,30
+Eni HPC4 Phase 1,Eni,Eni,Italy,Private,2018-01-18,29.954017180835173
+CSCS Piz Daint Phase 1,ETH Domain,"Swiss Universities,Academia",Switzerland,Public,2016-11-01,29.263264275317198
+Continental DGX Supercomputer,Continental AG,Continental,Germany,Private,2020-07-28,28.297119757869787
+"""Center for Advanced Intelligence Project, RIKEN, RAIDEN""",RIKEN,"RIKEN,Researchers",Japan,Public,2018-06-01,26.27589691802216
+Laboratório Nacional de Computação Científica Santos Dumont,Laboratório Nacional de Computação Científica,"Academia,Researchers",Brazil,Public,2019-11-01,23.24406265825037
+GSIC TSUBAME 3.0,Tokyo Institute of Technology,"Academia,Tokyo Tech",Japan,Public,2017-11-01,23.117897928587006
+CSC Puhti,CSC – IT Center for Science,"Academia,Researchers",Finland,Public,2019-09-03,20.212228398478576
+University of Tsukuba Cygnus,University of Tsukuba,Academia,Japan,Public,2019-04-30,20.212228398478576
+Immunity Bio Cluster,ImmunityBio,ImmunityBio,United States of America,Private,2020-04-01,20.212228398478576
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-06-15,20
+Anonymized Chinese System,,,China,Private,2019-06-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2019-06-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Public/Private,2019-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Public,2012-03-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2019-06-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-06-15,20
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Public,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2018-11-15,20
+Anonymized Chinese System,,,China,Private,2019-06-15,20
+SENAI CIMATEC Ogbon Cimatec/Petrobras,SENAI CIMATEC,Researchers,Brazil,Public,2019-11-01,19.70692268851662
+IBM DYEUS,IBM,The Weather Company,United States of America,Private,2019-11-18,18.696311268592677
+NVIDIA SATURN V Volta,Nvidia,NVIDIA,United States of America,Private,2017-11-01,16.675088428744704
+JAMSTEC ZettaScaler-2.0 Gyoukou,Japan Agency for Marine-Earth Science and Technology,Japan Agency for Marine-Earth Science and Technology,Japan,Public,2017-06-15,12.968165740463752
+US Government Supercomputer 2,United States Government,US Government,United States of America,Public,2015-06-01,10.607054067867173
+US Government Supercomputer 1,United States Government,US Government,United States of America,Public,2014-11-01,10.607054067867173
+NVIDIA SATURN V Phase 1,Nvidia,NVIDIA,United States of America,Private,2016-11-01,9.373623042078371
+Meta 2017 P100 Cluster,Meta AI,Meta,United States of America,Private,2017-06-01,9.373623042078371
+GSIC TSUBAME 2.5,Tokyo Institute of Technology,"Academia,Tokyo Tech",Japan,Public,2014-06-01,8.398908539790144
+Energy Company DD,,,United States of America,Private,2016-06-15,7.0953653361327715
+Anonymized Chinese System,,,China,Public,2016-06-15,6
+Eni HPC2,Eni,Eni,Italy,Private,2014-11-15,5.965133906100993
+Anonymized Chinese System,,,China,Public,2010-11-15,4
+Moscow State University Lomonosov 2,Moscow State Univeristy,Moscow State University,Russia,Public,2016-06-15,3.7532652855529696
+Anonymized Chinese System,,,China,Public,2011-11-15,1
+Anonymized Chinese System,,,China,Public/Private,2023-04-15,
+Anonymized Chinese System,,,China,Private,2021-09-15,
+Anonymized Chinese System,,,China,Private,,
+Alibaba Cloud in Thailand Phase 1,Alibaba,Cloud,Thailand,Private,2022-07-01,
+Alibaba Cloud in Thailand Phase 2,Alibaba,Cloud,Thailand,Private,2025-01-15,
+Microsoft Air Gapped Supercomputer,Microsoft,US intelligence agencies,United States of America,Private,2024-05-07,
+Anonymized Chinese System,,,Hong Kong,Public/Private,2024-09-15,
+Alibaba Cloud in South Korea Phase 2,Alibaba,Cloud,South Korea,Private,2025-06-15,
+Alibaba Cloud in Mexico,Alibaba,Cloud,Mexico,Private,2025-02-15,
+Anonymized Chinese System,,,China,Public/Private,2024-01-15,
+Alibaba Cloud in Philippines Phase 1,Alibaba,Cloud,Philippines (the),Private,2021-07-01,
+Anonymized Chinese System,,,China,Private,2023-10-15,
+Anonymized Chinese System,,,China,Public/Private,2023-09-15,
+Anonymized Chinese System,,,China,Public,2022-05-15,
+Anonymized Chinese System,,,China,Private,2024-10-15,
+Anonymized Chinese System,,,China,Public,2013-07-15,
+Alibaba Cloud in South Korea Phase 1,Alibaba,Cloud,South Korea,Private,2022-07-01,
+Anonymized Chinese System,,,China,Private,2022-09-15,
+Anonymized Chinese System,,,China,Public,2020-11-15,
+Anonymized Chinese System,,,China,Public,2023-12-15,
+Alibaba Cloud in Malaysia Phase 2,Alibaba,Cloud,Malaysia,Private,2025-07-01,
+Anonymized Chinese System,,,China,Public,2018-07-15,

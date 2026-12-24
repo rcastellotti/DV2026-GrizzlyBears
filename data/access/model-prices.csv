@@ -1,0 +1,69 @@
+model,api_name,tier,input_usd_per_million_tokens,output_usd_per_million_tokens,source
+Claude Opus 5.6,anthropic/claude-opus-5.6,anthropic,4.0,20.0,OpenRouter
+GPT-6.3 Astra,openai/gpt-6.3-astra,openai,8.0,40.0,OpenRouter
+Claude Fable 5.2,anthropic/claude-fable-5.2,anthropic,8.0,40.0,OpenRouter
+GPT-6.2 Astra,openai/gpt-6.2-astra,openai,8.0,40.0,OpenRouter
+Gemini 4 Neon,google/gemini-4-neon,google-ai-studio,3.0,15.0,OpenRouter
+Gemini 4 Carbon,google/gemini-4-carbon,google-ai-studio,4.0,20.0,OpenRouter
+GPT-6 Astra,openai/gpt-6-astra,openai,10.0,50.0,OpenRouter
+GPT-6.2 Sol,openai/gpt-6.2-sol,openai,2.0,10.0,OpenRouter
+Claude Sonnet 5.6,anthropic/claude-sonnet-5.6,anthropic,2.0,10.0,OpenRouter
+Claude Opus 5.5,anthropic/claude-opus-5.5,anthropic,4.0,20.0,OpenRouter
+GPT-6.1 Sol,openai/gpt-6.1-sol,openai,2.0,10.0,OpenRouter
+GPT-6.1 Terra,openai/gpt-6.1-terra,openai,1.0,5.0,OpenRouter
+Gemini Helium,google/gemini-helium,google-ai-studio,1.5,7.5,OpenRouter
+Claude Fable 5.1,anthropic/claude-fable-5.1,anthropic,10.0,50.0,OpenRouter
+Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,anthropic,2.0,10.0,OpenRouter
+Gemini 4 Hydrogen,google/gemini-4-hydrogen,google-ai-studio,1.5,7.5,OpenRouter
+Claude Opus 5,anthropic/claude-opus-5,anthropic,5.0,25.0,OpenRouter
+GPT-6 Sol,openai/gpt-6-sol,openai,2.0,10.0,OpenRouter
+Claude Fable 5,anthropic/claude-fable-5,anthropic,10.0,50.0,OpenRouter
+GPT-5.5 Pro,openai/gpt-5.5-pro,openai,30.0,180.0,OpenRouter
+GPT-5.6 Sol,openai/gpt-5.6-sol,openai,5.0,30.0,OpenRouter
+Muse Wonder,meta/muse-wonder,meta,4.0,20.0,OpenRouter
+Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro,moonshotai/mxfp4,2.0,10.0,OpenRouter
+GPT-5.6 Terra,openai/gpt-5.6-terra,openai,2.0,12.0,OpenRouter
+GPT-5.4 Pro,openai/gpt-5.4-pro,openai,30.0,180.0,OpenRouter
+Tencent Hy4,tencent/hy4,tencent/fp4,0.834,2.501,OpenRouter
+Muse Ember 1.1,meta/muse-ember-1.1,meta,0.07,0.35,OpenRouter
+GPT-5.5,openai/gpt-5.5,openai,5.0,30.0,OpenRouter
+Mistral 5 Flash Preview,mistralai/mistral-5-flash,mistral/zdr,0.21,0.6,OpenRouter
+Claude Haiku 5.5,anthropic/claude-haiku-5.5,anthropic,0.1,0.5,OpenRouter
+Claude Opus 4.8,anthropic/claude-opus-4.8,anthropic,5.0,25.0,OpenRouter
+Qwen4-Max,qwen/qwen4-max,alibaba,1.5,4.5,OpenRouter
+DeepSeek V4.1 Flash 1017,deepseek-flash,off-peak,0.15,0.6,DeepSeek price page
+Kimi K3,moonshotai/kimi-k3,moonshotai,3.0,15.0,OpenRouter
+Gemini 3.7 Flash,google/gemini-3.7-flash,google-ai-studio,1.5,7.5,OpenRouter
+Gemini 3.8 Flash,google/gemini-3.8-flash,google-ai-studio,1.5,7.5,OpenRouter
+Muse Spark 1.3,meta/muse-spark-1.3,meta,1.25,4.25,OpenRouter
+Muse Ember,meta/muse-ember,meta,0.1,0.5,OpenRouter
+GPT-5.4,openai/gpt-5.4,openai,2.5,15.0,OpenRouter
+Grok 4.6,x-ai/grok-4.6,xai,2.0,6.0,OpenRouter
+GLM-5.4,z-ai/glm-5.4,z-ai/fp8,1.4,4.4,OpenRouter
+Mistral 5 Nano Preview,mistralai/mistral-5-nano,mistral/zdr,0.105,0.3,OpenRouter
+Amazon Ergo,amazon/ergo-1.0,amazon-bedrock/global,1.0,3.0,OpenRouter
+Claude Opus 4.7,anthropic/claude-opus-4.7,anthropic,5.0,25.0,OpenRouter
+GPT-6 Luna,openai/gpt-6-luna,openai,0.1,0.5,OpenRouter
+GLM-5.3,z-ai/glm-5.3,z-ai/fp8,1.4,4.4,OpenRouter
+GPT-5.6 Luna,openai/gpt-5.6-luna,openai,0.2,1.2,OpenRouter
+Claude Sonnet 5,anthropic/claude-sonnet-5,anthropic,2.0,10.0,OpenRouter
+Grok 4.7,x-ai/grok-4.7,xai,2.0,6.0,OpenRouter
+Claude Opus 4.6,anthropic/claude-opus-4.6,anthropic,5.0,25.0,OpenRouter
+Gemini 3.1 Pro,google/gemini-3.1-pro-preview,google-ai-studio,2.0,12.0,OpenRouter
+DeepSeek V4 Pro 0813,deepseek/deepseek-v4-pro-0813,deepseek,0.66,1.98,OpenRouter
+Qwen3.8 Max (0902),qwen/qwen3.8-max-0902,alibaba,2.0,6.0,OpenRouter
+Gemini 3.5 Flash,google/gemini-3.5-flash,google-ai-studio,1.5,9.0,OpenRouter
+Gemini 3.6 Flash,google/gemini-3.6-flash,google-ai-studio,1.5,7.5,OpenRouter
+Grok 4.5,x-ai/grok-4.5,xai,2.0,6.0,OpenRouter
+Muse Spark 1.2,meta/muse-spark-1.2,meta,1.25,4.25,OpenRouter
+Muse Spark 1.1,meta/muse-spark-1.1,meta,1.25,4.25,OpenRouter
+Qwen3.7-Max,qwen/qwen3.7-max,alibaba,1.475,4.425,OpenRouter
+Mistral Large 4,mistralai/mistral-large-4-0,mistral/zdr,0.7,2.1,OpenRouter
+GLM-5.3-Flash,z-ai/glm-5.3-flash,z-ai/fp8,0.15,0.5,OpenRouter
+GLM-5.2,z-ai/glm-5.2,z-ai/fp8,1.4,4.4,OpenRouter
+Claude Sonnet 4.6,anthropic/claude-sonnet-4.6,anthropic,3.0,15.0,OpenRouter
+Grok 4.20,x-ai/grok-4.20,xai,1.25,2.5,OpenRouter
+Kimi K2.6,moonshotai/kimi-k2.6,moonshotai,0.95,4.0,OpenRouter
+Kimi K2.7 Code,moonshotai/kimi-k2.7-code,moonshotai,0.95,4.0,OpenRouter
+Qwen4-35B-A3B,qwen/qwen4-35b-a3b,alibaba,0.06,0.36,OpenRouter
+Qwen 3.8 27B,qwen/qwen3.8-27b,alibaba,0.425,2.55,OpenRouter

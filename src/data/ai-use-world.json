@@ -1,0 +1,741 @@
+{
+  "periodEnd": "2026-03-31",
+  "world": 17.8,
+  "countries": [
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "percent": 70.1
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "percent": 63.4
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "percent": 48.6
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "percent": 48.4
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "percent": 47.8
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "percent": 44.2
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "percent": 43.0
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "percent": 42.2
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "percent": 42.1
+    },
+    {
+      "iso3": "QAT",
+      "name": "Qatar",
+      "percent": 41.8
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "percent": 39.5
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "percent": 39.0
+    },
+    {
+      "iso3": "ISR",
+      "name": "Israel",
+      "percent": 38.1
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "percent": 37.8
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "percent": 37.3
+    },
+    {
+      "iso3": "KOR",
+      "name": "South Korea",
+      "percent": 37.1
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "percent": 36.1
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "percent": 34.1
+    },
+    {
+      "iso3": "HUN",
+      "name": "Hungary",
+      "percent": 32.2
+    },
+    {
+      "iso3": "TWN",
+      "name": "Taiwan",
+      "percent": 31.8
+    },
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "percent": 31.3
+    },
+    {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "percent": 31.2
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "percent": 31.1
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "percent": 31.0
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "percent": 30.2
+    },
+    {
+      "iso3": "CZE",
+      "name": "Czechia",
+      "percent": 30.1
+    },
+    {
+      "iso3": "BGR",
+      "name": "Bulgaria",
+      "percent": 29.7
+    },
+    {
+      "iso3": "JOR",
+      "name": "Jordan",
+      "percent": 29.7
+    },
+    {
+      "iso3": "FIN",
+      "name": "Finland",
+      "percent": 29.5
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "percent": 29.4
+    },
+    {
+      "iso3": "SVN",
+      "name": "Slovenia",
+      "percent": 29.0
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica",
+      "percent": 28.5
+    },
+    {
+      "iso3": "LBN",
+      "name": "Lebanon",
+      "percent": 27.3
+    },
+    {
+      "iso3": "OMN",
+      "name": "Oman",
+      "percent": 26.5
+    },
+    {
+      "iso3": "VNM",
+      "name": "Vietnam",
+      "percent": 26.5
+    },
+    {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "percent": 26.4
+    },
+    {
+      "iso3": "HRV",
+      "name": "Croatia",
+      "percent": 26.1
+    },
+    {
+      "iso3": "SVK",
+      "name": "Slovakia",
+      "percent": 26.1
+    },
+    {
+      "iso3": "DOM",
+      "name": "Dominican Republic",
+      "percent": 24.8
+    },
+    {
+      "iso3": "URY",
+      "name": "Uruguay",
+      "percent": 24.6
+    },
+    {
+      "iso3": "COL",
+      "name": "Colombia",
+      "percent": 24.5
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "percent": 24.3
+    },
+    {
+      "iso3": "SRB",
+      "name": "Serbia",
+      "percent": 24.1
+    },
+    {
+      "iso3": "JAM",
+      "name": "Jamaica",
+      "percent": 24.0
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panama",
+      "percent": 23.3
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "percent": 23.1
+    },
+    {
+      "iso3": "CHL",
+      "name": "Chile",
+      "percent": 22.7
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "percent": 22.5
+    },
+    {
+      "iso3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "percent": 22.1
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "percent": 21.9
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "percent": 21.8
+    },
+    {
+      "iso3": "KWT",
+      "name": "Kuwait",
+      "percent": 21.1
+    },
+    {
+      "iso3": "GRC",
+      "name": "Greece",
+      "percent": 20.8
+    },
+    {
+      "iso3": "GEO",
+      "name": "Georgia",
+      "percent": 20.5
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "percent": 20.1
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "percent": 20.1
+    },
+    {
+      "iso3": "ECU",
+      "name": "Ecuador",
+      "percent": 19.5
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "percent": 19.1
+    },
+    {
+      "iso3": "ALB",
+      "name": "Albania",
+      "percent": 18.5
+    },
+    {
+      "iso3": "MDA",
+      "name": "Moldova",
+      "percent": 18.5
+    },
+    {
+      "iso3": "SLV",
+      "name": "El Salvador",
+      "percent": 18.3
+    },
+    {
+      "iso3": "AZE",
+      "name": "Azerbaijan",
+      "percent": 17.7
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "percent": 17.6
+    },
+    {
+      "iso3": "ROU",
+      "name": "Romania",
+      "percent": 17.5
+    },
+    {
+      "iso3": "TUR",
+      "name": "Turkey",
+      "percent": 17.4
+    },
+    {
+      "iso3": "MNG",
+      "name": "Mongolia",
+      "percent": 16.7
+    },
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "percent": 16.4
+    },
+    {
+      "iso3": "GTM",
+      "name": "Guatemala",
+      "percent": 16.4
+    },
+    {
+      "iso3": "PER",
+      "name": "Peru",
+      "percent": 16.4
+    },
+    {
+      "iso3": "KAZ",
+      "name": "Kazakhstan",
+      "percent": 15.9
+    },
+    {
+      "iso3": "NAM",
+      "name": "Namibia",
+      "percent": 15.1
+    },
+    {
+      "iso3": "GAB",
+      "name": "Gabon",
+      "percent": 15.0
+    },
+    {
+      "iso3": "LBY",
+      "name": "Libya",
+      "percent": 15.0
+    },
+    {
+      "iso3": "BWA",
+      "name": "Botswana",
+      "percent": 14.8
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "percent": 14.8
+    },
+    {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "percent": 14.2
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "percent": 14.1
+    },
+    {
+      "iso3": "HND",
+      "name": "Honduras",
+      "percent": 14.0
+    },
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "percent": 13.9
+    },
+    {
+      "iso3": "TUN",
+      "name": "Tunisia",
+      "percent": 13.5
+    },
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "percent": 13.2
+    },
+    {
+      "iso3": "CIV",
+      "name": "Cote d'Ivoire",
+      "percent": 13.1
+    },
+    {
+      "iso3": "ZMB",
+      "name": "Zambia",
+      "percent": 13.1
+    },
+    {
+      "iso3": "BOL",
+      "name": "Bolivia",
+      "percent": 12.7
+    },
+    {
+      "iso3": "IRN",
+      "name": "Iran",
+      "percent": 12.6
+    },
+    {
+      "iso3": "IRQ",
+      "name": "Iraq",
+      "percent": 12.5
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "percent": 12.4
+    },
+    {
+      "iso3": "PRY",
+      "name": "Paraguay",
+      "percent": 12.2
+    },
+    {
+      "iso3": "NIC",
+      "name": "Nicaragua",
+      "percent": 11.8
+    },
+    {
+      "iso3": "MAR",
+      "name": "Morocco",
+      "percent": 11.7
+    },
+    {
+      "iso3": "GMB",
+      "name": "Gambia",
+      "percent": 11.4
+    },
+    {
+      "iso3": "PAK",
+      "name": "Pakistan",
+      "percent": 11.4
+    },
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "percent": 10.9
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "percent": 10.9
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "percent": 10.9
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "percent": 10.9
+    },
+    {
+      "iso3": "GUF",
+      "name": "French Guiana",
+      "percent": 10.3
+    },
+    {
+      "iso3": "GUY",
+      "name": "Guyana",
+      "percent": 10.3
+    },
+    {
+      "iso3": "SUR",
+      "name": "Suriname",
+      "percent": 10.3
+    },
+    {
+      "iso3": "VEN",
+      "name": "Venezuela",
+      "percent": 10.3
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "percent": 10.1
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "percent": 10.1
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "percent": 10.1
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "percent": 10.1
+    },
+    {
+      "iso3": "GNB",
+      "name": "Guinea-Bissau",
+      "percent": 10.1
+    },
+    {
+      "iso3": "LBR",
+      "name": "Liberia",
+      "percent": 10.1
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "percent": 10.1
+    },
+    {
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "percent": 10.1
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "percent": 10.1
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "percent": 10.1
+    },
+    {
+      "iso3": "SLE",
+      "name": "Sierra Leone",
+      "percent": 10.1
+    },
+    {
+      "iso3": "TGO",
+      "name": "Togo",
+      "percent": 10.1
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "percent": 10.0
+    },
+    {
+      "iso3": "LSO",
+      "name": "Lesotho",
+      "percent": 9.8
+    },
+    {
+      "iso3": "BLR",
+      "name": "Belarus",
+      "percent": 9.6
+    },
+    {
+      "iso3": "KGZ",
+      "name": "Kyrgyzstan",
+      "percent": 9.5
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russia",
+      "percent": 9.5
+    },
+    {
+      "iso3": "UKR",
+      "name": "Ukraine",
+      "percent": 9.4
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "percent": 8.7
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "percent": 8.7
+    },
+    {
+      "iso3": "TCD",
+      "name": "Chad",
+      "percent": 8.7
+    },
+    {
+      "iso3": "COG",
+      "name": "Congo",
+      "percent": 8.7
+    },
+    {
+      "iso3": "COD",
+      "name": "Democratic Republic of Congo",
+      "percent": 8.7
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "percent": 8.7
+    },
+    {
+      "iso3": "HTI",
+      "name": "Haiti",
+      "percent": 8.5
+    },
+    {
+      "iso3": "ZWE",
+      "name": "Zimbabwe",
+      "percent": 8.5
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "percent": 7.8
+    },
+    {
+      "iso3": "LAO",
+      "name": "Laos",
+      "percent": 7.8
+    },
+    {
+      "iso3": "PNG",
+      "name": "Papua New Guinea",
+      "percent": 7.7
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "percent": 7.6
+    },
+    {
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "percent": 7.6
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "percent": 7.6
+    },
+    {
+      "iso3": "SOM",
+      "name": "Somalia",
+      "percent": 7.6
+    },
+    {
+      "iso3": "SSD",
+      "name": "South Sudan",
+      "percent": 7.6
+    },
+    {
+      "iso3": "SDN",
+      "name": "Sudan",
+      "percent": 7.6
+    },
+    {
+      "iso3": "TZA",
+      "name": "Tanzania",
+      "percent": 7.6
+    },
+    {
+      "iso3": "UGA",
+      "name": "Uganda",
+      "percent": 7.6
+    },
+    {
+      "iso3": "SYR",
+      "name": "Syria",
+      "percent": 7.5
+    },
+    {
+      "iso3": "ARM",
+      "name": "Armenia",
+      "percent": 7.4
+    },
+    {
+      "iso3": "LKA",
+      "name": "Sri Lanka",
+      "percent": 7.3
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "percent": 7.2
+    },
+    {
+      "iso3": "UZB",
+      "name": "Uzbekistan",
+      "percent": 7.2
+    },
+    {
+      "iso3": "CUB",
+      "name": "Cuba",
+      "percent": 6.7
+    },
+    {
+      "iso3": "AFG",
+      "name": "Afghanistan",
+      "percent": 6.1
+    },
+    {
+      "iso3": "TJK",
+      "name": "Tajikistan",
+      "percent": 6.1
+    },
+    {
+      "iso3": "TKM",
+      "name": "Turkmenistan",
+      "percent": 6.1
+    },
+    {
+      "iso3": "KHM",
+      "name": "Cambodia",
+      "percent": 5.7
+    }
+  ]
+}

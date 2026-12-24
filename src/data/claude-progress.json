@@ -1,0 +1,163 @@
+{
+  "models": [
+    {
+      "model": "Claude 3 Opus",
+      "date": "2024-02-29",
+      "eci": 124.1,
+      "released": true
+    },
+    {
+      "model": "Claude 3.5 Sonnet",
+      "date": "2024-06-16",
+      "eci": 129.8,
+      "released": true
+    },
+    {
+      "model": "Claude 3.5 Sonnet (new)",
+      "date": "2024-10-10",
+      "eci": 132.6,
+      "released": true
+    },
+    {
+      "model": "Claude 3.7 Sonnet",
+      "date": "2025-02-20",
+      "eci": 140.2,
+      "released": true
+    },
+    {
+      "model": "Claude Opus 4",
+      "date": "2025-05-19",
+      "eci": 143.5,
+      "released": true
+    },
+    {
+      "model": "Claude Sonnet 4.5",
+      "date": "2025-09-23",
+      "eci": 147.2,
+      "released": true
+    },
+    {
+      "model": "Claude Opus 4.5",
+      "date": "2025-11-20",
+      "eci": 151.3,
+      "released": true
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "date": "2026-01-25",
+      "eci": 157.0,
+      "released": true
+    },
+    {
+      "model": "Mythos Preview early snapshot",
+      "date": "2026-02-24",
+      "eci": 163.6,
+      "released": false
+    },
+    {
+      "model": "Claude Mythos Preview",
+      "date": "2026-04-01",
+      "eci": 167.1,
+      "released": true
+    },
+    {
+      "model": "Claude Mythos 5",
+      "date": "2026-06-02",
+      "eci": 169.3,
+      "released": true
+    },
+    {
+      "model": "Model 2 early",
+      "date": "2026-07-10",
+      "eci": 171.3,
+      "released": false
+    },
+    {
+      "model": "Claude Opus 5",
+      "date": "2026-07-18",
+      "eci": 170.3,
+      "released": true
+    },
+    {
+      "model": "Model 2",
+      "date": "2026-08-07",
+      "eci": 175.1,
+      "released": false
+    },
+    {
+      "model": "Claude Mythos 5.1",
+      "date": "2026-08-17",
+      "eci": 173.7,
+      "released": true
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "date": "2026-09-09",
+      "eci": 176.9,
+      "released": true
+    },
+    {
+      "model": "Claude Mythos 5.2",
+      "date": "2026-09-22",
+      "eci": 178.8,
+      "released": true
+    },
+    {
+      "model": "Model 4",
+      "date": "2026-09-26",
+      "eci": 181.2,
+      "released": false
+    },
+    {
+      "model": "Model 5",
+      "date": "2026-10-21",
+      "eci": 179.3,
+      "released": false
+    },
+    {
+      "model": "Model 6",
+      "date": "2026-11-06",
+      "eci": 182.8,
+      "released": false
+    },
+    {
+      "model": "Model 7",
+      "date": "2026-11-10",
+      "eci": 187.1,
+      "released": false
+    }
+  ],
+  "before": 14.8,
+  "after": 32.4,
+  "line": [
+    {
+      "date": "2024-02-29",
+      "eci": 124.63
+    },
+    {
+      "date": "2025-10-01",
+      "eci": 148.18
+    },
+    {
+      "date": "2026-11-10",
+      "eci": 184.14
+    }
+  ],
+  "oldPace": [
+    {
+      "date": "2025-10-01",
+      "eci": 148.18
+    },
+    {
+      "date": "2026-11-10",
+      "eci": 164.62
+    }
+  ],
+  "public": {
+    "before": 13.5,
+    "after": 21.6,
+    "ratio": 1.6,
+    "low": 1.4,
+    "high": 2.0
+  }
+}
