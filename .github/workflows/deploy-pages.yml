@@ -43,7 +43,7 @@ jobs:
 
       - name: Create HTML entry points for client routes (i love client side routers)
         run: |
-          for route in introduction supply-chain real-world conclusion about \
+          for route in introduction supply-chain real-world access conclusion about \
             charts/ai-training-compute charts/electricity-carbon-intensity \
             charts/electricity-carbon-map charts/cds-spreads charts/capital-spending \
             charts/critical-minerals charts/electricity-generation-mix \

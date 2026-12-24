@@ -6,6 +6,7 @@ const links = [
   { label: "Introduction", href: "introduction/" },
   { label: "Supply chain", href: "supply-chain/" },
   { label: "Real world", href: "real-world/" },
+  { label: "Access", href: "access/" },
   { label: "Conclusion", href: "conclusion/" },
 ];
 

@@ -6,7 +6,7 @@ import { Chapter, Topic } from "@/components/Chapter";
 export function Conclusion() {
   return (
     <Chapter
-      number={4}
+      number={5}
       title="Conclusion: impact on the real world"
       current="conclusion/"
       lede="The build-out does not stay inside the data center. It shows up in security, in credit markets and in the prices consumers pay. This chapter looks at the consequences and asks whether this is a bubble."
