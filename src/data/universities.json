@@ -1,0 +1,354 @@
+{
+  "years": [
+    {
+      "year": 2012,
+      "alone": 8,
+      "together": 2,
+      "without": 3,
+      "unknown": 0
+    },
+    {
+      "year": 2013,
+      "alone": 10,
+      "together": 2,
+      "without": 7,
+      "unknown": 0
+    },
+    {
+      "year": 2014,
+      "alone": 21,
+      "together": 7,
+      "without": 5,
+      "unknown": 0
+    },
+    {
+      "year": 2015,
+      "alone": 9,
+      "together": 6,
+      "without": 13,
+      "unknown": 1
+    },
+    {
+      "year": 2016,
+      "alone": 18,
+      "together": 10,
+      "without": 21,
+      "unknown": 0
+    },
+    {
+      "year": 2017,
+      "alone": 18,
+      "together": 11,
+      "without": 26,
+      "unknown": 0
+    },
+    {
+      "year": 2018,
+      "alone": 4,
+      "together": 10,
+      "without": 23,
+      "unknown": 0
+    },
+    {
+      "year": 2019,
+      "alone": 12,
+      "together": 23,
+      "without": 33,
+      "unknown": 0
+    },
+    {
+      "year": 2020,
+      "alone": 9,
+      "together": 15,
+      "without": 26,
+      "unknown": 0
+    },
+    {
+      "year": 2021,
+      "alone": 9,
+      "together": 23,
+      "without": 47,
+      "unknown": 0
+    },
+    {
+      "year": 2022,
+      "alone": 17,
+      "together": 20,
+      "without": 54,
+      "unknown": 0
+    },
+    {
+      "year": 2023,
+      "alone": 18,
+      "together": 30,
+      "without": 71,
+      "unknown": 0
+    },
+    {
+      "year": 2024,
+      "alone": 3,
+      "together": 12,
+      "without": 84,
+      "unknown": 0
+    },
+    {
+      "year": 2025,
+      "alone": 2,
+      "together": 5,
+      "without": 103,
+      "unknown": 1
+    },
+    {
+      "year": 2026,
+      "alone": 0,
+      "together": 1,
+      "without": 118,
+      "unknown": 1
+    }
+  ],
+  "smallYears": [
+    {
+      "year": 2016,
+      "alone": 19,
+      "together": 9,
+      "without": 19,
+      "unknown": 0
+    },
+    {
+      "year": 2017,
+      "alone": 24,
+      "together": 8,
+      "without": 16,
+      "unknown": 0
+    },
+    {
+      "year": 2018,
+      "alone": 17,
+      "together": 25,
+      "without": 30,
+      "unknown": 0
+    },
+    {
+      "year": 2019,
+      "alone": 33,
+      "together": 43,
+      "without": 53,
+      "unknown": 0
+    },
+    {
+      "year": 2020,
+      "alone": 19,
+      "together": 41,
+      "without": 39,
+      "unknown": 0
+    },
+    {
+      "year": 2021,
+      "alone": 45,
+      "together": 48,
+      "without": 64,
+      "unknown": 0
+    },
+    {
+      "year": 2022,
+      "alone": 38,
+      "together": 40,
+      "without": 68,
+      "unknown": 0
+    },
+    {
+      "year": 2023,
+      "alone": 65,
+      "together": 67,
+      "without": 182,
+      "unknown": 4
+    },
+    {
+      "year": 2024,
+      "alone": 79,
+      "together": 104,
+      "without": 244,
+      "unknown": 10
+    },
+    {
+      "year": 2025,
+      "alone": 11,
+      "together": 43,
+      "without": 209,
+      "unknown": 7
+    },
+    {
+      "year": 2026,
+      "alone": 0,
+      "together": 1,
+      "without": 34,
+      "unknown": 1
+    }
+  ],
+  "joint": {
+    "models": 442,
+    "universities": 167,
+    "once": 69,
+    "topTenModels": 220,
+    "italianModels": 1,
+    "ranked": [
+      {
+        "name": "Tsinghua University",
+        "models": 60,
+        "rank": 1
+      },
+      {
+        "name": "Massachusetts Institute of Technology",
+        "models": 36,
+        "rank": 2
+      },
+      {
+        "name": "Stanford University",
+        "models": 34,
+        "rank": 3
+      },
+      {
+        "name": "University of Washington",
+        "models": 26,
+        "rank": 4
+      },
+      {
+        "name": "University of California Berkeley",
+        "models": 26,
+        "rank": 4
+      },
+      {
+        "name": "Peking University",
+        "models": 25,
+        "rank": 6
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "models": 24,
+        "rank": 7
+      },
+      {
+        "name": "New York University",
+        "models": 21,
+        "rank": 8
+      },
+      {
+        "name": "University of Cambridge",
+        "models": 19,
+        "rank": 9
+      },
+      {
+        "name": "Chinese University of Hong Kong",
+        "models": 16,
+        "rank": 10
+      },
+      {
+        "name": "Nanjing University",
+        "models": 15,
+        "rank": 11
+      },
+      {
+        "name": "Technical University of Munich",
+        "models": 13,
+        "rank": 12
+      },
+      {
+        "name": "University of Oxford",
+        "models": 12,
+        "rank": 13
+      },
+      {
+        "name": "The University of Hong Kong",
+        "models": 12,
+        "rank": 13
+      },
+      {
+        "name": "University of Montreal / Université de Montréal",
+        "models": 12,
+        "rank": 13
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "models": 11,
+        "rank": 16
+      },
+      {
+        "name": "ETH Zurich",
+        "models": 11,
+        "rank": 16
+      },
+      {
+        "name": "Columbia University",
+        "models": 11,
+        "rank": 16
+      },
+      {
+        "name": "Harvard University",
+        "models": 11,
+        "rank": 16
+      },
+      {
+        "name": "Johns Hopkins University",
+        "models": 10,
+        "rank": 20
+      },
+      {
+        "name": "Fudan University",
+        "models": 10,
+        "rank": 20
+      },
+      {
+        "name": "University of Illinois Urbana-Champaign",
+        "models": 10,
+        "rank": 20
+      },
+      {
+        "name": "Hong Kong University of Science and Technology",
+        "models": 10,
+        "rank": 20
+      },
+      {
+        "name": "Nanyang Technological University",
+        "models": 10,
+        "rank": 20
+      },
+      {
+        "name": "Zhejiang University",
+        "models": 9,
+        "rank": 25
+      },
+      {
+        "name": "University of California San Diego",
+        "models": 9,
+        "rank": 25
+      },
+      {
+        "name": "University of Waterloo",
+        "models": 9,
+        "rank": 25
+      },
+      {
+        "name": "McGill University",
+        "models": 9,
+        "rank": 25
+      },
+      {
+        "name": "University of Toronto",
+        "models": 8,
+        "rank": 29
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "models": 8,
+        "rank": 29
+      }
+    ]
+  },
+  "computers": {
+    "colossus": 1475493,
+    "mistral": 34866,
+    "alps": 10752,
+    "isambard": 5448,
+    "princeton": 396
+  }
+}

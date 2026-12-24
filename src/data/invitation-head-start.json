@@ -1,0 +1,90 @@
+{
+  "cutoff": "2026-10-08",
+  "rows": [
+    {
+      "model": "Claude Mythos Preview",
+      "organization": "Anthropic",
+      "date": "2026-04-07",
+      "score": 164.82,
+      "low": 161.81,
+      "high": 169.99,
+      "public": {
+        "model": "GPT-5.6 Sol",
+        "organization": "OpenAI",
+        "date": "2026-07-09",
+        "score": 166.46
+      },
+      "open": null,
+      "headStartDays": 93
+    },
+    {
+      "model": "GPT-5.4-Cyber",
+      "organization": "OpenAI",
+      "date": "2026-04-14",
+      "score": 156.4,
+      "low": 153.88,
+      "high": 159.41,
+      "public": {
+        "model": "Claude Opus 4.6",
+        "organization": "Anthropic",
+        "date": "2026-02-05",
+        "score": 157.99
+      },
+      "open": {
+        "model": "Kimi K3",
+        "organization": "Moonshot",
+        "date": "2026-07-16",
+        "score": 157.6
+      },
+      "headStartDays": 0
+    },
+    {
+      "model": "GPT-5.5-Cyber",
+      "organization": "OpenAI",
+      "date": "2026-05-07",
+      "score": 163.84,
+      "low": 160.5,
+      "high": 169.93,
+      "public": {
+        "model": "GPT-5.6 Sol",
+        "organization": "OpenAI",
+        "date": "2026-07-09",
+        "score": 166.46
+      },
+      "open": null,
+      "headStartDays": 63
+    },
+    {
+      "model": "Claude Mythos 5",
+      "organization": "Anthropic",
+      "date": "2026-06-09",
+      "score": 168.27,
+      "low": 164.19,
+      "high": 178.45,
+      "public": {
+        "model": "GPT-6 Astra",
+        "organization": "OpenAI",
+        "date": "2026-09-03",
+        "score": 171.03
+      },
+      "open": null,
+      "headStartDays": 86
+    },
+    {
+      "model": "Claude Mythos 5.1",
+      "organization": "Anthropic",
+      "date": "2026-09-01",
+      "score": 169.6,
+      "low": 165.42,
+      "high": 174.63,
+      "public": {
+        "model": "GPT-6 Astra",
+        "organization": "OpenAI",
+        "date": "2026-09-03",
+        "score": 171.03
+      },
+      "open": null,
+      "headStartDays": 2
+    }
+  ]
+}

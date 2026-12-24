@@ -1,0 +1,1770 @@
+Model,Organization,Publication date,Organization categorization,Parameters
+Muse Glimmer 1.5,Meta AI,2026-12-18,Industry,30000000000.0
+Muse Glimmer 1.5 INT4,Meta AI,2026-12-18,Industry,30000000000.0
+Qwen4-35B-A3B,Alibaba,2026-12-04,Industry,35000000000.0
+Inkling 2 Mini,Thinking Machines,2026-11-20,Industry,26400000000.0
+Bonsai 2 9B,PrismML,2026-10-15,Industry,9410000000.0
+Nemotron 3.5 Bolt E4B,Nvidia,2026-09-23,Industry,8000000000.0
+FLUX 3 Action,Black Forest Labs,2026-09-22,Industry,7000000000.0
+Qwen-Image-2.1,Alibaba,2026-09-20,Industry,7000000000.0
+Qwen 3.8 27B,Alibaba,2026-08-14,Industry,27000000000.0
+Nemotron 3.5 Lightning,Nvidia,2026-08-11,Industry,30000000000.0
+Muse Glimmer,Meta AI,2026-08-10,Industry,30000000000.0
+Gemma 4 E4B,Google DeepMind,2026-07-02,Industry,8000000000.0
+Gemma 4 E2B,Google DeepMind,2026-07-02,Industry,1946000000.0
+DiffusionGemma 26B-A4B,DeepMind,2026-06-10,Industry,25200000000.0
+North Mini Code,Cohere,2026-06-09,Industry,30000000000.0
+Gemma 4 31B IT QAT,Google DeepMind,2026-06-05,Industry,31000000000.0
+Gemma 4 12B,Google DeepMind,2026-06-03,Industry,11950000000.0
+Granite 4.1 30B,IBM,2026-04-29,Industry,30000000000.0
+Granite 4.1 8B,IBM,2026-04-29,Industry,8000000000.0
+Qwen3.6 27B,Alibaba,2026-04-22,Industry,27000000000.0
+Qwen 3.6-27B,,2026-04-21,,27000000000.0
+π0.7 (pi-0.7),Physical Intelligence,2026-04-16,Industry,5260000000.0
+Qwen 3.6 35B-A3B,Alibaba,2026-04-14,Industry,35000000000.0
+EXAONE 4.5,LG AI Research,2026-04-09,Industry,33200000000.0
+MolmoAct 2,"Allen Institute for AI,University of Washington,National University of Singapore,University of Pennsylvania,Johns Hopkins University,Amazon,Cortex AI",2026-04-05,"Research collective,Academia,Academia,Academia,Academia,Industry,Industry",5485309424.0
+Gemma 4 31B IT,Google DeepMind,2026-04-02,Industry,31000000000.0
+Gemma 4 26B A4B,Google DeepMind,2026-04-02,Industry,25200000000.0
+Qwen 3.5 Flash (hosted 35B-A3B),Alibaba,2026-02-25,Industry,35000000000.0
+Qwen3.5-27B,Alibaba,2026-02-24,Industry,27000000000.0
+Qwen3.5-9B,Alibaba,2026-02-24,Industry,9000000000.0
+Qwen3.5-4B,Alibaba,2026-02-24,Industry,4000000000.0
+Qwen3.5-2B,Alibaba,2026-02-24,Industry,2000000000.0
+Qwen3.5-0.8B,Alibaba,2026-02-24,Industry,800000000.0
+Qwen3.5-35B-A3B,Alibaba,2026-02-24,Industry,35000000000.0
+DreamZero,Nvidia,2026-02-17,Industry,14000000000.0
+GLM 4.7 Flash,Z.ai (Zhipu AI),2026-01-19,Industry,30000000000.0
+HyperCLOVA X SEED 32B Think,NAVER,2025-12-29,Industry,32000000000.0
+Nemotron 3-Nano-30B-A3B,Nvidia,2025-12-15,Industry,31600000000.0
+Nemotron-Cascade 14B,Nvidia,2025-12-15,Industry,14800000000.0
+Nomos 1,Nous Research,2025-12-11,Industry,30000000000.0
+Devstral 2 (24B),Mistral AI,2025-12-09,Industry,24000000000.0
+Devstral Small 2,Mistral AI,2025-12-09,Industry,24000000000.0
+Ministral 3 14B,Mistral AI,2025-12-02,Industry,14000000000.0
+Ministral 3 8B,Mistral AI,2025-12-02,Industry,8000000000.0
+Ministral 3 3B,Mistral AI,2025-12-02,Industry,3000000000.0
+FLUX.2,Black Forest Labs,2025-11-25,Industry,32000000000.0
+Olmo 3,Allen Institute for AI,2025-11-20,Research collective,32000000000.0
+SAM 3,,2025-11-20,,848000000.0
+Olmo 3 32B Instruct,"Allen Institute for AI,University of Washington,Carnegie Mellon University (CMU),Stanford University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal,Princeton University,Massachusetts Institute of Technology (MIT),University of Maryland",2025-11-20,"Research collective,Academia,Academia,Academia,Academia,Academia,Academia,Academia,Academia",32000000000.0
+Olmo 3 7B Think,"Allen Institute for AI,University of Washington,Carnegie Mellon University (CMU),Stanford University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal,Princeton University,Massachusetts Institute of Technology (MIT),University of Maryland",2025-11-20,"Research collective,Academia,Academia,Academia,Academia,Academia,Academia,Academia,Academia",7000000000.0
+Olmo 3.1 32B Think,"Allen Institute for AI,University of Washington,Carnegie Mellon University (CMU),Stanford University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal,Princeton University,Massachusetts Institute of Technology (MIT),University of Maryland",2025-11-20,"Research collective,Academia,Academia,Academia,Academia,Academia,Academia,Academia,Academia",32000000000.0
+π0.6 (pi-0.6),Physical Intelligence,2025-11-17,Industry,5260000000.0
+Kaiju Medium,Character.ai,2025-11-07,Industry,34000000000.0
+Kaiju Small,Character.ai,2025-11-07,Industry,13000000000.0
+Gen-0,Generalist,2025-11-04,Industry,10000000000.0
+Emu3.5,Beijing Academy of Artificial Intelligence / BAAI,2025-10-30,Academia,34100000000.0
+Tongyi DeepResearch,Alibaba,2025-10-28,Industry,30500000000.0
+LoongRL 7B,"Microsoft Research Asia,Shanghai Jiao Tong University,Carnegie Mellon University (CMU)",2025-10-27,"Industry,Academia,Academia",7000000000.0
+LoongRL 14B,"Microsoft Research Asia,Shanghai Jiao Tong University,Carnegie Mellon University (CMU)",2025-10-27,"Industry,Academia,Academia",14000000000.0
+Lapa LLM,"Ukrainian Catholic University,Igor Sikorsky Kyiv Polytechnic Institute,AGH University of Krakow,Lviv Polytechnic",2025-10-25,Academia,12000000000.0
+Ring-mini-linear-2.0,Ant Group,2025-10-23,Industry,16400000000.0
+Deepseek OCR,DeepSeek,2025-10-21,Industry,3000000000.0
+BAPO 32B,"Fudan University,Shanghai Qiji Zhifeng",2025-10-21,"Academia,Industry",32000000000.0
+Qwen3-VL-32B,Alibaba,2025-10-21,Industry,32000000000.0
+Odyssey 12B,Anthrogen,2025-10-18,Industry,12000000000.0
+Odyssey 1.2B,Anthrogen,2025-10-18,Industry,1200000000.0
+Qwen3-VL-8B,Alibaba,2025-10-15,Industry,8767123696.0
+Qwen3-VL-4B,Alibaba,2025-10-15,Industry,4437815808.0
+C2S-Scale,"Google Research,Yale University,Google DeepMind,Brown University,University of Southern California",2025-10-11,"Industry,Academia,Industry,Academia,Academia",27000000000.0
+Tiny Recursive Model (TRM-Att),Samsung SAIT AI Lab,2025-10-06,Industry,7000000.0
+Qwen3-VL-30B-A3B,Alibaba,2025-10-04,Industry,31017000000.0
+Granite-4.0-H-Tiny,IBM,2025-10-02,Industry,7000000000.0
+Granite-4.0-H-Micro,IBM,2025-10-02,Industry,3000000000.0
+Granite-4.0-H-Small,IBM,2025-10-02,Industry,32000000000.0
+Kandinsky 5.0 Video Lite,Sber,2025-09-30,"Industry,Government",2000000000.0
+Cosmos-Transfer2.5-2B,Nvidia,2025-09-29,Industry,2000000000.0
+Cosmos-Predict2.5-14B,Nvidia,2025-09-29,Industry,14000000000.0
+Cosmos-Predict2.5 2B,Nvidia,2025-09-29,Industry,2000000000.0
+MinerU2.5,"Shanghai AI Lab,Peking University,Shanghai Jiao Tong University",2025-09-29,"Academia,Academia,Academia",1200000000.0
+GigaEmbeddings,"Sber,Moscow Institute of Physics and Technology",2025-09-25,"Industry,Government,Academia",3000000000.0
+SimpleFold,Apple,2025-09-23,Industry,3000000000.0
+Qwen3-Omni-Flash,Alibaba,2025-09-22,Industry,35300000000.0
+Qwen3-Omni-30B-A3B,Alibaba,2025-09-22,Industry,35300000000.0
+Magistral Small 1.2,Mistral AI,2025-09-18,Industry,24000000000.0
+Mamba-3 880M,"Carnegie Mellon University (CMU),Princeton University,Cartesia,Together",2025-09-18,"Academia,Academia,Industry,Industry",893000000.0
+Mamba-3 1.5B,"Carnegie Mellon University (CMU),Princeton University,Cartesia,Together",2025-09-18,"Academia,Academia,Industry,Industry",1490000000.0
+Mamba-3 440M,"Carnegie Mellon University (CMU),Princeton University,Cartesia,Together",2025-09-18,"Academia,Academia,Industry,Industry",443000000.0
+Mamba-3 180M,"Carnegie Mellon University (CMU),Princeton University,Cartesia,Together",2025-09-18,"Academia,Academia,Industry,Industry",187000000.0
+Granite-Docling,IBM,2025-09-17,Industry,258000000.0
+AgentFounder-30B,Alibaba,2025-09-16,Industry,30000000000.0
+Ling-mini-base-2.0-20T,Ant Group,2025-09-10,Industry,16000000000.0
+K2 Think,"Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),G42",2025-09-09,"Academia,Industry",32000000000.0
+EmbeddingGemma,Google DeepMind,2025-09-05,Industry,308000000.0
+Apertus 8B,"ETH Zurich,Ecole Polytechnique F´ed´erale de Lausanne (EPFL),Swiss National Supercomputing Centre (CSCS),Swisscom",2025-09-02,"Academia,Academia,Academia,Industry",8000000000.0
+Wan 2.2 14B S2V,Alibaba,2025-08-26,Industry,27000000000.0
+Teuken 7B,"OpenGPT-X,Fraunhofer Institute for Algorithms and Scientific Computing,Forschungszentrum Julich,Technische Universität Dresden",2025-08-21,"Government,Academia,Government,Academia",7000000000.0
+Surya,"NASA,University of Alabama,IBM Research",2025-08-20,"Government,Academia,Industry",366000000.0
+Gemma-SEA-LION-v4-27B-IT,AI Singapore,2025-08-20,Government,27000000000.0
+FlowER,Massachusetts Institute of Technology (MIT),2025-08-20,Academia,7000000000.0
+MolmoAct-7B-D,"Allen Institute for AI,University of Washington",2025-08-19,"Research collective,Academia",7000000000.0
+NVIDIA-Nemotron-Nano-9B-v2,Nvidia,2025-08-18,Industry,9000000000.0
+NVIDIA-Nemotron-Nano-12B-v2,Nvidia,2025-08-18,Industry,12000000000.0
+Qwen Image Edit,Alibaba,2025-08-18,Industry,27000000000.0
+Ovis2.5 9B,Alibaba,2025-08-15,Industry,9000000000.0
+Ovis2.5 2B,Alibaba,2025-08-15,Industry,2000000000.0
+GLM-4.1V-Thinking,"Z.ai (Zhipu AI),Tsinghua University",2025-08-15,"Industry,Academia",9000000000.0
+Canary 1B v2,Nvidia,2025-08-14,Industry,1000000000.0
+Parakeet-tdt-0.6b-v3,Nvidia,2025-08-14,Industry,600000000.0
+Gemma 3 270M,Google DeepMind,2025-08-14,Industry,270000000.0
+DINOv3,Meta AI,2025-08-13,Industry,7000000000.0
+gpt-oss-20b,OpenAI,2025-08-05,Industry,20910000000.0
+Qwen Image,Alibaba,2025-08-04,Industry,27000000000.0
+Hierarchical Reasoning Model (HPM),Sapient Intelligence,2025-08-04,,27000000.0
+rStar-Math (Qwen2.5-Math-7B base),"Microsoft Research Asia,Peking University,Tsinghua University",2025-08-01,"Industry,Academia,Academia",7000000000.0
+rStar-Math (Qwen2-Math-7B base),"Microsoft Research Asia,Peking University,Tsinghua University",2025-08-01,"Industry,Academia,Academia",7000000000.0
+MindLink-32B,Kunlun Inc.,2025-08-01,Industry,32000000000.0
+Tri-21B,Trillion Labs,2025-08-01,Industry,20730000000.0
+AlphaEarth Foundations (AEF),"Google DeepMind,Google",2025-07-30,"Industry,Industry",480000000.0
+Qwen3-30B-A3B (Jul 2025),Alibaba,2025-07-29,Industry,30000000000.0
+Wan 2.2 14B T2V,Alibaba,2025-07-28,Industry,14000000000.0
+Wan 2.2 14B I2V,Alibaba,2025-07-28,Industry,14000000000.0
+Agentar-Fin-R1 32B,Ant Group,2025-07-27,Industry,32000000000.0
+Agentar-Fin-R1 8B,Ant Group,2025-07-27,Industry,8000000000.0
+Magistral Small 1.1,Mistral AI,2025-07-24,Industry,24000000000.0
+Magistral Small 1.1,Mistral AI,2025-07-24,Industry,24000000000.0
+GR-3,ByteDance,2025-07-21,Industry,4000000000.0
+T-Pro 2.0,T-Bank,2025-07-18,Industry,32000000000.0
+OpenReasoning-Nemotron-32B,Nvidia,2025-07-16,Industry,32000000000.0
+EXAONE 4.0 (32B),LG AI Research,2025-07-15,Industry,32000000000.0
+EXAONE 4.0 (1.2B),LG AI Research,2025-07-15,Industry,1200000000.0
+Voxtral Small,Mistral AI,2025-07-15,Industry,24300000000.0
+Voxtral Mini,Mistral AI,2025-07-15,Industry,4700000000.0
+EXAONE Path 2.0,LG AI Research,2025-07-09,Industry,175000000.0
+MedSigLIP,Google,2025-07-09,Industry,800000000.0
+Finix-P1-32B,Ant Group,2025-07-01,Industry,32000000000.0
+ERNIE-4.5-VL-28B-A3B,Baidu,2025-06-29,Industry,28000000000.0
+ERNIE-4.5-21B-A3B,Baidu,2025-06-29,Industry,21000000000.0
+ERNIE-4.5-0.3B,Baidu,2025-06-29,Industry,360000000.0
+FLUX.1 Kontext [dev],Black Forest Labs,2025-06-26,Industry,12000000000.0
+AlphaGenome,Google DeepMind,2025-06-25,Industry,450000000.0
+Kimi-VL,Moonshot,2025-06-23,Industry,16000000000.0
+Mistral Small 3.2,Mistral AI,2025-06-15,Industry,24000000000.0
+FGN,Google DeepMind,2025-06-12,Industry,720000000.0
+CollabLLM,"Stanford University,Microsoft,Georgia Institute of Technology",2025-06-12,"Academia,Industry,Academia",8000000000.0
+V-JEPA 2,Facebook AI Research,2025-06-11,Industry,1000000000.0
+Cosmos-Predict2-14B-Text2Image,Nvidia,2025-06-11,Industry,14000000000.0
+Cosmos-Predict2-2B-Video2World,Nvidia,2025-06-11,Industry,2000000000.0
+Cosmos-Predict2-14B-Video2World,Nvidia,2025-06-11,Industry,14000000000.0
+Cosmos-Predict2-2B-Text2Image,Nvidia,2025-06-11,Industry,2000000000.0
+Skywork-R1V3,Kunlun Inc.,2025-06-10,Industry,38000000000.0
+Magistral Small 1.0,Mistral AI,2025-06-10,Industry,24000000000.0
+MiniCPM-4-8B,OpenBMB (Open Lab for Big Model Base),2025-06-09,,8000000000.0
+MiMo-7B-Base,Xiaomi Corp,2025-06-05,Industry,7000000000.0
+Qwen3 Embedding,Alibaba,2025-06-05,Industry,8000000000.0
+Qwen3 Reranker,Alibaba,2025-06-05,Industry,8000000000.0
+ether0,FutureHouse,2025-06-05,,24000000000.0
+MiMo-VL-7B-SFT,Xiaomi Corp,2025-06-04,Industry,7000000000.0
+MiMo‑VL‑7B‑RL,Xiaomi Corp,2025-06-04,Industry,7000000000.0
+Seed-Coder,ByteDance,2025-06-04,Industry,8200000000.0
+OpenAudio-S1,Fish Audio,2025-06-03,Industry,4000000000.0
+OpenAudio-S1-mini,Fish Audio,2025-06-03,Industry,500000000.0
+Skywork-OR1-32B,Kunlun Inc.,2025-05-29,Industry,32000000000.0
+OpenOmni,"Chinese Academy of Sciences,Shenzhen Institute of Advanced Technology,University of Chinese Academy of Sciences,National University of Singapore,University of Science and Technology of China (USTC)",2025-05-24,"Academia,Academia,Academia,Academia",7000000000.0
+DataRater test model (1B),Google DeepMind,2025-05-23,Industry,1000000000.0
+Reason-ModernColBERT,LightOn,2025-05-22,Industry,150000000.0
+Falcon-Arabic,Technology Innovation Institute,2025-05-21,Government,7000000000.0
+Falcon-H1,Technology Innovation Institute,2025-05-21,Government,34000000000.0
+Devstral Small,"Mistral AI,All Hands AI",2025-05-21,"Industry,Industry",24000000000.0
+MedGemma 27B,Google,2025-05-20,Industry,27000000000.0
+Gemma 3n,Google,2025-05-20,Industry,7850000000.0
+Marin 8B,Marin,2025-05-19,Research collective,8000000000.0
+Cosmos-Reason1 7B,Nvidia,2025-05-19,Industry,7000000000.0
+NVIDIA Isaac GR00T N1.5 3B,Nvidia,2025-05-18,Industry,3000000000.0
+SANA 1.5 4.8B,"Nvidia,Massachusetts Institute of Technology (MIT),Tsinghua University,Playground,Peking University,The University of Hong Kong",2025-05-17,"Industry,Academia,Academia,Industry,Academia,Academia",4800000000.0
+Repress,DeepGenomics,2025-05-16,Industry,133000000.0
+II-Medical-8B,Intelligent Internet,2025-05-15,Industry,8000000000.0
+NTele-R1-32B-V1,ZTE,2025-05-12,Industry,32800000000.0
+Earth-2 (cBottle-SR),Nvidia,2025-05-10,Industry,330000000.0
+Tianxi-32B,Lenovo,2025-05-09,Industry,32000000000.0
+Apriel Nemotron 15B,"Nvidia,ServiceNow",2025-05-06,"Industry,Industry",15000000000.0
+Kevin-32B,"Cognition,Stanford University",2025-05-06,"Industry,Academia",32000000000.0
+Typhoon 2.1 Gemma 4B,Typhoon / SCB 10X,2025-05-05,Industry,4000000000.0
+Typhoon 2.1 Gemma 12B,Typhoon / SCB 10X,2025-05-05,Industry,12000000000.0
+LTX-Video-0.9.7 13B,Lightricks,2025-05-05,Industry,13000000000.0
+Phi-4-Reasoning,Microsoft,2025-04-30,Industry,14000000000.0
+Phi-4-Reasoning-plus,Microsoft,2025-04-30,Industry,14000000000.0
+DeepSeek-Prover-V2-7B,DeepSeek,2025-04-30,Industry,7000000000.0
+GTE-ModernColBERT-v1,LightOn,2025-04-30,Industry,149000000.0
+Qwen3-30B-A3B,Alibaba,2025-04-29,Industry,30000000000.0
+Qwen3-32B,Alibaba,2025-04-29,Industry,32800000000.0
+Qwen3-14B,Alibaba,2025-04-29,Industry,14800000000.0
+Qwen3-8B,Alibaba,2025-04-29,Industry,8200000000.0
+Qwen3-4B,Alibaba,2025-04-29,Industry,4000000000.0
+Qwen3-1.7B,Alibaba,2025-04-29,Industry,1700000000.0
+Qwen3-0.6B,Alibaba,2025-04-29,Industry,600000000.0
+Foundation-sec-8b,Cisco,2025-04-28,Industry,8000000000.0
+Pleias-RAG-350m,PleIAs,2025-04-25,Industry,350000000.0
+Pleias-RAG-1B,PleIAs,2025-04-25,Industry,1200000000.0
+HiDream-I1,HiDream,2025-04-25,Industry,18000000000.0
+MamayLM,"INSAIT,ETH Zurich",2025-04-23,"Academia,Academia",9000000000.0
+π0.5 (pi-0.5),Physical Intelligence,2025-04-22,Industry,3300000000.0
+Eagle 2.5,"Nvidia,Nanjing University,Hong Kong Polytechnic University,Rutgers University",2025-04-21,"Industry,Academia,Academia,Academia",8000000000.0
+SkyReels-V2,Kunlun Inc.,2025-04-21,Industry,14000000000.0
+Trillion-7B,Trillion Labs,2025-04-21,Industry,7000000000.0
+Gemma 3 QAT 4B,Google DeepMind,2025-04-18,Industry,4000000000.0
+Gemma 3 QAT 1B,Google DeepMind,2025-04-18,Industry,1000000000.0
+Gemma 3 QAT 12B,Google DeepMind,2025-04-18,Industry,12000000000.0
+Gemma 3 QAT 27B,Google DeepMind,2025-04-18,Industry,27000000000.0
+Demist-2,Darktrace,2025-04-17,Industry,95000000.0
+Nemotron-H 8B,Nvidia,2025-04-14,Industry,8000000000.0
+DolphinGemma,"Google DeepMind,Georgia Institute of Technology,Wild Dolphin Project",2025-04-14,"Industry,Academia,Research collective",400000000.0
+GLM-Z1-Rumination-32B-0414,Tsinghua University,2025-04-14,Academia,32000000000.0
+GLM-4-9B-0414,Tsinghua University,2025-04-14,Academia,9000000000.0
+360Zhinao3-7B-O1.5,360 Security Technology,2025-04-14,Industry,7000000000.0
+GLM-4-32B-0414,"Z.ai (Zhipu AI),Tsinghua University",2025-04-14,"Industry,Academia",32000000000.0
+Seaweed-7B,ByteDance,2025-04-11,Industry,7000000000.0
+TxGemma 27B,"Google DeepMind,Google Research",2025-04-08,"Industry,Industry",27000000000.0
+TxGemma 9B,"Google DeepMind,Google Research",2025-04-08,"Industry,Industry",9000000000.0
+TxGemma 2B,"Google DeepMind,Google Research",2025-04-08,"Industry,Industry",2600000000.0
+T5Gemma (Gemma 9B-9B),Google DeepMind,2025-04-08,Industry,16700000000.0
+FoundationStereo,Nvidia,2025-04-04,Industry,335300000.0
+SkyReels-A2,Kunlun Inc.,2025-04-03,Industry,14000000000.0
+OpenThaiGPT R1 32b / OTG-R1 (32B),"Mahidol University,AI Entrepreneurs Association of Thailand",2025-04-02,Academia,32000000000.0
+DeepHermes 3 - Mistral 24B,Nous Research,2025-03-29,Industry,24000000000.0
+Lumina-Image-2.0,"Shanghai AI Lab,University of Sydney,Chinese University of Hong Kong (CUHK),Shanghai Jiao Tong University,Krea AI",2025-03-27,"Academia,Academia,Academia,Academia,Industry",2600000000.0
+GAIA-2,Wayve,2025-03-26,Industry,8685000000.0
+Qwen2.5-Omni 7B,Alibaba,2025-03-26,Industry,7000000000.0
+Qwen2.5-Omni 3B,Alibaba,2025-03-26,Industry,3000000000.0
+Diffusion Renderer,"Nvidia,University of Toronto,Vector Institute,University of Illinois Urbana-Champaign (UIUC)",2025-03-22,"Industry,Academia,Academia,Academia",1100000000.0
+Llama Nemotron Nano 8B,Nvidia,2025-03-18,Industry,8000000000.0
+GR00T N1 2B,Nvidia,2025-03-18,Industry,2190000000.0
+Cosmos-Transfer1-7B,Nvidia,2025-03-18,Industry,7000000000.0
+Mistral Small 3.1,Mistral AI,2025-03-17,Industry,24000000000.0
+EXAONE Deep 32B,LG AI Research,2025-03-16,Industry,32000000000.0
+EXAONE Deep 7.8B,LG AI Research,2025-03-16,Industry,7800000000.0
+EXAONE Deep 2.4B,LG AI Research,2025-03-16,Industry,2400000000.0
+EXAONE 3.5-R 2.4B,LG AI Research,2025-03-14,Industry,2400000000.0
+EXAONE 3.5-R 32B,LG AI Research,2025-03-14,Industry,32000000000.0
+EXAONE 3.5-R 7.8B,LG AI Research,2025-03-14,Industry,7800000000.0
+Meissonic,"National University of Singapore,Skywork AI,Hong Kong University of Science and Technology (HKUST),University of California (UC) Berkeley,Zhejiang University (ZJU)",2025-03-13,"Academia,Industry,Academia,Academia,Academia",1000000000.0
+OLMo 2 32B,Allen Institute for AI,2025-03-13,Research collective,32000000000.0
+Gemma 3 27B,Google DeepMind,2025-03-12,Industry,27000000000.0
+Gemma 3 12B,Google DeepMind,2025-03-12,Industry,12000000000.0
+Gemma 3 4B,Google DeepMind,2025-03-12,Industry,4000000000.0
+Gemma 3 1B,Google DeepMind,2025-03-12,Industry,1000000000.0
+YuE,"Hong Kong University of Science and Technology (HKUST),Multimodal Art Projection (MAP)",2025-03-11,"Academia,Research collective",7000000000.0
+Reka Flash 3,Reka AI,2025-03-10,Industry,21000000000.0
+"Ling-lite-1.5 (""Bailing"")",Ant Group,2025-03-10,Industry,16800000000.0
+QwQ-32B,Alibaba,2025-03-06,Industry,32500000000.0
+LTX-Video-0.9.5 2B,Lightricks,2025-03-05,Industry,1900000000.0
+Phi-4 Mini,Microsoft,2025-03-03,Industry,3800000000.0
+Phi-4-Multimodal,Microsoft,2025-03-03,Industry,5600000000.0
+Aya Vision 32B,Cohere,2025-03-03,Industry,33100000000.0
+Granite 3.2 8B,IBM,2025-02-26,Industry,8000000000.0
+Granite 3.2 2B,IBM,2025-02-26,Industry,2530000000.0
+Euler (Euler大模型),,2025-02-26,,2500000000.0
+Wan 2.1 14B I2V,Alibaba,2025-02-25,Industry,14000000000.0
+Tianxi-7B,Lenovo,2025-02-25,Industry,7000000000.0
+BFS-Prover,ByteDance,2025-02-25,Industry,7000000000.0
+YandexGPT 5 Lite,Yandex,2025-02-25,Industry,8000000000.0
+Step-Video-T2V,StepFun,2025-02-24,Industry,30000000000.0
+Helix,Figure AI,2025-02-20,Industry,7080000000.0
+SigLIP 2,Google DeepMind,2025-02-20,Industry,1140000000.0
+Evo 2 7B,"Arc Institute,Stanford University,Nvidia,Liquid,University of California (UC) Berkeley,Goodfire,Columbia University,University of California San Francisco",2025-02-19,"Academia,Industry,Industry,Academia,Academia,Academia",7000000000.0
+PaliGemma 2 3B Mix 224,Google,2025-02-19,Industry,2920000000.0
+PaliGemma 2 3B Mix 448,Google,2025-02-19,Industry,2920000000.0
+Qwen2.5-VL-7B,Alibaba,2025-02-19,Industry,7000000000.0
+Qwen2.5-VL-3B,Alibaba,2025-02-19,Industry,3000000000.0
+Brain2Qwerty,"Meta AI,Universite de Technologie de Compiègne – CNRS,Basque Center on Cognition",2025-02-18,"Industry,Academia,Academia",400000000.0
+Mistral Saba,Mistral AI,2025-02-17,Industry,24000000000.0
+BRIA 3.1,BRIA AI,2025-02-15,Industry,4000000000.0
+LLaDA,"Renmin University of China,Ant Group",2025-02-14,"Academia,Industry",8000000000.0
+Deephermes 3 Llama 3 8B Preview,Nous Research,2025-02-14,Industry,8000000000.0
+Granite Vision 3.2 2B,IBM,2025-02-14,Industry,2980000000.0
+Step-Audio-TTS-3B,StepFun,2025-02-14,Industry,3000000000.0
+OREAL 32B,"Shanghai AI Lab,Shanghai Jiao Tong University,Chinese University of Hong Kong (CUHK),InnoHK",2025-02-10,"Academia,Academia,Academia,Government",32000000000.0
+OREAL 7B,"Shanghai AI Lab,Shanghai Jiao Tong University,Chinese University of Hong Kong (CUHK),InnoHK",2025-02-10,"Academia,Academia,Academia,Government",7000000000.0
+Zonos-v0.1,Zyphra,2025-02-10,Industry,1600000000.0
+HAMSTER VLM,"Nvidia,University of Washington,University of Southern California",2025-02-08,"Industry,Academia,Academia",13493916736.0
+Goku-8B,"The University of Hong Kong,ByteDance",2025-02-07,"Academia,Industry",8000000000.0
+Prithvi-EO-2.0 600M,"IBM Research,NASA,University of Alabama,University of Iceland,Forschungszentrum Julich,Virginia Tech (Virginia Polytechnic Institute and State University),Arizona State University,Oregon State University,Boston University,University of California (UC) Berkeley,Julich Supercomputing Center",2025-02-03,"Industry,Government,Academia,Academia,Government,Academia,Academia,Academia,Academia,Academia,Government",600000000.0
+Prithvi-EO-2.0 300M,"IBM Research,NASA,University of Alabama,University of Iceland,Forschungszentrum Julich,Virginia Tech (Virginia Polytechnic Institute and State University),Arizona State University,Oregon State University,Boston University,University of California (UC) Berkeley,Julich Supercomputing Center",2025-02-03,"Industry,Government,Academia,Academia,Government,Academia,Academia,Academia,Academia,Academia,Government",300000000.0
+s1-32B,"Stanford University,University of Washington,Allen Institute for AI,Contextual AI",2025-01-31,"Academia,Academia,Research collective,Industry",32000000000.0
+s1.1,"Stanford University,University of Washington,Allen Institute for AI,Contextual AI",2025-01-31,"Academia,Academia,Research collective,Industry",32000000000.0
+Mistral Small 3,Mistral AI,2025-01-30,Industry,24000000000.0
+Janus-Pro-7B,DeepSeek,2025-01-27,Industry,7000000000.0
+Janus-Pro-1B,DeepSeek,2025-01-27,Industry,1000000000.0
+Kokoro v1.0,hexgrad,2025-01-27,,82000000.0
+Baichuan-Omni-1.5,Baichuan,2025-01-26,Industry,11000000000.0
+DeepSeek-R1-Distill-Qwen-14B,DeepSeek,2025-01-22,Industry,14800000000.0
+DeepSeek-R1-Distill-Qwen-1.5B,DeepSeek,2025-01-22,Industry,1780000000.0
+DeepSeek-R1-Distill-Llama-8B,DeepSeek,2025-01-22,Industry,8000000000.0
+DeepSeek-R1-Distill-Qwen-32B,DeepSeek,2025-01-22,Industry,32000000000.0
+DeepSeek-R1-Distill-Qwen-7B,DeepSeek,2025-01-22,Industry,7000000000.0
+gte-modernbert,Alibaba,2025-01-22,Industry,149000000.0
+Eagle 2,"Nvidia,Nanjing University,Tsinghua University,Hong Kong Polytechnic University,Johns Hopkins University,New York University (NYU)",2025-01-20,"Industry,Academia,Academia,Academia,Academia,Academia",8930000000.0
+INTELLECT-MATH,Prime Intellect,2025-01-17,Industry,7000000000.0
+MatterGen,Microsoft Research AI for Science,2025-01-16,Industry,46800000.0
+Unichat-32B-c1,China Unicom,2025-01-15,Industry,32000000000.0
+InternLM3,Shanghai AI Lab,2025-01-15,Academia,8000000000.0
+s1,"Stanford University,University of Washington,Allen Institute for AI,Contextual AI",2025-01-14,"Academia,Academia,Research collective,Industry",32000000000.0
+OpenBioLLM-Llama3-8B,Saama,2025-01-14,,8000000000.0
+"Cosmos-1.0-
+Diffusion-14B Video2World",Nvidia,2025-01-07,Industry,14000000000.0
+Cosmos-Predict1-7b-Video2World,Nvidia,2025-01-07,Industry,7000000000.0
+Cosmos-Predict1-14b-Video2World,Nvidia,2025-01-07,Industry,14000000000.0
+Eurus-2-7B-PRIME,"Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",2025-01-02,"Academia,Academia,Academia,Academia,Academia",7000000000.0
+OLMo 2 Furious 7B,"Allen Institute for AI,University of Washington,New York University (NYU)",2024-12-31,"Research collective,Academia,Academia",7000000000.0
+OLMo 2 Furious 13B,"Allen Institute for AI,University of Washington,New York University (NYU)",2024-12-31,"Research collective,Academia,Academia",13000000000.0
+STORM-B/8,"University of Southern California,Georgia Institute of Technology,Stanford University,Nvidia",2024-12-31,"Academia,Academia,Academia,Industry",100598707.0
+LTX-Video-0.9.1 2B,Lightricks,2024-12-30,Industry,1900000000.0
+HiDream Foundation Model 1.0,HiDream,2024-12-28,Industry,10000000000.0
+Zhixiang 3.0 (智象),HiDream,2024-12-28,Industry,13000000000.0
+Kokoro v0.19,hexgrad,2024-12-25,,82000000.0
+OCTAVE 8B,Hume,2024-12-23,Industry,8000000000.0
+OCTAVE 3B,Hume,2024-12-23,Industry,3000000000.0
+RMBG v2.0,BRIA AI,2024-12-23,Industry,221000000.0
+SEA-LION V3 Gemma2 9B,AI Singapore,2024-12-19,Government,9000000000.0
+SEA-LION V3 Llama3.1 8B,AI Singapore,2024-12-19,Government,8000000000.0
+Llama 3.1 Typhoon 2 8B,Typhoon / SCB 10X,2024-12-19,Industry,8000000000.0
+Typhoon 2 7B,Typhoon / SCB 10X,2024-12-19,Industry,7000000000.0
+LLama 3.2 Typhoon 2 3B,Typhoon / SCB 10X,2024-12-19,Industry,3000000000.0
+LLama 3..2 Typhoon 2 1B,Typhoon / SCB 10X,2024-12-19,Industry,1000000000.0
+Typhoon2-Vision,Typhoon / SCB 10X,2024-12-19,Industry,7000000000.0
+Typhoon2-Audio,Typhoon / SCB 10X,2024-12-19,Industry,9688000000.0
+Granite 3.1 2B,IBM,2024-12-18,Industry,2500000000.0
+Granite 3.1 8B,IBM,2024-12-18,Industry,8100000000.0
+Falcon3-7B,Technology Innovation Institute,2024-12-17,Government,7000000000.0
+SEA-LION-v1-7B-IT,AI Singapore,2024-12-16,Government,7500000000.0
+F5-TTS,"Shanghai Jiao Tong University,University of Cambridge,Geely Automobile Research Institute (Ningbo) Company",2024-12-15,"Academia,Academia,Industry",335800000.0
+Apollo 3B,"Meta AI,Stanford University",2024-12-13,"Industry,Academia",3000000000.0
+Apollo 1.5B,"Meta AI,Stanford University",2024-12-13,"Industry,Academia",1500000000.0
+Apollo 7B,"Meta AI,Stanford University",2024-12-13,"Industry,Academia",7000000000.0
+GigaChat Lite (GigaChat-20B-A3B),Sber,2024-12-13,"Industry,Government",20000000000.0
+Phi-4,Microsoft Research,2024-12-12,Industry,14000000000.0
+T-Pro,T-Bank,2024-12-11,Industry,32000000000.0
+T-Lite,T-Bank,2024-12-11,Industry,7000000000.0
+EXAONE 3.5 2.4B,LG AI Research,2024-12-09,Industry,2400000000.0
+EXAONE 3.5 7.8B,LG AI Research,2024-12-09,Industry,7800000000.0
+EXAONE 3.5 32B,LG AI Research,2024-12-09,Industry,32000000000.0
+xTrimoPGLM - 1B,,2024-12-09,,1000000000.0
+InternVL2_5-26B,"Shanghai AI Lab,SenseTime,Tsinghua University,Nanjing University,Fudan University,Chinese University of Hong Kong (CUHK),Shanghai Jiao Tong University",2024-12-06,"Academia,Industry,Academia,Academia,Academia,Academia,Academia",25500000000.0
+InternVL2_5-38B,"Shanghai AI Lab,SenseTime,Tsinghua University,Nanjing University,Fudan University,Chinese University of Hong Kong (CUHK),Shanghai Jiao Tong University",2024-12-06,"Academia,Industry,Academia,Academia,Academia,Academia,Academia",38400000000.0
+NVILA 15B,"Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,University of California San Diego,University of Washington,Tsinghua University",2024-12-05,"Industry,Academia,Academia,Academia,Academia,Academia",15000000000.0
+NVILA 8B,"Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,University of California San Diego,University of Washington,Tsinghua University",2024-12-05,"Industry,Academia,Academia,Academia,Academia,Academia",8000000000.0
+Infinity,ByteDance,2024-12-05,Industry,2000000000.0
+Pleias 1.0 350m,PleIAs,2024-12-05,Industry,350000000.0
+Pleias 1.0 1.2B,PleIAs,2024-12-05,Industry,1200000000.0
+TokenFlow-XL,ByteDance,2024-12-04,Industry,14000000000.0
+Hunyuan Video,Tencent,2024-12-03,Industry,13000000000.0
+RNAformer,University of Freiburg,2024-12-01,Academia,32000000.0
+INTELLECT-1,"Prime Intellect,Hugging Face,Arcee AI",2024-11-29,"Industry,Industry,Industry",10000000000.0
+DeepThought-8B,Ruliad,2024-11-27,Industry,8000000000.0
+Ovis1.6-Gemma2-27B,Alibaba,2024-11-26,Industry,28900000000.0
+Fugatto 1,Nvidia,2024-11-25,Industry,2500000000.0
+ConfRank,"University of Bonn,Institute for Numerical Simulation,Fraunhofer Institute for Algorithms and Scientific Computing",2024-11-24,"Academia,Academia",150000.0
+Hymba,Nvidia,2024-11-22,Industry,1500000000.0
+Tulu 3 8B,"Allen Institute for AI,University of Washington",2024-11-21,"Research collective,Academia",8000000000.0
+360Zhinao2-7B,360 Security Technology,2024-11-18,Industry,7000000000.0
+BiRNA-BERT,"Bangladesh University of Engineering and Technology,University of California Riverside,Carnegie Mellon University (CMU)",2024-11-18,"Academia,Academia,Academia",117000000.0
+LLaVA-CoT,"Peking University,Tsinghua University,Peng Cheng Laboratory,Alibaba DAMO Academy,Lehigh University",2024-11-15,"Academia,Academia,Academia,Industry,Academia",11000000000.0
+Gemma2 9B CPT Sahabat-AI,"Indosat,Tech Mahindra,AI Singapore,GoTo",2024-11-14,"Industry,Industry,Government,Government",9000000000.0
+Qwen2.5-Coder (32B),Alibaba,2024-11-12,Industry,32500000000.0
+NatureLM-audio,Earth Species Project,2024-11-11,Research collective,665000000.0
+TeleChat2-7B,China Telecom,2024-11-08,Industry,7000000000.0
+TeleChat2-3B,China Telecom,2024-11-08,Industry,3000000000.0
+OpenPhenom-S/16,Recursion Pharmaceuticals,2024-11-05,Industry,178045568.0
+Llama-3.1-Minitron-4B,Nvidia,2024-11-04,Industry,4000000000.0
+Minitron 8B,Nvidia,2024-11-04,Industry,8300000000.0
+Minitron 4B,Nvidia,2024-11-04,Industry,4200000000.0
+KwooVa,Harbin Institute of Technology,2024-11-02,Academia,8000000000.0
+KwooLa,Harbin Institute of Technology,2024-11-02,Academia,14000000000.0
+FvFold,Jeonbuk National University,2024-11-01,Academia,9209788.0
+Uni-Med,"Tsinghua University,Beijing University of Posts and Telecommunications",2024-11-01,"Academia,Academia",8800000000.0
+SimPO,"Princeton University,University of Virginia",2024-11-01,"Academia,Academia",9000000000.0
+π0 (pi-zero),Physical Intelligence,2024-10-31,Industry,3300000000.0
+VASA-1,Microsoft Research Asia,2024-10-31,Industry,229000000.0
+aiXcoder-7B Base,Peking University,2024-10-30,Academia,7000000000.0
+Universal-2-TF,AssemblyAI,2024-10-30,Industry,600000000.0
+Stable Diffusion 3.5 Medium,Stability AI,2024-10-29,Industry,2500000000.0
+Pro-PRIME,"Shanghai Jiao Tong University,Shanghai AI Lab,East China University of Science and Technology,Shanghai Tech University,Guangzhou Inernational Bio Island,Chinese Academy of Sciences,Shanghai Academy of Experimental Medicine",2024-10-28,"Academia,Academia,Academia,Academia,Academia",650000000.0
+Aya Expanse 32B,Cohere Labs (formerly Cohere for AI),2024-10-24,Industry,32300000000.0
+Aya Expanse 8B,Cohere Labs (formerly Cohere for AI),2024-10-24,Industry,8000000000.0
+Bielik 7B,"SpeakLeash,Cyfronet AGH",2024-10-24,"Research collective,Academia",7000000000.0
+Mochi 1,Genmo,2024-10-22,Industry,10000000000.0
+Stable Diffusion 3.5 Large,Stability AI,2024-10-22,Industry,8100000000.0
+LongVU,"Meta AI,King Abdullah University of Science and Technology (KAUST),Korea University",2024-10-22,"Industry,Academia,Academia",7000000000.0
+Granite 3.0 8B,IBM,2024-10-21,Industry,8100000000.0
+Granite 3.0 2B,IBM,2024-10-21,Industry,2500000000.0
+Emu3,Beijing Academy of Artificial Intelligence / BAAI,2024-10-21,Academia,8000000000.0
+Allegro,Rhymes AI,2024-10-20,Industry,2975000000.0
+Depth Anything V2 Giant,"Tik Tok,Hong Kong University",2024-10-20,"Industry,Academia",1300000000.0
+Depth Anything V2 Large,"Tik Tok,Hong Kong University",2024-10-20,"Industry,Academia",335300000.0
+TeleChat2-35B,China Telecom,2024-10-18,Industry,35000000000.0
+Janus 1.3B,"DeepSeek,The University of Hong Kong,Peking University",2024-10-17,"Industry,Academia,Academia",1300000000.0
+Ministral 3B,Mistral AI,2024-10-16,Industry,3000000000.0
+Ministral 8B,Mistral AI,2024-10-16,Industry,8019808256.0
+Marco-o1,Alibaba,2024-10-16,Industry,7000000000.0
+SANA 1.6B,"Nvidia,Massachusetts Institute of Technology (MIT),Tsinghua University",2024-10-14,"Industry,Academia,Academia",1648000000.0
+Alibaba-NLP (mGTE),"Alibaba,Hong Kong Polytechnic University",2024-10-14,"Industry,Academia",304000000.0
+Baichuan-Omni,"Baichuan,Westlake University,Zhejiang University (ZJU)",2024-10-11,"Industry,Academia,Academia",7000000000.0
+ProteinChat,"University of California San Diego,BioMap Research,The Scripps Research Institute,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",2024-10-10,"Academia,Industry,Academia",14000000000.0
+RDT-1B,Tsinghua University,2024-10-10,Academia,1200000000.0
+ProCALM (Uniref9B),"Profluent Bio,California Institute of Technology",2024-10-09,"Industry,Academia",764000000.0
+CogVideoX,"Z.ai (Zhipu AI),Tsinghua University",2024-10-08,"Industry,Academia",5000000000.0
+GR-2,ByteDance,2024-10-08,Industry,230000000.0
+Pyramid Flow,"Peking University,Kuaishou Technology,Beijing University of Posts and Telecommunications",2024-10-08,"Academia,Industry,Academia",2000000000.0
+Aria,Rhymes AI,2024-10-08,Industry,24900000000.0
+MLDD3UTRmRRNAS,Ginkgo Bioworks,2024-10-07,Industry,44000000.0
+Movie Gen Video,Meta AI,2024-10-04,Industry,30000000000.0
+Movie Gen Audio,Meta AI,2024-10-04,Industry,13000000000.0
+PlasmidGPT,Harvard University,2024-10-01,Academia,110000000.0
+FragLlama,YDS Pharmatech,2024-09-30,Industry,779000000.0
+ConoDL,"Chongqing University,Ministry of Natural Resources (China)",2024-09-28,"Academia,Government",1200000000.0
+RWKV-5 (Eagle) 7B,"RWKV Foundation,EleutherAI,Ohio State University,University of California Santa Barbara (UCSB),Wroclaw Tech (Wrocław University of Science and Technology),Guangdong Laboratory of Artificial Intelligence and Digital Economy (Pazhou Lab),New York University (NYU),Harvard University,Contextual AI,University of Chinese Academy of Sciences,University of California Santa Cruz,Tsinghua University,University of Edinburgh,University of British Columbia (UBC),Pennsylvania State University",2024-09-26,"Research collective,Research collective,Academia,Academia,Government,Academia,Academia,Industry,Academia,Academia,Academia,Academia,Academia,Academia",7520000000.0
+RWKV-6 (Finch) 3B,"RWKV Foundation,EleutherAI,Ohio State University,University of California Santa Barbara (UCSB),Wroclaw Tech (Wrocław University of Science and Technology),Guangdong Laboratory of Artificial Intelligence and Digital Economy (Pazhou Lab),New York University (NYU),Harvard University,Contextual AI,University of Chinese Academy of Sciences,University of California Santa Cruz,Tsinghua University,University of Edinburgh,University of British Columbia (UBC),Pennsylvania State University",2024-09-26,"Research collective,Research collective,Academia,Academia,Government,Academia,Academia,Industry,Academia,Academia,Academia,Academia,Academia,Academia",3100000000.0
+RNA-DCGen,"Bangladesh University of Engineering and Technology,University of California Riverside",2024-09-25,"Academia,Academia",117000000.0
+SeaMoon,"Sorbonne University,Université Grenoble Alpes,Institut Universitaire de France (IUF)",2024-09-25,"Academia,Academia,Research collective",1000000.0
+dnaGrinder,Hong Kong Polytechnic University,2024-09-24,Academia,63600000.0
+ProtBFN,InstaDeep,2024-09-24,Industry,650000000.0
+Llama 3.2 11B,Meta AI,2024-09-24,Industry,10600000000.0
+Llama 3.2 1B,Meta AI,2024-09-24,Industry,1230000000.0
+Llama 3.2 3B,Meta AI,2024-09-24,Industry,3210000000.0
+DrugTar,Isfahan University of Technology,2024-09-24,Academia,650000000.0
+Thermostable protein design,"Indraprastha Institute of Information Technology
+Delhi",2024-09-24,Academia,738000000.0
+Jaeger,"University Medicine Greifswald,Utrecht University,Friedrich Schiller University Jena",2024-09-24,"Academia,Academia,Academia",943964.0
+MTDP,"Chinese University of Hong Kong (CUHK),City University of Hong Kong",2024-09-24,"Academia,Academia",20000000.0
+PocketGen,"University of Science and Technology of China (USTC),Hefei Comprehensive National Science Center,Harvard University,Broad Institute,Harvard Data Science Initiative",2024-09-23,"Academia,Research collective,Academia,Research collective,Academia",7900000.0
+AMPLIFY,"Chandar Research Lab,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Amgen,Polytechnique Montreal,CIFAR AI Research",2024-09-23,"Academia,Industry,Academia,Research collective",350000000.0
+MoEFold2D,George Washington University,2024-09-22,Academia,960000.0
+Kongtian Lingmou 3.0,,2024-09-22,,10000000000.0
+Prithvi WxC,"IBM Research,University of Alabama,Stanford University,Colorado State University,Oak Ridge National Laboratory,NASA",2024-09-20,"Industry,Academia,Academia,Academia,Government,Government",2300000000.0
+pKALM,Hokkaido University,2024-09-19,Academia,5083905.0
+Qwen2.5 Instruct (7B),Alibaba,2024-09-19,Industry,7610000000.0
+Qwen2.5-3B,Alibaba,2024-09-19,Industry,3090000000.0
+Qwen2.5-7B,Alibaba,2024-09-19,Industry,7610000000.0
+Qwen2.5-1.5B,Alibaba,2024-09-19,Industry,1540000000.0
+Qwen2.5-14B,Alibaba,2024-09-19,Industry,14700000000.0
+Qwen2.5-Math-7B-Base,Alibaba,2024-09-19,Industry,7000000000.0
+Oryx 34B,"Tsinghua University,Tencent,Nanyang Technological University",2024-09-19,"Academia,Industry,Academia",34000000000.0
+Oryx 7B,"Tsinghua University,Tencent,Nanyang Technological University",2024-09-19,"Academia,Industry,Academia",7000000000.0
+Qwen2.5 Instruct (32B),Alibaba,2024-09-19,Industry,32500000000.0
+Qwen2.5-Math-1.5B,Alibaba,2024-09-19,Industry,1500000000.0
+Qwen2-VL-2B,Alibaba,2024-09-18,Industry,2000000000.0
+Qwen2-VL-7B,Alibaba,2024-09-18,Industry,8000000000.0
+Qwen2.5-Coder (7B),Alibaba,2024-09-18,Industry,7610000000.0
+Qwen2.5-Coder (1.5B),Alibaba,2024-09-18,Industry,1540000000.0
+Mistral Small v24.09,Mistral AI,2024-09-17,Industry,22000000000.0
+OmniGen,Beijing Academy of Artificial Intelligence / BAAI,2024-09-17,Academia,3800000000.0
+Pixtral 12B,Mistral AI,2024-09-17,Industry,12400000000.0
+Qwen2.5-32B,Alibaba,2024-09-17,Industry,32500000000.0
+DeepUrfold,University of Virginia,2024-09-16,Academia,110000000.0
+Ovis1.6-Gemma2-9B,Alibaba,2024-09-16,Industry,10200000000.0
+ProtRNA,"Fudan University,Shanghai AI Lab",2024-09-14,"Academia,Academia",650000000.0
+PLTNUM,"Kyoto University,National Institute of Biomedical Innovation,RIKEN",2024-09-14,"Academia,Government",650000000.0
+IDPFold,"Shandong University,BioMap Research,Fuzhou University,Shanghai Jiao Tong University",2024-09-13,"Academia,Industry,Academia,Academia",17800000.0
+Novae,"CentraleSupelec,Gustave Roussy,Université Paris Cité",2024-09-13,Academia,32000000.0
+CodonTransformer,"Vector Institute,University of Toronto,Université Paris Cité",2024-09-13,"Academia,Academia,Academia",89600000.0
+DataGemma,Google,2024-09-12,Industry,27200000000.0
+E2 TTS,Microsoft,2024-09-12,Industry,335000000.0
+Automated design of multi-target ligands by generative deep learning,"Goethe University Frankfurt,Fraunhofer Institute for Translational Medicine and Pharmacology,Ludwig Maximilian University of Munich",2024-09-11,"Academia,Academia",5820515.0
+Solar Pro,Upstage,2024-09-11,Industry,22000000000.0
+Galaxy (星汉Galaxy大模型),Dahan Software / Hanweb,2024-09-11,Industry,32000000000.0
+CPDiffusion,"Shanghai Jiao Tong University,University of New South Wales,University of Cambridge,Shanghai AI Lab",2024-09-10,"Academia,Academia,Academia,Academia",4000000.0
+MolPhenix,"Valence Labs,University of British Columbia (UBC),Vector Institute,University of Toronto,University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2024-09-10,"Industry,Academia,Academia,Academia,Academia,Academia",38700000.0
+EpiScan,"Sun Yat-sen University,Guangzhou National Laboratory",2024-09-09,"Academia,Government",288915.0
+VespaG,"Technical University of Munich,Sorbonne University,Institute for Advanced Study,Université Paris Cité,Institut Universitaire de France (IUF)",2024-09-09,"Academia,Academia,Academia,Academia,Research collective",660000.0
+AbGPT,Carnegie Mellon University (CMU),2024-09-09,Academia,734000000.0
+ALOHA Unleashed,Google DeepMind,2024-09-08,Industry,217000000.0
+ESM-DBP,Hunan University,2024-09-07,Academia,650000000.0
+ProtSSN,"Shanghai Jiao Tong University,East China University of Science and Technology,Shanghai AI Lab",2024-09-06,"Academia,Academia,Academia",1467000000.0
+MiniCPM3.0,Mianbi Intelligence,2024-09-06,Industry,4000000000.0
+µFormer,Microsoft Research AI for Science,2024-09-05,Industry,670000000.0
+OLMoE,"Allen Institute for AI,Contextual AI,University of Washington,Princeton University",2024-09-03,"Research collective,Industry,Academia,Academia",7000000000.0
+NV-Embed-v2,Nvidia,2024-08-30,Industry,7000000000.0
+Shuka-1,Sarvam,2024-08-30,Industry,9560000000.0
+DrugFormer,"University of Florida,University of Texas Health Science Center,H. Lee Moffitt Cancer Center and Research Institute",2024-08-29,"Academia,Academia",21660193.0
+Bielik-11B-v2,"SpeakLeash,Cyfronet AGH",2024-08-28,"Research collective,Academia",11000000000.0
+GLA Transformer 1.3B,"MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT)",2024-08-27,"Academia,Industry,Academia",1300000000.0
+GLA Transformer 340M,"MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT)",2024-08-27,"Academia,Industry,Academia",340000000.0
+Pharia-1-LLM-7B,Aleph Alpha,2024-08-26,Industry,7041544704.0
+DISTRO,Nous Research,2024-08-26,Industry,1200000000.0
+Xinyu,"Zhejiang University (ZJU),Institute for Advanced Algorithms Research,Northeastern University (China),China Telecom,State Key Laboratory of Media Convergence Production Technology and Systems",2024-08-23,"Academia,Academia,Academia,Industry,Academia",13000000000.0
+Kosmos-2.5,Microsoft,2024-08-21,Industry,1300000000.0
+AntiFormer,"University of Florida,Sichuan University,Shihezi University,University of Macau,University of Texas Health Science Center",2024-08-20,"Academia,Academia,Academia,Academia,Academia",24670596.0
+LongVILA-7B,"Nvidia,Massachusetts Institute of Technology (MIT),University of California (UC) Berkeley,UT Austin",2024-08-19,"Industry,Academia,Academia,Academia",7000000000.0
+Hybrid-Phi-Mamba-1.5B,"Carnegie Mellon University (CMU),Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Cartesia",2024-08-19,"Academia,Academia,Industry",1500000000.0
+xGen-MM (BLIP-3),"Salesforce Research,University of Washington",2024-08-16,"Industry,Academia",4000000000.0
+DeepSeek-Prover-V1.5,DeepSeek,2024-08-15,Industry,7000000000.0
+Hermes 3 8B,Nous Research,2024-08-14,Industry,8000000000.0
+Saaras v1,Sarvam,2024-08-13,Industry,1500000000.0
+Falcon Mamba,Technology Innovation Institute,2024-08-12,Government,7000000000.0
+P-LLama3,University of Siena,2024-08-12,Academia,8000000000.0
+P-Mistral,University of Siena,2024-08-12,Academia,7000000000.0
+P-Llama2,University of Siena,2024-08-12,Academia,7000000000.0
+P-gemma,University of Siena,2024-08-12,Academia,7000000000.0
+OuteTTS-0.1-350M,,2024-08-12,,350000000.0
+PepMLM,"Duke University,Cornell University,McMaster University",2024-08-11,"Academia,Academia,Academia",3000000000.0
+Qwen2-Math-1.5B,Alibaba,2024-08-09,Industry,1500000000.0
+Qwen2-Math-7B,Alibaba,2024-08-09,Industry,7000000000.0
+MooER,Moore Threads,2024-08-09,Industry,7200000000.0
+3-ensemble of Self-ensembles on CIFAR-100,Google DeepMind,2024-08-08,Industry,60200000.0
+EXAONE 3.0,LG AI Research,2024-08-07,Industry,7820000000.0
+Table Tennis Agent,Google DeepMind,2024-08-07,Industry,185000.0
+MiniCPM-V 2.6,OpenBMB (Open Lab for Big Model Base),2024-08-06,,8000000000.0
+LLaVA-OV-7B,"ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)",2024-08-06,"Industry,Academia,Academia,Academia",7600000000.0
+H-optimus-0,,2024-08-02,,1100000000.0
+Flux.1 [pro],Black Forest Labs,2024-08-01,Industry,12000000000.0
+Flux.1 [dev],Black Forest Labs,2024-08-01,Industry,12000000000.0
+EPInformer,"The University of Hong Kong,Harvard Medical School",2024-08-01,"Academia,Academia",447149.0
+InternLM2.5,Shanghai AI Lab,2024-08-01,Academia,20000000000.0
+Llama SEA-LION V2 8B,AI Singapore,2024-07-30,Government,8000000000.0
+AFM-on-device,Apple,2024-07-29,Industry,2730000000.0
+RNACG,Tsinghua University,2024-07-29,Academia,4500000.0
+Segment Anything Model 2,Meta AI,2024-07-29,Industry,224400000.0
+Florence-2-B (base),Microsoft,2024-07-29,Industry,232000000.0
+Florence-2-L (large),Microsoft,2024-07-29,Industry,771000000.0
+AlphaProof,Google DeepMind,2024-07-25,Industry,3000000000.0
+Llama 3.1-8B,Meta AI,2024-07-23,Industry,8000000000.0
+CarrotAI (CarrotAI大模型),"Jiangsu Huizhi Intelligent Digital Technology Co., Ltd.",2024-07-23,Industry,7000000000.0
+DCLM 7B,Apple,2024-07-20,Industry,7000000000.0
+Grounding Dino L,"Tsinghua University,International Digital Economy Academy,Hong Kong University of Science and Technology (HKUST),Chinese University of Hong Kong (CUHK),Microsoft Research,South China University of Technology",2024-07-19,"Academia,Academia,Academia,Industry,Academia",341000000.0
+Mistral NeMo,Mistral AI,2024-07-18,Industry,12000000000.0
+Cygnet,Gray Swan,2024-07-16,Industry,8000000000.0
+Codestral Mamba,Mistral AI,2024-07-16,Industry,7285403648.0
+Mathstral,Mistral AI,2024-07-16,Industry,7000000000.0
+LLaVA-NeXT-32B-Qwen,LMMs-Lab,2024-07-16,Research collective,32000000000.0
+SmolLM-1.7B,,2024-07-16,,1710000000.0
+Qwen2-Audio,Alibaba,2024-07-15,Industry,8200000000.0
+OmniGenome,University of Exeter,2024-07-15,Academia,186000000.0
+DeepTX,"Sun Yat-sen University,University of California Irvine,Guangdong Provincial People's Hospital,Guangdong Academy of Medical Sciences",2024-07-12,"Academia,Academia",2176.0
+PaliGemma,Google DeepMind,2024-07-10,Industry,3000000000.0
+OpenDiLoCo 150M,Prime Intellect,2024-07-10,Industry,150000000.0
+OpenDiLoCo 1.1B,Prime Intellect,2024-07-10,Industry,1100000000.0
+MAP-Neo,"University of Waterloo,01.AI,Wuhan University",2024-07-10,"Academia,Industry,Academia",7000000000.0
+Precious3GPT,"Insilico Medicine AI,Harvard Medical School",2024-07-05,"Industry,Academia",89000000.0
+ColPali,"Illuin Technology,Equall.ai,University Paris-Saclay,ETH Zurich",2024-07-05,"Industry,Industry,Academia,Academia",3000000000.0
+InternVL2 26B,Shanghai AI Lab,2024-07-04,Academia,25500000000.0
+DualNetGO,Hong Kong University of Science and Technology (HKUST),2024-07-03,Academia,82000000.0
+Smaug-34B,Abacus AI,2024-07-03,Industry,34000000000.0
+Llama-SEA-LION-v2-8B-IT,AI Singapore,2024-07-01,Government,8000000000.0
+ChatBit,"Beijing Institute of Technology,Academy of Military Science,Minzu University of China",2024-06-28,"Academia,Government,Academia",13000000000.0
+Index-1.9B,"Shanghai Kuanyu Digital Technology Co., Ltd. (Bilibili)",2024-06-27,Industry,1900000000.0
+ESM3-open-small,"EvolutionaryScale,University of California (UC) Berkeley",2024-06-25,"Industry,Academia",1400000000.0
+Gemma 2 9B,Google DeepMind,2024-06-24,Industry,9000000000.0
+Gemma 2 27B,Google DeepMind,2024-06-24,Industry,27000000000.0
+Gemma 2 2B,Google DeepMind,2024-06-24,Industry,2600000000.0
+BADGER,"Nvidia,University of California (UC) Berkeley",2024-06-24,"Industry,Academia",2900000.0
+Cambrian-1-34B,New York University (NYU),2024-06-24,Academia,34000000000.0
+Cambrian-1-13B,New York University (NYU),2024-06-24,Academia,13000000000.0
+Cambrian-1-8B,New York University (NYU),2024-06-24,Academia,8000000000.0
+RNA-FrameFlow,"National University of Singapore,Prescient Design,University of Missouri,University of Cambridge",2024-06-19,"Academia,Industry,Academia,Academia",16800000.0
+GLM-4V-9B,"Z.ai (Zhipu AI),Tsinghua University",2024-06-18,"Industry,Academia",9000000000.0
+Ovis-7B,"Alibaba,Nanjing University",2024-06-17,"Industry,Academia",7000000000.0
+JIUTIAN-139MoE,China Mobile,2024-06-15,Industry,38800000000.0
+DigiRL,"University of California (UC) Berkeley,University of Illinois Urbana-Champaign (UIUC),Google DeepMind",2024-06-14,"Academia,Academia,Industry",1300000000.0
+OpenVLA,"Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence",2024-06-13,"Academia,Academia,Industry,Industry,Academia,Industry",7188100000.0
+Mamba2-Hybrid,Nvidia,2024-06-12,Industry,8660000000.0
+Stable Diffusion 3 Medium,Stability AI,2024-06-12,Industry,2500000000.0
+Megrez-3B-Omni,"Infinigence AI,Tsinghua University,Shanghai Jiao Tong University",2024-06-12,"Industry,Academia,Academia",3000000000.0
+Samba 3.8B,"Microsoft,University of Illinois Urbana-Champaign (UIUC)",2024-06-11,"Industry,Academia",3800000000.0
+TiTok-L,"ByteDance,Technical University of Munich",2024-06-11,"Industry,Academia",307000000.0
+Qwen2-7B,Alibaba,2024-06-07,Industry,7000000000.0
+Qwen2-1.5B,Alibaba,2024-06-07,Industry,1500000000.0
+Qwen2-0.5B,Alibaba,2024-06-07,Industry,500000000.0
+ProTrek,Westlake University,2024-06-03,Academia,930000000.0
+Prot2Token,"University of Missouri,Politecnico di Milano",2024-06-03,Academia,650000000.0
+MiniCPM-2.4B,"Tsinghua University,ModelBest",2024-06-03,"Academia,Industry",2442057984.0
+MiniCPM-3-4B,"Tsinghua University,ModelBest",2024-06-03,"Academia,Industry",4000000000.0
+MiniCPM-1.2B,"Tsinghua University,ModelBest",2024-06-03,"Academia,Industry",1247442432.0
+MULAN,"AIRI Artificial Intelligence Research Institute,Skolkovo Institute of Science and Technology,Belozersky Institute of Physio-Chemical Biology,Ligand Pro",2024-06-02,"Research collective,Academia,Academia,Industry",35000000.0
+Xingchen Voice Model (星辰语音大模型),China Telecom,2024-06-01,Industry,300000000.0
+KeTu (Kolors),Kuaishou Technology,2024-05-31,Industry,2600000000.0
+"Mamba 2, 2.7B","Princeton University,Carnegie Mellon University (CMU)",2024-05-31,"Academia,Academia",2700000000.0
+Granite 20B,IBM Research,2024-05-31,Industry,20000000000.0
+sgRNAGen,Beijing Institute of Technology,2024-05-31,Academia,14158450.0
+CLAY,"Shanghai Tech University,Deemos Technology,Huazhong University of Science and Technology",2024-05-30,"Academia,Industry,Academia",1500000000.0
+Codestral,Mistral AI,2024-05-29,Industry,22200000000.0
+ChunkLlama2-13B,"Alibaba,The University of Hong Kong,Fudan University",2024-05-29,"Industry,Academia,Academia",13000000000.0
+Aurora,Microsoft Research,2024-05-28,Industry,1300000000.0
+Nanbeige2-16B-Chat,Nanbeige LLM Lab,2024-05-28,Industry,15800000000.0
+NV-Embed-v1,Nvidia,2024-05-27,Industry,7000000000.0
+LUXIA-21.4B-Alignment,SaltLux,2024-05-27,Industry,21400000000.0
+Zamba2-7B,Zyphra,2024-05-26,Industry,7000000000.0
+Genie 2 (bio),"Columbia University,Rutgers University",2024-05-24,"Academia,Academia",15700000.0
+LLPS,InstaDeep,2024-05-24,Industry,344000000.0
+YOLOv10-X,Tsinghua University,2024-05-23,Academia,29500000.0
+360Zhinao-7B,360 Security Technology,2024-05-22,Industry,7000000000.0
+ProtT3,"National University of Singapore,University of Science and Technology of China (USTC),Hokkaido University",2024-05-21,"Academia,Academia,Academia",1600000000.0
+ALLaM adapted13B,Saudi Data and Artificial Intelligence Authority,2024-05-21,"Industry,Government",13000000000.0
+ALLaM 7B,Saudi Data and Artificial Intelligence Authority,2024-05-21,"Industry,Government",7000000000.0
+ALLaM 34B,Saudi Data and Artificial Intelligence Authority,2024-05-21,"Industry,Government",34000000000.0
+Octo-Base,"University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind",2024-05-20,"Academia,Academia,Academia,Industry",93000000.0
+Octo-Small,"University of California (UC) Berkeley,Stanford University,Carnegie Mellon University (CMU),DeepMind",2024-05-20,"Academia,Academia,Academia,Industry",27000000.0
+ProSST,"Shanghai Jiao Tong University,Shanghai AI Lab,East China University of Science and Technology",2024-05-17,"Academia,Academia,Academia",110000000.0
+Chameleon-34B,Facebook AI Research,2024-05-16,Industry,34000000000.0
+FragLlama: Next-fragment prediction for molecular design,Facebook AI Research,2024-05-16,Industry,7000000000.0
+LBSTER,"Prescient Design,Genentech",2024-05-15,"Industry,Industry",67000000.0
+VILA-7B,"Nvidia,Massachusetts Institute of Technology (MIT)",2024-05-15,"Industry,Academia",7000000000.0
+Hunyuan-DiT,Tencent,2024-05-14,Industry,1500000000.0
+Yi-1.5-34B,01.AI,2024-05-13,Industry,34000000000.0
+Yi-1.5-9B,01.AI,2024-05-13,Industry,8830000000.0
+Xinyuan (心元大模型),"Beijing Lituo Feiyuan Technology Co., Ltd.,Cylingo Group",2024-05-13,"Industry,Industry",14000000000.0
+Fugaku-LLM,"Tohoku University,CyberAgent,Tokyo Institute of Technology,Fujitsu,RIKEN,Nagoya University,Kotoba Technologies",2024-05-10,"Academia,Industry,Academia,Industry,Academia,Industry",13000000000.0
+Gemini 1.5 Flash 8B,Google DeepMind,2024-05-10,Industry,8000000000.0
+MatterSim (M3GNet - MatterSim-v1.0.0-5M),Microsoft Research AI for Science,2024-05-10,Industry,4500000.0
+MatterSim (Grpaphomer),Microsoft Research AI for Science,2024-05-10,Industry,182000000.0
+Falcon 2 11B,Technology Innovation Institute,2024-05-09,Government,11000000000.0
+Emu2,"Beijing Academy of Artificial Intelligence / BAAI,Tsinghua University,Peking University",2024-05-08,"Academia,Academia,Academia",37000000000.0
+xLSTM 1.4B,Johannes Kepler University Linz,2024-05-07,Academia,1422600000.0
+MetaMath 7B (LLaMa finetune),"University of Cambridge,Southern University of Science and Technology (SUSTech),Hong Kong University of Science and Technology (HKUST),Huawei Noah's Ark Lab,Alan Turing Institute,Max Planck Institute for Intelligent Systems",2024-05-03,"Academia,Academia,Academia,Industry,Government,Academia",7000000000.0
+MetaMath 7B (Mistral finetune),"University of Cambridge,Southern University of Science and Technology (SUSTech),Hong Kong University of Science and Technology (HKUST),Huawei Noah's Ark Lab,Alan Turing Institute,Max Planck Institute for Intelligent Systems",2024-05-03,"Academia,Academia,Academia,Industry,Government,Academia",7000000000.0
+Idefics2,"Hugging Face,Sorbonne University",2024-05-03,"Industry,Academia",8000000000.0
+VILA1.5-13B,"Nvidia,Massachusetts Institute of Technology (MIT)",2024-05-03,"Industry,Academia",13493916736.0
+OpenELM-1.1B,Apple,2024-05-02,Industry,1080000000.0
+OpenELM-3B,Apple,2024-05-02,Industry,3040000000.0
+OpenELM-450M,Apple,2024-05-02,Industry,450000000.0
+OpenELM-270M,Apple,2024-05-02,Industry,270000000.0
+Multi-Token Prediction 7B,Facebook AI Research,2024-04-30,Industry,6700000000.0
+Multi-Token Prediction 13B,Facebook AI Research,2024-04-30,Industry,13000000000.0
+DiffPepBuilder,Peking University,2024-04-30,Academia,104000000.0
+SeedLLM,,2024-04-29,,7000000000.0
+TAIDE-LX-7B,National Science and Technology Council,2024-04-29,Government,7000000000.0
+TAIDE LX-13B,National Science and Technology Council,2024-04-29,Government,13000000000.0
+Llama 3-TAIDE-LX-8B-Chat-Alpha1,National Science and Technology Council,2024-04-29,Government,8000000000.0
+InternVL1.5,"Shanghai AI Lab,SenseTime,Tsinghua University,Nanjing University,Fudan University,Chinese University of Hong Kong (CUHK)",2024-04-29,"Academia,Industry,Academia,Academia,Academia,Academia",25500000000.0
+Swallow,Tokyo Institute of Technology,2024-04-27,Academia,70000000.0
+Beyond ESM2: Graph-Enhanced Protein Sequence Modeling with Efficient,"Huazhong University of Science and Technology,Fudan University,Northwestern Polytechnical University",2024-04-24,"Academia,Academia,Academia",35800000.0
+phi-3-mini 3.8B,Microsoft,2024-04-23,Industry,3800000000.0
+phi-3-medium 14B,Microsoft,2024-04-23,Industry,14000000000.0
+phi-3-small 7.4B,Microsoft,2024-04-23,Industry,7400000000.0
+Phi-3.5-mini,Microsoft,2024-04-23,Industry,3800000000.0
+Phi-3.5-vision,Microsoft,2024-04-23,Industry,4200000000.0
+VISTA-2D,Nvidia,2024-04-22,Industry,100000000.0
+InstructPLM,"Zhejiang Lab,Zhejiang University (ZJU),Nanjing University,Tsinghua University,Alibaba,Chinese University of Hong Kong (CUHK)",2024-04-20,"Academia,Academia,Academia,Industry,Academia",89100000.0
+SaProt,"Zhejiang University (ZJU),Westlake University",2024-04-19,"Academia,Academia",650000000.0
+Llama 3-8B,Meta AI,2024-04-18,Industry,8000000000.0
+FRED-T5-XL,Sber,2024-04-18,"Industry,Government",1740000000.0
+LLaMA-3-Instruct-8B,Meta AI,2024-04-18,Industry,8000000000.0
+Parakeet ASR rnnt 1.1B,Nvidia,2024-04-18,Industry,1100000000.0
+Reka Edge,Reka AI,2024-04-18,Industry,7000000000.0
+METL-Global,"University of Wisconsin Madison,Morgridge Institute for Research",2024-04-17,"Academia,Academia",50000000.0
+GRITLM 7B,"Contextual AI,The University of Hong Kong,Microsoft",2024-04-17,"Industry,Academia,Industry",7240000000.0
+OLMo 1.7-7B,Allen Institute for AI,2024-04-17,Research collective,7000000000.0
+Reka Flash,Reka AI,2024-04-15,Industry,21000000000.0
+WizardLM-2 7B,Microsoft,2024-04-15,Industry,7000000000.0
+Bencao Zhiku,Chengdu University of Traditional Chinese Medicine,2024-04-12,Academia,1000000000.0
+tsuzumi 7B upgrade 2024,NTT Communication Science Laboratories,2024-04-11,Industry,7000000000.0
+HGRN2 3B,"Shanghai AI Lab,Massachusetts Institute of Technology (MIT),Taptap",2024-04-11,"Academia,Academia,Industry",2900000000.0
+HGRN2 1B,"Shanghai AI Lab,Massachusetts Institute of Technology (MIT),Taptap",2024-04-11,"Academia,Academia,Industry",1000000000.0
+WeituAI 1.0,Weitu AI,2024-04-09,Industry,15000000000.0
+Stable LM 2 12B,Stability AI,2024-04-08,Industry,12143605760.0
+YaART,Yandex,2024-04-08,Industry,2300000000.0
+OpenThaiGPT v1.0.0 (13B),"Mahidol University,AI Entrepreneurs Association of Thailand",2024-04-08,Academia,13100000000.0
+OpenThaiGPT v1.0.0 (7B),"Mahidol University,AI Entrepreneurs Association of Thailand",2024-04-08,Academia,6810000000.0
+SambaLingo-Thai-Chat (7B),"SambaNova Systems, Inc",2024-04-08,Industry,6950000000.0
+ESM-AA,"Peking University,Nanjing University,Tsinghua University,PharMolix",2024-04-05,"Academia,Academia,Academia,Industry",35000000.0
+Viking,"Silo AI,University of Turku",2024-04-04,"Industry,Academia",33000000000.0
+Sailor-7B-Chat,"Sea AI Lab,Singapore University of Technology & Design",2024-04-04,Academia,7720000000.0
+Universal-1,AssemblyAI,2024-04-03,Industry,600000000.0
+Mixture-of-Depths,"Google DeepMind,McGill University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2024-04-02,"Industry,Academia,Academia",3000000000.0
+XVERSE-MoE-A4.2B,"XVERSE Technology,Shenzhen Yuanxiang Technology",2024-04-02,"Industry,Industry",25800000000.0
+MobileCLIP-B (LT),Apple,2024-04-01,Industry,149700000.0
+TeleChat-7B,China Telecom,2024-04-01,Industry,7000000000.0
+TeleChat-3B,China Telecom,2024-04-01,Industry,3000000000.0
+TeleChat-12B,China Telecom,2024-04-01,Industry,12000000000.0
+ReALM,Apple,2024-03-29,Industry,3000000000.0
+ProstT5,"Technical University of Munich,Seoul National University,Institute for Advanced Study,TUM School of Life Sciences Weihenstephan",2024-03-24,"Academia,Academia,Academia,Academia",3000000000.0
+MiniGPT4 + LRV-Instruction,"University of Maryland,Microsoft",2024-03-19,"Academia,Industry",7000000000.0
+JetFire (GPT2-LARGE),Tsinghua University,2024-03-19,Academia,774000000.0
+ERNIE-RNA,"Microsoft Research,Syngentech,Tsinghua University",2024-03-17,"Industry,Industry,Academia",86000000.0
+MM1-30B,Apple,2024-03-14,Industry,30000000000.0
+Recraft V2 (Recraft 20B),Recraft,2024-03-13,Industry,20000000000.0
+Command R,"Cohere,Cohere Labs (formerly Cohere for AI)",2024-03-11,"Industry,Industry",35000000000.0
+RFM-1,Covariant,2024-03-11,Industry,8000000000.0
+HAM-TTS,"Geely Automobile Research Institute (Ningbo) Company,National Institute of Informatics,Shanghai Jiao Tong University",2024-03-09,"Industry,Academia",800000000.0
+Derm Foundational Model,Google Research,2024-03-08,Industry,928000000.0
+DeepSeek-VL-7B,DeepSeek,2024-03-08,Industry,7000000000.0
+DeepSeek-VL-1.3B,DeepSeek,2024-03-08,Industry,1300000000.0
+GroundingGPT,"ByteDance,Fudan University",2024-03-05,"Industry,Academia",7000000000.0
+Ovis2 16B,Alibaba,2024-03-01,Industry,16000000000.0
+Ovis2 34B,Alibaba,2024-03-01,Industry,34000000000.0
+StarCoder 2 15B,"Hugging Face,ServiceNow,Nvidia,BigCode",2024-02-29,"Industry,Industry,Industry",15000000000.0
+StarCoder 2 7B,"Hugging Face,ServiceNow,Nvidia,BigCode",2024-02-29,"Industry,Industry,Industry",7000000000.0
+StarCoder 2 3B,"Hugging Face,ServiceNow,Nvidia,BigCode",2024-02-29,"Industry,Industry,Industry",3000000000.0
+Griffin,Google DeepMind,2024-02-29,Industry,14000000000.0
+Hawk,Google DeepMind,2024-02-29,Industry,7000000000.0
+Humanoid Locomotion,University of California (UC) Berkeley,2024-02-29,Academia,8000000.0
+YOLOv9-E,"Academia Sinica,National Taipei University of Technology,Chung Yuan Christian University",2024-02-29,"Academia,Academia,Academia",57300000.0
+RiNALMo,"University of Zagreb,Genome Institute of Singapore,Bioinformatics Institute",2024-02-29,"Academia,Academia,Government",650000000.0
+AI Q&A Robot,,2024-02-29,,13000000000.0
+Evo,"Stanford University,University of California (UC) Berkeley,Together",2024-02-27,"Academia,Academia,Industry",7000000000.0
+Nemotron-4 15B,Nvidia,2024-02-27,Industry,15000000000.0
+Playground v2.5,Playground,2024-02-27,Industry,3500000000.0
+ProLLaMA,"Peking University,Peng Cheng Laboratory",2024-02-26,"Academia,Academia",7000000000.0
+Gemma 1.1 7B Instruct,Google,2024-02-24,Industry,8540000000.0
+Genie,Google DeepMind,2024-02-23,Industry,10700000000.0
+Stable Diffusion 3,Stability AI,2024-02-22,Industry,8000000000.0
+Gemma 7B,Google DeepMind,2024-02-21,Industry,8538074112.0
+Gemma 2B,Google DeepMind,2024-02-21,Industry,2506434560.0
+Me Llama 13B,"Yale School of Medicine,University of Florida,University of Texas Health Science Center",2024-02-20,"Academia,Academia,Academia",13000000000.0
+ProtChatGPT,"University of Technology Sydney,Zhejiang University (ZJU)",2024-02-15,"Academia,Academia",8000000000.0
+V-JEPA,Meta AI,2024-02-15,Industry,630000000.0
+Aya,"Cohere Labs (formerly Cohere for AI),Brown University,Cohere,Carnegie Mellon University (CMU),Massachusetts Institute of Technology (MIT)",2024-02-12,"Industry,Academia,Industry,Academia,Academia",13000000000.0
+PLAPT,"Wolfram Research,ASC27,Newport High School,Sanskriti School",2024-02-12,"Industry,Industry,Academia",1474624.0
+Stable Cascade,Stability AI,2024-02-12,Industry,5120000000.0
+Distilled Grandmaster,DeepMind,2024-02-07,Industry,270000000.0
+Structure-Informed Protein Language Model,"Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal,IBM Research,HEC Montreal,CIFAR AI Research",2024-02-07,"Academia,Academia,Industry,Academia,Research collective",650000000.0
+CARP,Microsoft Research,2024-02-06,Industry,643000000.0
+SenseMirage V4,SenseTime,2024-02-06,Industry,10000000000.0
+SenseChat-Vision V4,SenseTime,2024-02-06,Industry,30000000000.0
+CausalLM 34B β,CausalLM,2024-02-06,,34400000000.0
+Qwen1.5-32B,Alibaba,2024-02-05,Industry,32000000000.0
+DeepSeekMath 7B,"DeepSeek,Tsinghua University,Peking University",2024-02-05,"Industry,Academia,Academia",7000000000.0
+Qwen1.5-7B,Alibaba,2024-02-04,Industry,7000000000.0
+Qwen1.5-14B,Alibaba,2024-02-04,Industry,14000000000.0
+OLMo-7B,"Allen Institute for AI,University of Washington",2024-02-01,"Research collective,Academia",7000000000.0
+OLMo-1B,"Allen Institute for AI,University of Washington",2024-02-01,"Research collective,Academia",1000000000.0
+LLaVA-NeXT-34B (LLaVA-1.6),"University of Wisconsin Madison,ByteDance,Nanyang Technological University,University of California (UC) Berkeley",2024-01-30,"Academia,Industry,Academia,Academia",34750000000.0
+BGE-M3 Embedding,Beijing Academy of Artificial Intelligence / BAAI,2024-01-30,Academia,335000000.0
+ProteinStructureTransformer,Max Planck Institute of Biochemistry,2024-01-26,Academia,1137000000.0
+Qwen-VL-Max,Alibaba,2024-01-25,Industry,7000000000.0
+Yi-VL-34B,01.AI,2024-01-23,Industry,34000000000.0
+Prothyena,Tokyo Institute of Technology,2024-01-22,Academia,4300000.0
+Orion Star (猎户星空大模型),"Beijing OrionStar Technology Co., Ltd.",2024-01-21,Industry,14000000000.0
+StableLM-2-1.6B,Stability AI,2024-01-18,Industry,1644417024.0
+AlphaGeometry,"Google DeepMind,New York University (NYU)",2024-01-17,"Industry,Academia",151000000.0
+Rubik (Rubik魔方大模型),"Thunder Software Technology Co.,Ltd.",2024-01-17,Industry,13000000000.0
+DeciCoder-6B,Deci AI,2024-01-15,Industry,6000000000.0
+OmniNA,Tianjin Medical University,2024-01-15,Academia,1700000000.0
+InternViT-6B,"Shanghai AI Lab,Nanjing University,The University of Hong Kong,Tsinghua University,SenseTime,University of Science and Technology of China (USTC)",2024-01-15,"Academia,Academia,Academia,Academia,Industry,Academia",6000000000.0
+Yiye Qingzhou-0.7B,EFFYIC (识因智能),2024-01-15,Industry,700000000.0
+InternVL,"Shanghai AI Lab,Nanjing University,The University of Hong Kong,Tsinghua University,SenseTime,University of Science and Technology of China (USTC)",2024-01-15,"Academia,Academia,Academia,Academia,Industry,Academia",14000000000.0
+InternLM2-20B,"Shanghai AI Lab,SenseTime,Chinese University of Hong Kong (CUHK),Fudan University",2024-01-12,"Academia,Industry,Academia,Academia",20000000000.0
+DeepSeekMoE-16B,DeepSeek,2024-01-11,Industry,16400000000.0
+YOLOv8x,Ultralytics,2024-01-10,Industry,68200000.0
+Magic LLM (魔法大模型),Shenzhen Honor Software Technology,2024-01-10,Industry,7000000000.0
+MAGNeT,"Meta AI,Hebrew University of Jerusalem,Kyutai",2024-01-09,"Industry,Academia,Industry",1500000000.0
+Stable Code 3B,Stability AI,2024-01-09,Industry,2796431360.0
+Improved motif-scaffolding with SE(3) flow matching,"University of Oxford,Massachusetts Institute of Technology (MIT),Microsoft Research AI for Science",2024-01-08,"Academia,Academia,Industry",16800000.0
+DeepSeek-LLM-1.3b-base,DeepSeek,2024-01-05,Industry,1300000000.0
+DeepSeek LLM 7B,DeepSeek,2024-01-05,Industry,7000000000.0
+RT-1 + AutoRT,Google DeepMind,2024-01-04,Industry,35000000.0
+PLLaMa,"University of California Santa Barbara (UCSB),University of Lincoln,Chinese Academy of Agricultural Sciences,Swedish University of Agricultural Sciences",2024-01-03,"Academia,Academia,Academia",13000000000.0
+Qarasu-14B,Lightblue,2023-12-29,Industry,14000000000.0
+CoRe,Tsinghua University,2023-12-29,Academia,12400000000.0
+Mengzi-Code-6.7B,Langboat,2023-12-28,Industry,6700000000.0
+MengziGPT-General-13B,Langboat,2023-12-28,Industry,13000000000.0
+Elyza,Elyza,2023-12-27,Industry,13000000000.0
+Zhuhai-13B,Zhujian Intelligence,2023-12-27,Industry,13000000000.0
+Nous-Hermes-2-Yi-34B,Nous Research,2023-12-25,Industry,34000000000.0
+Solar-10.7B (Solar Mini),Upstage,2023-12-23,Industry,10700000000.0
+GQA-8-XXL,Google Research,2023-12-23,Industry,11000000000.0
+YaYi 2.0,Yayi (Wenge),2023-12-22,Industry,30000000000.0
+VideoPoet,"Google Research,Carnegie Mellon University (CMU),Google DeepMind",2023-12-21,"Industry,Academia,Industry",8000000000.0
+nekomata-14b,rinna,2023-12-21,Industry,14200000000.0
+Gemini Nano-2,Google DeepMind,2023-12-19,Industry,3250000000.0
+Gemini Nano-1,Google DeepMind,2023-12-19,Industry,1800000000.0
+HiFi - NN,"Basecamp Research,Technical University of Munich,Molecular Institute of Biology,Microsoft Research",2023-12-19,"Industry,Academia,Academia,Industry",3000000.0
+Bird Vocalization Classifier (Perch),"Google Research,Cornell University,Naturalis Biodiversity Center,Chemnitz University of Technology",2023-12-18,"Industry,Academia,Government,Academia",7800000.0
+Lyra-Fr 10B,LightOn,2023-12-15,Industry,10000000000.0
+Poro 34B,"High-Performance Language Technologies (HPLT),University of Turku",2023-12-14,"Research collective,Academia",34200000000.0
+CogAgent,"Tsinghua University,Z.ai (Zhipu AI)",2023-12-14,"Academia,Industry",18000000000.0
+FunSearch,Google DeepMind,2023-12-14,Industry,15000000000.0
+GigaChat Pro,Sber,2023-12-13,"Industry,Government",29000000000.0
+Phi-2,Microsoft,2023-12-12,Industry,2700000000.0
+VILA-13B,"Nvidia,Massachusetts Institute of Technology (MIT)",2023-12-12,"Industry,Academia",13350839296.0
+ruDalle: Kandinsky 3.0,Sber,2023-12-11,"Industry,Government",11900000000.0
+CRYSTALCODER,"Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Petuum,University of Southern California,Carnegie Mellon University (CMU),University of Illinois Urbana-Champaign (UIUC),University of California San Diego,LLM360",2023-12-11,"Academia,Industry,Academia,Academia,Academia,Academia,Research collective",6700000000.0
+Amber,"Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Petuum,University of Southern California,Carnegie Mellon University (CMU),University of Illinois Urbana-Champaign (UIUC),University of California San Diego,LLM360",2023-12-11,"Academia,Industry,Academia,Academia,Academia,Academia,Research collective",6700000000.0
+W.A.L.T,"Stanford University,Google Research,Georgia Institute of Technology",2023-12-11,"Academia,Industry,Academia",4719000000.0
+SeamlessM4T,"Facebook,INRIA,University of California (UC) Berkeley",2023-12-08,"Industry,Academia,Academia",2300000000.0
+Llama Guard,Meta AI,2023-12-07,Industry,7000000000.0
+StableLM - Zephyr 3B,Stability AI,2023-12-07,Industry,3000000000.0
+OneLLM,"Chinese University of Hong Kong (CUHK),Shanghai AI Lab",2023-12-06,"Academia,Academia",7000000000.0
+NexusRaven-V2,Nexusflow,2023-12-05,Industry,13000000000.0
+SARA-RT-2,Google DeepMind,2023-12-04,Industry,5000000000.0
+Baize-v2-13B (白泽),"University of California San Diego,Sun Yat-sen University,Microsoft Research Asia",2023-12-02,"Academia,Academia,Industry",13000000000.0
+Mamba-24M (SC09),"Carnegie Mellon University (CMU),Princeton University",2023-12-01,"Academia,Academia",23400000.0
+Mamba-2.8B,"Carnegie Mellon University (CMU),Princeton University",2023-12-01,"Academia,Academia",2800000000.0
+tsuzumi 7B,NTT Communication Science Laboratories,2023-12-01,Industry,7000000000.0
+NASA SMD,"NASA,IBM",2023-12-01,"Government,Industry",125000000.0
+SEA-LION V1 3B,AI Singapore,2023-12-01,Government,3000000000.0
+SEA-LION V1 7B,AI Singapore,2023-12-01,Government,7000000000.0
+SeaLLM-7B-v2,Alibaba DAMO Academy,2023-12-01,Industry,7380000000.0
+SeaLLM-7B-v2.5,Alibaba DAMO Academy,2023-12-01,Industry,8540000000.0
+Granite 13B,IBM,2023-11-30,Industry,13000000000.0
+Cohere Command Light,Cohere,2023-11-30,Industry,6000000000.0
+GNoME for crystal discovery,Google DeepMind,2023-11-29,Industry,16240000.0
+StripedHyena-Hessian-7B,"Together,Nous Research",2023-11-27,"Industry,Industry",7000000000.0
+Starling-LM-7B-alpha,University of California (UC) Berkeley,2023-11-25,Academia,7000000000.0
+Belle VL,KE Holdings Inc. (“Beike”),2023-11-24,Industry,14000000000.0
+TAIWAN-LLM 13B,National Taiwan University,2023-11-23,Academia,13000000000.0
+TAIWAN-LLM 7B,National Taiwan University,2023-11-23,Academia,7000000000.0
+OmniFusion-7B (InternViT-6B-448px V1-2),"AIRI Artificial Intelligence Research Institute,Sber,Skolkovo Institute of Science and Technology",2023-11-22,"Research collective,Industry,Government,Academia",12540000000.0
+Orca 2-13B,Microsoft Research,2023-11-21,Industry,13000000000.0
+Mistral 7B + OVM,Chinese University of Hong Kong (CUHK),2023-11-16,Academia,7000000000.0
+Nemotron-3-8B,Nvidia,2023-11-15,Industry,8000000000.0
+Mi:dm 7B,KT,2023-11-15,Industry,7000000000.0
+Qwen-Audio-Chat,Alibaba,2023-11-14,Industry,8460000000.0
+SPHINX (Llama 2 13B),"Shanghai AI Lab,Chinese University of Hong Kong (CUHK),ShanghaiTech University",2023-11-13,"Academia,Academia,Academia",19900000000.0
+Volcano 13B,"Korea University,Korea Advanced Institute of Science and Technology (KAIST),LG",2023-11-13,"Academia,Academia,Industry",13000000000.0
+LLaVA + LVIS-INSTRUCT4V,"Fudan University,University of Maryland",2023-11-13,"Academia,Academia",13000000000.0
+Prithvi-100M,"IBM,NASA",2023-11-08,"Industry,Government",100000000.0
+HGRN 1B (WT 103),"Shanghai AI Lab,Massachusetts Institute of Technology (MIT)",2023-11-08,"Academia,Academia",1000000000.0
+Jais-30b (phase 1),"Cerebras Systems,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Inception G42,G42",2023-11-08,"Industry,Academia,Industry,Industry",30000000000.0
+RoFormer,Zhuiyi Technology,2023-11-08,Industry,110000000.0
+mPLUG-Owl2,Alibaba,2023-11-07,Industry,7120000000.0
+OtterHD-8B,Nanyang Technological University,2023-11-07,Academia,8000000000.0
+XVERSE-13B-2,"XVERSE Technology,Shenzhen Yuanxiang Technology",2023-11-06,"Industry,Industry",13000000000.0
+Whisper v3,OpenAI,2023-11-06,Industry,1550000000.0
+CogVLM-17B,"Tsinghua University,Z.ai (Zhipu AI),Beihang University",2023-11-06,"Academia,Industry,Academia",17000000000.0
+LLaVA 1.5,"University of Wisconsin Madison,Microsoft Research",2023-11-05,"Academia,Industry",13000000000.0
+Grok-0,xAI,2023-11-04,Industry,33000000000.0
+DeepSeek Coder 33B,"DeepSeek,Peking University",2023-11-02,"Industry,Academia",33000000000.0
+Yi-34B,01.AI,2023-11-02,Industry,34000000000.0
+Yi 6B,01.AI,2023-11-02,Industry,6000000000.0
+DeepSeek Coder 1.3B,"DeepSeek,Peking University",2023-11-02,"Industry,Academia",1300000000.0
+DeepSeek Coder 6.7B,"DeepSeek,Peking University",2023-11-02,"Industry,Academia",6700000000.0
+Nanbeige-16B,Nanbeige LLM Lab,2023-11-01,Industry,16000000000.0
+LingoWhale-8B,DeepLang AI,2023-11-01,Industry,8000000000.0
+Calm2-7B,CyberAgent,2023-11-01,Industry,7000000000.0
+OpenChat 3.5-7B,Tsinghua University,2023-11-01,Academia,7000000000.0
+YaRN (Llama 2 13B),"Nous Research,EleutherAI,University of Geneva",2023-11-01,"Industry,Research collective,Academia",13000000000.0
+BlueLM 7B,vivo AI lab,2023-10-31,Industry,7000000000.0
+Skywork-13B,Kunlun Inc.,2023-10-30,Industry,13000000000.0
+Spec-Drafter,"Peking University,Microsoft Research Asia",2023-10-30,"Academia,Industry",500000000.0
+ChatGLM3-6B,Z.ai (Zhipu AI),2023-10-27,Industry,6000000000.0
+CODEFUSION (Python),"Microsoft,Microsoft Research",2023-10-26,"Industry,Industry",75000000.0
+DiT-XL/2 + CADS,"ETH Zurich,Disney Research",2023-10-26,"Academia,Industry",675000000.0
+Zephyr 7B,Hugging Face,2023-10-25,Industry,7000000000.0
+Stockmark-13B,Stockmark,2023-10-23,Industry,13200000000.0
+CausalLM 14B,CausalLM,2023-10-22,,14700000000.0
+SILC-S* (86M),"ETH Zurich,DeepMind,Google,Technical University of Munich",2023-10-20,"Academia,Industry,Industry,Academia",86000000.0
+SILC-S,"ETH Zurich,DeepMind,Google,Technical University of Munich",2023-10-20,"Academia,Industry,Industry,Academia",86000000.0
+KwaiYiiMath,Kuaishou Technology,2023-10-19,Industry,13000000000.0
+Voicebox / VB-En,Facebook AI Research,2023-10-19,Industry,358000000.0
+Fuyu-8B,Adept,2023-10-17,Industry,8000000000.0
+PaLI-3,"Google DeepMind,Google Research,Google Cloud",2023-10-17,"Industry,Industry,Industry",5000000000.0
+Llemma 34B,"Princeton University,University of Toronto,Vector Institute,University of Cambridge,Carnegie Mellon University (CMU),University of Washington,EleutherAI",2023-10-16,"Academia,Academia,Academia,Academia,Academia,Academia,Research collective",34000000000.0
+Llemma 7B,"Princeton University,EleutherAI,University of Toronto,Vector Institute,University of Cambridge,Carnegie Mellon University (CMU),University of Washington",2023-10-16,"Academia,Research collective,Academia,Academia,Academia,Academia,Academia",7000000000.0
+Aquila2 34B,Beijing Academy of Artificial Intelligence / BAAI,2023-10-13,Academia,34000000000.0
+Jiutian,China Mobile,2023-10-12,Industry,13900000000.0
+Ferret (13B),"Columbia University,Apple",2023-10-11,"Academia,Industry",13000000000.0
+Mistral 7B,Mistral AI,2023-10-10,Industry,7000000000.0
+CodeFuse-13B,Ant Group,2023-10-10,Industry,13000000000.0
+FinGPT-13B,"University of California Los Angeles (UCLA),Columbia University,New York University (NYU)",2023-10-07,"Academia,Academia,Academia",13000000000.0
+LLaMA-7B (protein-oriented instruction-tuned),Zhejiang University (ZJU),2023-10-02,Academia,7000000000.0
+Phi-1,Microsoft Research,2023-10-02,Industry,1300000000.0
+TinyLlama-1.1B (1T token checkpoint),Singapore University of Technology & Design,2023-10-01,Academia,1100000000.0
+TinyLlama-1.1B (3T token checkpoint),Singapore University of Technology & Design,2023-10-01,Academia,1100000000.0
+BITTERS,"LG,Shutterstock",2023-10-01,"Industry,Industry",650000000.0
+PIXART-α,"Huawei Noah's Ark Lab,The University of Hong Kong,Hong Kong University of Science and Technology (HKUST)",2023-09-30,"Industry,Academia,Academia",600000000.0
+HiDream Large Model 1.0,HiDream,2023-09-30,Industry,6000000000.0
+StableLM-3B-4E1T,Stability AI,2023-09-29,Industry,2795443200.0
+Wuerstchen,"Technische Hochschule Ingolstadt,University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Polytechnique Montreal,Wand Technologies",2023-09-29,"Academia,Academia,Academia,Academia,Industry",1000000000.0
+GAIA-1,Wayve,2023-09-29,Industry,9000000000.0
+Qwen-14B,Alibaba,2023-09-28,Industry,14000000000.0
+Qwen-7B,Alibaba,2023-09-28,Industry,7000000000.0
+PLaMo-13B,Preferred Networks Inc,2023-09-28,Industry,13000000000.0
+Emu (Meta),Meta AI,2023-09-27,Industry,2800000000.0
+BigRNA,DeepGenomics,2023-09-27,Industry,2000000000.0
+InternLM-XComposer,Shanghai AI Lab,2023-09-26,Academia,7000000000.0
+AlphaMissense,Google DeepMind,2023-09-22,Industry,93000000.0
+BTLM-3B,Cerebras Systems,2023-09-20,Industry,2600000000.0
+DreamLLM,"Xi’an Jiaotong University,Megvii Inc,Tsinghua University,Huazhong University of Science and Technology",2023-09-20,"Academia,Industry,Academia,Academia",7000000000.0
+Baichuan 2-7B,Baichuan,2023-09-20,Industry,7000000000.0
+OpenChat-13b,"Tsinghua University,Shanghai AI Lab,01.AI",2023-09-20,"Academia,Academia,Industry",13000000000.0
+bge-reranker-large,"Beijing Academy of Artificial Intelligence / BAAI,Hugging Face",2023-09-14,"Academia,Industry",560000000.0
+DeciLM 6B,Deci AI,2023-09-13,Industry,5700000000.0
+Robot Parkour,"Shanghai Qi Zhi institute,Stanford University,Carnegie Mellon University (CMU),Tsinghua University",2023-09-12,"Academia,Academia,Academia",500000.0
+Phi-1.5,Microsoft,2023-09-11,Industry,1300000000.0
+MADLAD-400 10B,"Google DeepMind,Google Research",2023-09-09,"Industry,Industry",10700000000.0
+Persimmon-8B,Adept,2023-09-07,Industry,9300000000.0
+XGen-7B,Salesforce,2023-09-07,Industry,6700000000.0
+Baichuan2-13B,Baichuan,2023-09-06,Industry,13000000000.0
+Swift,Intel Labs,2023-08-30,Industry,56804.0
+Jais,"Cerebras Systems,Mohamed bin Zayed University of Artificial Intelligence (MBZUAI),Inception G42",2023-08-29,"Industry,Academia,Industry",13000000000.0
+Refact-1.6B,Refact AI,2023-08-29,Industry,1600000000.0
+Mengzi-Fin-7B,Langboat,2023-08-27,Industry,7000000000.0
+Mengzi-Fin-13B,Langboat,2023-08-27,Industry,13000000000.0
+Qwen-VL,Alibaba,2023-08-24,Industry,9600000000.0
+PULI GPTrio,Hungarian Research Centre for Linguistics,2023-08-23,Academia,6700000000.0
+ShapeMol,Ohio State University,2023-08-23,,2700000.0
+IDEFICS-9B,Hugging Face,2023-08-22,Industry,9000000000.0
+KwaiYii 13B,Kuaishou Technology,2023-08-16,Industry,13000000000.0
+VARCO LLM 2.0 base,NCSOFT,2023-08-16,Industry,13000000000.0
+VARCO LLM 2.0 small Finetuning,NCSOFT,2023-08-16,Industry,7000000000.0
+VARCO LLM KO/EN-13B-IST ver.1,NCSOFT,2023-08-16,Industry,13000000000.0
+DeciCoder-1B,Deci AI,2023-08-15,Industry,1100000000.0
+Konan LLM 13B,Konan Technology,2023-08-15,Industry,13100000000.0
+A.X (Adot) 7B,SK Telecom,2023-08-15,Industry,7000000000.0
+Code Llama-34B,Meta AI,2023-08-14,Industry,34000000000.0
+Japanese-LM-3.6B,LINE Corporation,2023-08-14,Industry,3600000000.0
+Code Llama-7B,Meta AI,2023-08-14,Industry,7000000000.0
+Code Llama-13B,Meta AI,2023-08-14,Industry,13000000000.0
+Japanese StableLM Base Alpha 7B,Stability AI,2023-08-10,Industry,7000000000.0
+SS-pLM,"Nostrum Biodiscovery,Barcelona Supercomputing Center,Institucio Catalana de Recerca i Estudis Avancçats",2023-08-06,"Government,Research collective",14800000.0
+StableLM-Base-Alpha-7B,Stability AI,2023-08-05,Industry,6890209280.0
+Weblab-10B,Matsuo Lab,2023-08-04,,10000000000.0
+YuLan-Chat-2 (13B),Renmin University of China,2023-08-02,Academia,13000000000.0
+OpenFlamingo,"University of Washington,Stanford University,Allen Institute for AI,Hebrew University of Jerusalem,Columbia University,Google DeepMind,University of California Santa Barbara (UCSB),Research Center Juelich",2023-08-02,"Academia,Academia,Research collective,Academia,Academia,Industry,Academia",9000000000.0
+Vicuna-7B-v1.5,"Large Model Systems Organization,University of California (UC) Berkeley",2023-08-01,"Academia,Academia",7000000000.0
+Vicuna-13B-v1.5,"Large Model Systems Organization,University of California (UC) Berkeley",2023-08-01,"Academia,Academia",13000000000.0
+bilingual-gpt-neox-4b,rinna,2023-07-31,Industry,3800000000.0
+BELLE-Llama2-13B-chat-0.4M,KE Holdings Inc. (“Beike”),2023-07-27,Industry,13000000000.0
+AudioLM,Google Research,2023-07-26,Industry,1500000000.0
+WizardLM 13B v1.2,"Microsoft,Peking University",2023-07-25,"Industry,Academia",13000000000.0
+LM-Design,"ByteDance,University of Wisconsin Madison",2023-07-23,"Industry,Academia",6900000.0
+YAYI-13B-Llama2,Yayi (Wenge),2023-07-22,Industry,13000000000.0
+YAYI-7B-Llama2,Yayi (Wenge),2023-07-22,Industry,7000000000.0
+Llama 2-34B,Meta AI,2023-07-18,Industry,34000000000.0
+Llama 2-7B,Meta AI,2023-07-18,Industry,7000000000.0
+Llama 2-13B,Meta AI,2023-07-18,Industry,13000000000.0
+GPT3-2.7B (FlashAttention-2),"Stanford University,Princeton University",2023-07-18,"Academia,Academia",2700000000.0
+RetNet,"Microsoft Research,Tsinghua University",2023-07-17,"Industry,Academia",6700000000.0
+Uni-RNA-L8,DP Technology,2023-07-12,Industry,25000000.0
+Uni-RNA-L-24,DP Technology,2023-07-12,Industry,400000000.0
+Uni-RNA-L12,DP Technology,2023-07-12,Industry,85000000.0
+Uni-RNA-L16,DP Technology,2023-07-12,Industry,169000000.0
+Emu1 (BAAI),"Beijing Academy of Artificial Intelligence / BAAI,Tsinghua University,Peking University",2023-07-11,"Academia,Academia,Academia",14000000000.0
+Baichuan 1-13B,Baichuan,2023-07-11,Industry,13264901120.0
+CodeGen2.5,Salesforce,2023-07-06,Industry,7000000000.0
+NEC LLM 13B,NEC Laboratories,2023-07-06,Industry,13000000000.0
+Pangu-Weather,Huawei,2023-07-05,Industry,256000000.0
+LongNet,"Microsoft,Xi’an Jiaotong University",2023-07-05,"Industry,Academia",2700000000.0
+Stable Diffusion XL (SDXL),Stability AI,2023-07-04,Industry,3400000000.0
+Multilingual-E5-large,Microsoft,2023-06-30,Industry,560000000.0
+Honghu Graphic,China Unicom,2023-06-28,Industry,2000000000.0
+HyenaDNA,"Stanford University,Harvard University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",2023-06-27,"Academia,Academia,Academia,Academia",6600000.0
+Chirp,Google,2023-06-27,Industry,2000000000.0
+RWKV-4 World (7B),RWKV Foundation,2023-06-26,Research collective,7393000000.0
+Kosmos-2,Microsoft,2023-06-26,Industry,1600000000.0
+Llama-2-Chinese 13B,FlagAlpha,2023-06-25,Research collective,13000000000.0
+MPT-30B,MosaicML,2023-06-22,Industry,30000000000.0
+Vicuna-33B-v1.3,"Large Model Systems Organization,University of California (UC) Berkeley",2023-06-22,"Academia,Academia",33000000000.0
+Vicuna-13B-v1.3,"Large Model Systems Organization,University of California (UC) Berkeley",2023-06-22,"Academia,Academia",13000000000.0
+Vicuna-7B-v1.3,"Large Model Systems Organization,University of California (UC) Berkeley",2023-06-22,"Academia,Academia",7000000000.0
+RoboCat,"Google DeepMind,Google",2023-06-20,"Industry,Industry",1180000000.0
+GigaGAN,"POSTECH,Carnegie Mellon University (CMU),Adobe",2023-06-19,"Academia,Academia,Industry",1000000000.0
+Pix2Struct-Large,"Google Research,University of Cambridge",2023-06-15,"Industry,Academia",1300000000.0
+WizardCoder-15.5B,Microsoft,2023-06-14,Industry,15500000000.0
+BELLE-LLaMA-7B-0.6M-enc,KE Holdings Inc. (“Beike”),2023-06-12,Industry,7000000000.0
+BELLE-LLaMA-7B-2M-enc ,KE Holdings Inc. (“Beike”),2023-06-12,Industry,7000000000.0
+BELLE-LLaMA-13B-2M-enc,KE Holdings Inc. (“Beike”),2023-06-12,Industry,13000000000.0
+Wu Dao Aquila-7B,Beijing Academy of Artificial Intelligence / BAAI,2023-06-10,Academia,7000000000.0
+Wu Dao Aquila-33B,Beijing Academy of Artificial Intelligence / BAAI,2023-06-10,Academia,33000000000.0
+PoET,OpenProtein.ai,2023-06-09,Industry,57000000.0
+SYNTERACT,University of Delaware,2023-06-09,Academia,420000000.0
+MusicGen,Meta AI,2023-06-08,Industry,3359000000.0
+PolySphere-1,AI inside,2023-06-08,Industry,14000000000.0
+RedPajama-INCITE-7B-Base,Together,2023-06-06,Industry,6900000000.0
+GELU for CIFAR-10,"University of California (UC) Berkeley,Toyota Technological Institute at Chicago",2023-06-06,"Academia,Academia",9888.0
+life2vec,"Technical University of Denmark,University of Copenhagen",2023-06-05,"Academia,Academia",8400000.0
+Polyglot-Ko-12.8B,EleutherAI,2023-06-04,Research collective,12898631680.0
+YaYi-7B,Yayi (Wenge),2023-06-03,Industry,7000000000.0
+Baichuan1-7B,Baichuan,2023-06-01,Industry,7000559616.0
+TransAct,Pinterest,2023-05-31,Industry,92000000.0
+DPO on Pythia-2.8B,"Stanford University,CZ Biohub Network",2023-05-29,"Academia,Academia",2800000000.0
+30B-Lazarus,Caldera AI,2023-05-27,Research collective,30000000000.0
+HuatuoGPT,"Shenzhen Research Institue of Big Data,Chinese University of Hong Kong (CUHK)",2023-05-24,"Academia,Academia",13000000000.0
+LLaMA-7B (LoRA finetuned),NAVER,2023-05-23,Industry,7000000000.0
+LLaMA-13B (LoRA finetuned),NAVER,2023-05-23,Industry,13000000000.0
+LLaMA-33B (LoRA finetuned),NAVER,2023-05-23,Industry,33000000000.0
+Goat-7B,National University of Singapore,2023-05-23,Academia,7000000000.0
+BiomedGPT (182M),"Lehigh University,University of Georgia,Samsung Research America,Harvard Medical School,University of Pennsylvania",2023-05-23,"Academia,Academia,Industry,Academia,Academia",182000000.0
+RWKV-4 14B,RWKV Foundation,2023-05-22,Research collective,14000000000.0
+MMS-1B,Meta AI,2023-05-22,Industry,1000000000.0
+CodeT5+,Salesforce,2023-05-20,Industry,16000000000.0
+ONE-PEACE,"Alibaba,Huazhong University of Science and Technology",2023-05-18,"Industry,Academia",4000000000.0
+CoEdiT-xxl,"University of Minnesota,Grammarly",2023-05-17,"Academia,Industry",11000000000.0
+WeLM,WeChat AI,2023-05-16,Industry,10000000000.0
+OpenCALM,CyberAgent,2023-05-15,Industry,7000000000.0
+A.X (Adot) 39B,SK Telecom,2023-05-15,Industry,39000000000.0
+LMRec,"NAVER,Naver AI Lab",2023-05-13,"Industry,Industry",210000000.0
+InstructBLIP,"Salesforce Research,Hong Kong University of Science and Technology (HKUST),Nanyang Technological University",2023-05-11,"Industry,Academia,Academia",13000000000.0
+ESM-GearNet,"Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal,IBM Research,HEC Montreal,CIFAR AI Research",2023-05-11,"Academia,Academia,Industry,Academia,Research collective",650000000.0
+StarCoder,"Hugging Face,ServiceNow,Northeastern University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),Carnegie Mellon University (CMU),Johns Hopkins University,Leipzig University,ScaDS.AI,Queen Mary University of London,Roblox,Sea AI Lab,Technion - Israel Institute of Technology,Monash University,CSIRO,Data61,McGill University,Saama,University of British Columbia (UBC),Massachusetts Institute of Technology (MIT),Technical University of Munich,IBM,University of Vermont,UnfoldML,SAP,University of Notre Dame,Columbia University,New York University (NYU),University of Allahabad,Discover Dollar,Toloka,Telefonica,Stanford University,Weizmann Institute of Science,Alan Turing Institute,Wellesley College,EleutherAI,Forschungszentrum Julich",2023-05-09,"Industry,Industry,Academia,Academia,Academia,Academia,Academia,Academia,Industry,Academia,Academia,Government,Government,Academia,Academia,Academia,Academia,Industry,Academia,Industry,Academia,Academia,Academia,Academia,Industry,Industry,Industry,Academia,Academia,Government,Academia,Research collective,Government",15500000000.0
+ImageBind,Meta AI,2023-05-09,Industry,932000000.0
+MPT-7B,MosaicML,2023-05-05,Industry,7000000000.0
+Otter,Nanyang Technological University,2023-05-05,Academia,1300000000.0
+CodeGen2,Salesforce,2023-05-03,Industry,16000000000.0
+OpenLLaMA-13B,OpenLM Research,2023-05-01,Research collective,13000000000.0
+MosaicML Diffusion,Databricks,2023-04-28,Industry,1289952427.0
+WizardLM-7B,"Microsoft,Peking University",2023-04-24,"Industry,Academia",6700000000.0
+Falcon-7B,Technology Innovation Institute,2023-04-24,Government,7000000000.0
+ruGPT-3.5 13B,Sber,2023-04-24,"Industry,Government",13000000000.0
+MiniGPT4 (Vicuna finetune),King Abdullah University of Science and Technology (KAUST),2023-04-20,Academia,13000000000.0
+AlphaLink,"Technische Universitat Berlin,Research Cluster of Excellence,University of Edinburgh",2023-04-20,"Academia,Research collective,Academia",93000000.0
+MOSS-Moon-003,Fudan University,2023-04-19,Academia,16000000000.0
+LLaVA,"University of Wisconsin Madison,Microsoft Research,Columbia University",2023-04-17,"Academia,Industry,Academia",13000000000.0
+BELLE-LLaMA-EXT-7B,KE Holdings Inc. (“Beike”),2023-04-16,Industry,7000000000.0
+OpenCLIP ViT-H-14-378-quickgelu,Massachusetts Institute of Technology (MIT),2023-04-16,Academia,986710000.0
+Suno Bark Model,Suno,2023-04-15,Industry,300000000.0
+DINOv2,"Facebook AI Research,INRIA",2023-04-14,"Industry,Academia",1140000000.0
+HuaTuo,Harbin Institute of Technology,2023-04-14,Academia,7000000000.0
+Dolly 2.0-12b,Databricks,2023-04-12,Industry,12000000000.0
+Incoder-6.7B,"Facebook AI Research,University of Washington,University of California (UC) Berkeley,Carnegie Mellon University (CMU),Toyota Technological Institute at Chicago",2023-04-09,"Industry,Academia,Academia,Academia,Academia",6700000000.0
+gLM,Harvard University,2023-04-08,Academia,1000000000.0
+DiffDock-PP,"Technical University of Munich,Massachusetts Institute of Technology (MIT)",2023-04-08,"Academia,Academia",1620000.0
+Cerebras-GPT-13B,Cerebras Systems,2023-04-06,Industry,13000000000.0
+Segment Anything Model,Meta AI,2023-04-05,Industry,636000000.0
+BELLE-7B-0.2M,KE Holdings Inc. (“Beike”),2023-04-05,Industry,7000000000.0
+BELLE-7B-1M,KE Holdings Inc. (“Beike”),2023-04-05,Industry,7000000000.0
+BELLE-7B-2M,KE Holdings Inc. (“Beike”),2023-04-05,Industry,7000000000.0
+Pythia-12b,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",12000000000.0
+Pythia-2.8b,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",2800000000.0
+Pythia-6.9b,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",6900000000.0
+Pythia-160m,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",160000000.0
+Pythia-1b,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",1000000000.0
+Pythia-1.4b,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",1400000000.0
+Pythia-70m,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",70000000.0
+Pythia-410m,"EleutherAI,Booz Allen Hamilton, McLean,University of Cambridge,Indraprastha Institute of Information Technology
+Delhi,Stability AI,datasaur.ai,University of Amsterdam",2023-04-03,"Research collective,Industry,Academia,Academia,Industry,Industry,Academia",410000000.0
+Vicuna-13B v0,"Large Model Systems Organization,University of California (UC) Berkeley",2023-03-30,"Academia,Academia",13000000000.0
+Vicuna-7B v0,"Large Model Systems Organization,University of California (UC) Berkeley",2023-03-30,"Academia,Academia",7000000000.0
+VideoMAE V2,"Nanjing University,Shenzhen Institute of Advanced Technology,Shanghai AI Lab",2023-03-29,"Academia,Academia",1000000000.0
+ERNIE-ViLG 2.0,"Baidu,Wuhan University of Science and Technology",2023-03-28,"Industry,Academia",24000000000.0
+SigLIP 400M,Google DeepMind,2023-03-27,Industry,400000000.0
+EVA-CLIP (EVA-02-CLIP-E/14+),"Beijing Academy of Artificial Intelligence / BAAI,Huazhong University of Science and Technology",2023-03-27,"Academia,Academia",5000000000.0
+BELLE-7B-0.6M,KE Holdings Inc. (“Beike”),2023-03-26,Industry,7000000000.0
+CPM-Bee,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,ModelBest,OpenBMB (Open Lab for Big Model Base)",2023-03-24,"Academia,Academia,Industry",10000000000.0
+minChatGPT,Stanford University,2023-03-24,Academia,1639000000.0
+Sparse Wide GPT-3 Small,Cerebras Systems,2023-03-21,Industry,1300000000.0
+LEP-AD,"King Abdullah University of Science and Technology (KAUST),Karolinska Institute",2023-03-15,"Academia,Academia",3007381000.0
+Alpaca,Stanford University,2023-03-13,Academia,7000000000.0
+Pythia-Chat-Base-7B-v0.16,Together,2023-03-08,Industry,7000000000.0
+VALL-E X,Microsoft,2023-03-07,Industry,700000000.0
+AudioGen,"Meta AI,Hebrew University of Jerusalem",2023-03-05,"Industry,Academia",1000000000.0
+Flan UL2,Google Brain,2023-03-03,Industry,19500000000.0
+DiT-XL/2,"New York University (NYU),University of California (UC) Berkeley",2023-03-02,"Academia,Academia",675000000.0
+Palmyra Large 20B,Writer,2023-03-01,Industry,20000000000.0
+MengziGPT-General-7B,Langboat,2023-03-01,Industry,7000000000.0
+Kosmos-1,Microsoft,2023-03-01,Industry,1600000000.0
+CodeGen-Mono 16.1B,Salesforce,2023-02-27,Industry,16100000000.0
+LLaMA-13B,Meta AI,2023-02-27,Industry,13000000000.0
+LLaMA-33B,Meta AI,2023-02-27,Industry,32500000000.0
+LLaMA-7B,Meta AI,2023-02-24,Industry,6700000000.0
+Hyena-3-slim,"Stanford University,University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2023-02-21,"Academia,Academia,Academia",125000000.0
+Hyena 1.3B,"Stanford University,University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2023-02-21,"Academia,Academia,Academia",1300000000.0
+Hyena-2 355M,"Stanford University,University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2023-02-21,"Academia,Academia,Academia",355000000.0
+Hyena-2 153M,"Stanford University,University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2023-02-21,"Academia,Academia,Academia",153000000.0
+E-SPA,"University of Oxford,DeepMind",2023-02-20,"Academia,Industry",243000000.00000003
+BASIC-L + Lion,"Google,University of California Los Angeles (UCLA)",2023-02-13,"Industry,Academia",3070000000.0
+ViT-22B,Google,2023-02-10,Industry,21743000000.0
+ToolFormer,Meta AI,2023-02-09,Industry,6700000000.0
+CD-GraB (WT103),Cornell University,2023-02-02,Academia,6846080.0
+Flan T5-XXL + BLIP-2,Salesforce Research,2023-01-30,Industry,12100000000.0
+BLIP-2 (Q-Former),Salesforce Research,2023-01-30,Industry,1480000000.0
+Genie-SCOPe (bio),Columbia University,2023-01-29,Academia,4100000.0
+DDPM-IP (CelebA),Utrecht University,2023-01-27,Academia,295000000.0
+MusicLM,Google,2023-01-26,Industry,860000000.0
+Moxiaoxian,,2023-01-25,,3500000000.0
+GPT-2+Active-SGD (WT2),University of Montreal / Université de Montréal,2023-01-24,Academia,124000000.0
+Adaptive Agent,DeepMind,2023-01-18,Industry,533000000.0
+Ankh_large,"Technical University of Munich,Columbia University",2023-01-16,"Academia,Academia",1900000000.0
+Ankh_base,"Technical University of Munich,Columbia University",2023-01-16,"Academia,Academia",740000000.0
+Nucleotide Transformer,"Nvidia,Technical University of Munich,InstaDeep",2023-01-15,"Industry,Academia,Industry",2500000000.0
+DreamerV3,"DeepMind,University of Toronto",2023-01-10,"Industry,Academia",200000000.0
+SantaCoder,"Hugging Face,ServiceNow,Massachusetts Institute of Technology (MIT),Wellesley College,Saama,EleutherAI,Huawei Noah's Ark Lab,Carnegie Mellon University (CMU)",2023-01-09,"Industry,Industry,Academia,Academia,Research collective,Industry,Academia",1100000000.0
+VALL-E,Microsoft,2023-01-05,Industry,353000000.0
+SparseOPT-13B,Institute of Science and Technology Austria (ISTA),2023-01-02,Academia,13000000000.0
+SparseOPT-30B,Institute of Science and Technology Austria (ISTA),2023-01-02,Academia,30000000000.0
+Hybrid H3-2.7B,"Stanford University,University at Buffalo",2022-12-28,"Academia,Academia",2700000000.0
+Hybrid H3-125M,"Stanford University,University at Buffalo",2022-12-28,"Academia,Academia",125000000.0
+Hybrid H3-355M,"Stanford University,University at Buffalo",2022-12-28,"Academia,Academia",355000000.0
+Hybrid H3-1.3B,"Stanford University,University at Buffalo",2022-12-28,"Academia,Academia",1300000000.0
+CaLM,University of Oxford,2022-12-19,Academia,86000000.0
+RT-1,Google,2022-12-13,Industry,35000000.0
+Transformer-XL + FWL,Google Research,2022-12-05,Industry,256999999.99999997
+Whisper v2,OpenAI,2022-12-05,Industry,1550000000.0
+Vega v2,"Wuhan University,JD Explore Academy,Shanghai AI Lab,Nanyang Technological University,Washington University in St Louis,Chongqing University of Posts and Telecommunications,University of Sydney",2022-12-04,"Academia,Academia,Academia,Academia,Academia,Academia",6000000000.0
+Transformer + GFM,Nanjing University,2022-12-01,Academia,185200000.0
+ZymCTRL,"Basecamp Research,Friedrich-Alexander-Universität,University of Girona",2022-12-01,"Industry,Academia,Academia",738000000.0
+ALM 1.0,Beijing Academy of Artificial Intelligence / BAAI,2022-11-28,Academia,335000000.0
+CLUE,"Naver Clova,Naver AI Lab",2022-11-22,"Industry,Industry",160000000.0
+AR-LDM,"Alibaba,University of Waterloo,Vector Institute",2022-11-20,"Industry,Academia,Academia",1500000000.0
+Fusion in Encoder,Samsung,2022-11-18,Industry,330000000.0
+Luminous Sparse,"Aleph Alpha,Graphcore",2022-11-16,"Industry,Industry",2600000000.0
+EVA-01,"Beijing Academy of Artificial Intelligence / BAAI,Huazhong University of Science and Technology,Zhejiang University (ZJU),Beijing Institute of Technology",2022-11-14,"Academia,Academia,Academia,Academia",1011000000.0
+InternImage,"Shanghai AI Lab,Tsinghua University,Nanjing University,SenseTime,Chinese University of Hong Kong (CUHK)",2022-11-10,"Academia,Academia,Academia,Industry,Academia",1080000000.0
+Mogrifier RLSTM (WT2),DeepMind,2022-11-03,Industry,35000000.0
+Mogrifier RLSTM (PTB),DeepMind,2022-11-03,Industry,24000000.0
+mT0-13B,"Hugging Face,BigScience",2022-11-03,"Industry,Research collective",13000000000.0
+eDiff-I,Nvidia,2022-11-02,Industry,9100000000.0
+Taiyi-Stable Diffusion,IDEA CCNL,2022-10-31,Academia,1000000000.0
+retrieval-quality-kNN-LMs,University of Massachusetts Amherst,2022-10-28,Academia,247000000.00000003
+ADP-FAIRSEQ + NGRAMRES,"Nara Institute of Science and Technology,Chinese University of Hong Kong (CUHK),Tsinghua University",2022-10-26,"Academia,Academia,Academia",247000000.0
+XY-LENTXL,Microsoft,2022-10-26,Industry,2000000000.0
+Verbatim Memory Transformer (182M),"Johns Hopkins University,New York University (NYU)",2022-10-24,"Academia,Academia",182000000.0
+Verbatim Memory Transformer (117M),"Johns Hopkins University,New York University (NYU)",2022-10-24,"Academia,Academia",117000000.0
+Verbatim Memory Transformer (108M),"Johns Hopkins University,New York University (NYU)",2022-10-24,"Academia,Academia",107700000.0
+Tk-Instruct,"University of Washington,Arizona State University,Allen Institute for AI",2022-10-24,"Academia,Academia,Research collective",11000000000.0
+Flan-T5 11B,Google,2022-10-20,Industry,11000000000.0
+GPT-2 + Progressive LRD,"Huawei,Huawei Noah's Ark Lab",2022-10-12,"Industry,Industry",31000000.0
+GenSLM,"University of Chicago,Nvidia,Harvard University,Cerebras Systems,Technical University of Munich,California Institute of Technology",2022-10-11,"Academia,Industry,Academia,Industry,Academia,Academia",25000000000.0
+TPM-LVD,University of California Los Angeles (UCLA),2022-10-10,Academia,1120000000.0
+Decaying Fast Weights Transformer (WT-103),Jenni,2022-10-09,Industry,242000000.0
+Phenaki,"University College London (UCL),University of Michigan,Google Brain",2022-10-05,"Academia,Academia,Industry",1800000000.0
+Imagen Video,Google Brain,2022-10-05,Industry,11600000000.0
+VRNS-RNN-3-3-5,University of Notre Dame,2022-10-04,Academia,1500000.0
+DiffDock,Massachusetts Institute of Technology (MIT),2022-10-04,Academia,20240000.0
+NMST+GPT-2,New York University (NYU),2022-10-03,Academia,124000000.0
+CPM-Ant,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,ModelBest,OpenBMB (Open Lab for Big Model Base)",2022-09-22,"Academia,Academia,Industry",10000000000.0
+Whisper,OpenAI,2022-09-21,Industry,1550000000.0
+DistilProtBert,Bar-Ilan University,2022-09-18,Academia,230000000.0
+CLIP ViT-H/14 - LAION-2B,LAION,2022-09-15,Research collective,986000000.0
+NeMO Megatron GPT 20B,Nvidia,2022-09-15,Industry,20000000000.0
+PaLI,Google,2022-09-14,Industry,16900000000.0
+BEIT-3,Microsoft,2022-08-22,Industry,1900000000.0
+Luminous-extended,Aleph Alpha,2022-08-15,Industry,30000000000.0
+Luminous-base,Aleph Alpha,2022-08-15,Industry,13000000000.0
+PeTriBERT,"University of Montpellier,BionomeeX",2022-08-13,"Academia,Industry",40000000.0
+FastSpeech 2,"Zhejiang University (ZJU),Microsoft Research Asia",2022-08-08,"Academia,Industry",27000000.0
+SGPT BE 5.8B,Peking University,2022-08-05,Academia,5800000000.0
+AlexaTM 20B,Amazon,2022-08-02,Industry,19750000000.0
+ProtGPT2,University of Bayreuth,2022-07-27,Academia,738000000.0
+GPT-NeoX-Japanese,Abeja,2022-07-27,Industry,2700000000.0
+OmegaPLM,"Massachusetts Institute of Technology (MIT),Westlake University",2022-07-22,"Academia,Academia",670000000.0
+ESM2-15B,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia",15000000000.0
+ESM2-3B,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia",3000000000.0
+ESM2-650M,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia",650000000.0
+ESM2-150M,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia",150000000.0
+ESM2-35M,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia",35000000.0
+ESM2-8M,"Meta AI,New York University (NYU),Stanford University,Massachusetts Institute of Technology (MIT)",2022-07-21,"Industry,Academia,Academia,Academia",8000000.0
+YuYan 11B,"Hong Kong Baptist University,NetEase",2022-07-15,"Academia,Industry",11000000000.0
+Transformer-XL + RMT,"Moscow Institute of Physics and Technology,AIRI Artificial Intelligence Research Institute",2022-07-14,"Academia,Research collective",247000000.00000003
+Rita-XLarge,"LightOn,Harvard University,University of Oxford",2022-07-14,"Industry,Academia,Academia",1200000000.0
+Delphi,"Allen Institute for AI,University of Washington",2022-07-12,"Research collective,Academia",11000000000.0
+BLOOM-7.1B,"Hugging Face,BigScience",2022-07-05,"Industry,Research collective",7070000000.0
+CodeT5-large,Salesforce,2022-07-05,Industry,770000000.0
+BLOOM-1.7B,"Hugging Face,BigScience",2022-07-05,"Industry,Research collective",1700000000.0
+BLOOM-560M,"Hugging Face,BigScience",2022-07-05,"Industry,Research collective",560000000.0
+BLOOM-1B,"Hugging Face,BigScience",2022-07-05,"Industry,Research collective",1000000000.0
+BLOOM-3B,"Hugging Face,BigScience",2022-07-05,"Industry,Research collective",3000000000.0
+ProGen2-xlarge,"Salesforce Research,Columbia University,Johns Hopkins University",2022-06-27,"Industry,Academia,Academia",6400000000.0
+ProGen2-base,"Salesforce Research,Columbia University,Johns Hopkins University",2022-06-27,"Industry,Academia,Academia",764000000.0
+GPT-SW3,"AI Sweden,RISE",2022-06-25,Academia,3500000000.0
+Parti,Google Research,2022-06-22,Industry,20000000000.0
+CodeGeeX,"Z.ai (Zhipu AI),Tsinghua University",2022-06-22,"Industry,Academia",13000000000.0
+OPT-2.7B (finetuned on PTB),Meta AI,2022-06-21,Industry,2700000000.0
+OPT-1.3B,Meta AI,2022-06-21,Industry,1300000000.0
+OPT-1.3B (finetuned on PTB),Meta AI,2022-06-21,Industry,1300000000.0
+OPT-2.7B (finetuned on WT2),Meta AI,2022-06-21,Industry,2700000000.0
+OPT-125M (finetuned),Meta AI,2022-06-21,Industry,125000000.0
+OPT-6.7B,Meta AI,2022-06-21,Industry,6700000000.0
+OPT-350M,Meta AI,2022-06-21,Industry,350000000.0
+OPT-2.7B,Meta AI,2022-06-21,Industry,2700000000.0
+OPT-125M (finetuned on PTB),Meta AI,2022-06-21,Industry,125000000.0
+OPT-30B,Meta AI,2022-06-21,Industry,30000000000.0
+OPT-1.3B (finetuned),Meta AI,2022-06-21,Industry,1300000000.0
+Unified-IO (XL),"Allen Institute for AI,University of Washington",2022-06-17,"Research collective,Academia",2925000000.0
+CoCa,Google Research,2022-06-14,Industry,2100000000.0
+EGRU (WT2),"Ruhr University Bochum,Technische Universität Dresden,University of London",2022-06-13,"Academia,Academia,Academia",74000000.0
+EGRU (PTB),"Ruhr University Bochum,Technische Universität Dresden,University of London",2022-06-13,"Academia,Academia,Academia",55000000.0
+LIMoE-H/14,Google,2022-06-06,Industry,5600000000.0
+DITTO,"Tsinghua University,Apple,Westlake University,Chinese University of Hong Kong (CUHK)",2022-06-06,"Academia,Industry,Academia,Academia",750000000.0
+CogVideo,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2022-05-29,"Academia,Academia",9400000000.0
+Tranception,"University of Oxford,Harvard Medical School,Cohere",2022-05-27,"Academia,Academia,Industry",700000000.0
+GPT-2 Medium (FlashAttention),"Stanford University,University at Buffalo",2022-05-27,"Academia,Academia",355000000.0
+TRIMELMext (247M),Princeton University,2022-05-25,Academia,247000000.00000003
+TRIMELMext (7M),Princeton University,2022-05-25,Academia,7000000.0
+TRIMELMlong (150M),Princeton University,2022-05-25,Academia,150000000.0
+Imagen,Google Brain,2022-05-23,Industry,7762000000.0
+Gato,DeepMind,2022-05-12,Industry,1180000000.0
+UL2,"Google Research,Google Brain",2022-05-10,"Industry,Industry",20000000000.0
+DeBERTaV3large + KEAR,Microsoft,2022-05-04,Industry,418000000.0
+Jurassic-X,AI21 Labs,2022-05-03,Industry,7000000000.0
+OPT-13B,Meta AI,2022-05-02,Industry,13000000000.0
+CogView2,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2022-04-28,"Academia,Academia",6000000000.0
+LaMemo,"Tsinghua University,NetEase,Oppo Mobile Telecommunications",2022-04-15,"Academia,Industry,Industry",151000000.0
+Sparse all-MLP,Meta AI,2022-04-14,Industry,9410000000.0
+Stable Diffusion (LDM-KL-8-G),"Runway,Ludwig Maximilian University of Munich,Heidelberg University",2022-04-13,"Industry,Academia,Academia",1450000000.0
+STT Conformer-Transducer XL,Nvidia,2022-04-12,Industry,600000000.0
+BERT-RBP,Waseda University,2022-04-07,Academia,110000000.0
+DALL·E 2,OpenAI,2022-04-06,Industry,3500000000.0
+Monarch-GPT-2-Medium,"Stanford University,University at Buffalo,University of Michigan",2022-04-01,"Academia,Academia,Academia",165000000.0
+Monarch-GPT-2-Small,"Stanford University,University at Buffalo,University of Michigan",2022-04-01,"Academia,Academia,Academia",72000000.0
+NoPos,"Tel Aviv University,University of Washington,Intel Labs,Meta AI",2022-03-30,"Academia,Academia,Industry,Industry",1300000000.0
+Make-A-Scene,Meta AI,2022-03-24,Industry,4000000000.0
+MemSizer (language modeling),"Meta AI,Chinese University of Hong Kong (CUHK)",2022-03-23,"Industry,Academia",357000000.0
+"Segatron-XL large, M=384 + HCP","Microsoft Research,University of Waterloo",2022-03-21,"Industry,Academia",256999999.99999997
+Transformer Large + HCP,"University of Waterloo,Microsoft Research",2022-03-21,"Academia,Industry",256999999.99999997
+"Segatron -XL base, M=150 + HCP","Microsoft Research,University of Waterloo",2022-03-21,"Industry,Academia",151000000.0
+ViT-G (model soup),"University of Washington,Columbia University,Google,Meta AI,Tel Aviv University",2022-03-10,"Academia,Academia,Industry,Industry,Academia",1843000000.0
+GPT3-6.7B + muP,"Microsoft,OpenAI",2022-03-07,"Industry,Industry",6700000000.0
+RQ-Transformer (LSUN-cat dataset),"Kakao,POSTECH",2022-03-03,"Industry,Academia",612000000.0
+RQ-Transformer (1.4B params ImageNet dataset),"Kakao,POSTECH",2022-03-03,"Industry,Academia",1388000000.0
+RQ-Transformer (3.8B params ImageNet dataset),"Kakao,POSTECH",2022-03-03,"Industry,Academia",3822000000.0
+Statement Curriculum Learning,OpenAI,2022-03-02,Industry,774000000.0
+DeepNet,Microsoft Research,2022-03-01,Industry,3200000000.0
+PolyCoder,Carnegie Mellon University (CMU),2022-02-26,Academia,2700000000.0
+ProteinBERT,"Hebrew University of Jerusalem,Ben-Gurion University of the Negev,Deep Trading",2022-02-10,"Academia,Academia,Industry",16000000.0
+GPT-NeoX-20B,EleutherAI,2022-02-09,Research collective,20000000000.0
+MaskGIT (ImageNet),Google Research,2022-02-08,Industry,227000000.0
+RETRO-7B,DeepMind,2022-02-07,Industry,7500000000.0
+InstructGPT 6B,OpenAI,2022-01-27,Industry,6000000000.0
+InstructGPT 1.3B,OpenAI,2022-01-27,Industry,1300000000.0
+InstructGPT 350M,OpenAI,2022-01-27,Industry,350000000.0
+Primer (GPT-3 XL-like 1.9B),Google Brain,2022-01-24,Industry,1900000000.0
+SPALM + RelationLM,"DeepMind,University of Oxford",2022-01-24,"Industry,Academia",124000000.0
+Transformer-XL + RelationLM,"DeepMind,University of Oxford",2022-01-24,"Industry,Academia",124000000.0
+OntoProtein,Zhejiang University (ZJU),2022-01-23,Academia,420000000.0
+AbLang (heavy sequences),University of Oxford,2022-01-22,Academia,355000000.0
+data2vec (language),Meta AI,2022-01-20,Industry,705134592.0
+data2vec (speech),Meta AI,2022-01-20,Industry,705134592.0
+data2vec (vision),Meta AI,2022-01-20,Industry,705134592.0
+Japanese-GPT-1B,rinna,2022-01-19,Industry,1300000000.0
+Detic,"Meta AI,University of Texas at Austin",2022-01-07,"Industry,Academia",88000000.0
+ERNIE-ViLG,Baidu,2021-12-31,Industry,10000000000.0
+Vespa,Technical University of Munich,2021-12-30,Academia,231000.0
+GLIDE,OpenAI,2021-12-20,Industry,3500000000.0
+Fairseq-dense 13B,Meta AI,2021-12-20,Industry,13000000000.0
+LDM-1.45B,"Heidelberg University,Runway",2021-12-20,"Academia,Industry",1450000000.0
+XGLM-7.5B,"Meta AI,Facebook AI Research",2021-12-20,"Industry,Industry",7500000000.0
+XGLM,Meta AI,2021-12-20,Industry,564000000.0
+HSO,Toyota Technological Institute at Chicago,2021-12-16,Academia,345000000.0
+Contriever,"Meta AI,University College London (UCL),PSL University,Université Grenoble Alpes",2021-12-16,"Industry,Academia,Academia,Academia",110000000.0
+LongT5,Google Research,2021-12-15,Industry,3000000000.0
+Engine-XL(NE),Boston University,2021-12-11,Academia,1500000000.0
+Engine-Base (NE),Boston University,2021-12-11,Academia,124000000.0
+Engine-Medium(NE),Boston University,2021-12-11,Academia,355000000.0
+Gopher (7.1B),DeepMind,2021-12-08,Industry,7100000000.0
+CTR-BERT,Amazon,2021-12-06,Industry,70000000.0
+T-NLRv5 XXL,Microsoft,2021-12-03,Industry,5400000000.0
+GPT-2-Medium+Pixelfly,"Stanford University,SambaNova Systems, Inc,Peking University,Adobe,University at Buffalo",2021-11-30,"Academia,Industry,Academia,Industry,Academia",202999999.99999997
+GPT-2-Small+Pixelfly,"Stanford University,SambaNova Systems, Inc,Peking University,Adobe,University at Buffalo",2021-11-30,"Academia,Industry,Academia,Industry,Academia",68000000.0
+NÜWA,"Microsoft Research,Peking University",2021-11-24,"Industry,Academia",870000000.0
+Florence,Microsoft,2021-11-22,Industry,893000000.0
+BASIC-L,Google,2021-11-19,Industry,3070000000.0
+Swin Transformer V2 (SwinV2-G),Microsoft Research Asia,2021-11-18,Industry,3000000000.0
+DeBERTaV3large,Microsoft Research,2021-11-18,Industry,418000000.0
+ESM1v,"Facebook AI Research,New York University (NYU),University of California (UC) Berkeley",2021-11-17,"Industry,Academia,Academia",650000000.0
+ViT-G/14 (LiT),Google Research,2021-11-15,Industry,3005000000.0
+A.X (Adot) 18B,SK Telecom,2021-11-15,Industry,18000000000.0
+KoGPT,Kakao,2021-11-12,Industry,6166502400.0
+Masked Autoencoders ViT-H,Facebook AI Research,2021-11-11,Industry,632000000.0
+Japanese dialog transformers,NTT Communication Science Laboratories,2021-11-09,Industry,1600000000.0
+GPT-2 (AMPS),University of California (UC) Berkeley,2021-11-08,Academia,1500000000.0
+GPT2+CoreLM+Fine-Tuning,Aristotle University of Thessaloniki,2021-11-04,Academia,132000000.0
+CodeT5-base,"Salesforce,Nanyang Technological University",2021-11-01,"Industry,Academia",220000000.0
+S4,Stanford University,2021-10-31,Academia,249000000.00000003
+Eve,"Harvard Medical School,University of Oxford",2021-10-27,"Academia,Academia",15010300.0
+PMLM-large,"Microsoft Research Asia,Nanyang Technological University,Xi’an Jiaotong University,Sun Yat-sen University",2021-10-21,"Industry,Academia,Academia,Academia",250000000.0
+base LM+GNN+kNN,"Shannon.AI,Nanjing University,Nanyang Technological University,Zhejiang University (ZJU)",2021-10-17,"Industry,Academia,Academia,Academia",274000000.0
+base LM+GNN (WT103),"Shannon.AI,Nanjing University,Nanyang Technological University,Zhejiang University (ZJU)",2021-10-17,"Industry,Academia,Academia,Academia",247000000.0
+PAGnol-XL,"LightOn,Laboratoire de Physique de l'Ecole Normale (LPENS),INRIA",2021-10-16,"Industry,Academia,Academia",1500000000.0
+GPT-2 (fine-tuned with HYDRA),University of California San Diego,2021-10-16,Academia,1540000000.0
+MGK 4 heads (medium),"FPT Software AI Center,University of California Los Angeles (UCLA),VinUniversity,Deezer Research,Rice University,University of Texas at Austin",2021-10-16,"Industry,Academia,Academia,Academia,Academia",90000000.0
+MGK 8 heads (small),"FPT Software AI Center,University of California Los Angeles (UCLA),VinUniversity,Deezer Research,Rice University,University of Texas at Austin",2021-10-16,"Industry,Academia,Academia,Academia,Academia",40000000.0
+T0-XXL,"Hugging Face,Brown University",2021-10-15,"Industry,Academia",11000000000.0
+KnGPT2,"Huawei Noah's Ark Lab,McGill University",2021-10-15,"Industry,Academia",83000000.0
+TOME,"University of Southern California,Google",2021-10-12,"Academia,Industry",220000000.0
+Turing ULRv5,Microsoft,2021-09-28,Industry,2200000000.0
+TrOCR,"Beihang University,Microsoft Research Asia",2021-09-21,"Academia,Industry",558000000.0
+PLATO-XL,Baidu,2021-09-20,Industry,11000000000.0
+MegaMolBART,Nvidia,2021-09-14,Industry,45000000.0
+NLM,"Carnegie Mellon University (CMU),University of California San Diego",2021-09-09,"Academia,Academia",247000512.0
+PermuteFormer,Peking University,2021-09-06,Academia,149697024.0
+RNS-RNN,University of Notre Dame,2021-09-05,Academia,5751892.0
+$\infty$-former (SM),"Universidade de Lisboa (ULisboa),DeepMind",2021-09-01,"Academia,Industry",124000000.0
+HJRSS,"University of Washington,Microsoft",2021-09-01,"Academia,Industry",16000000.0
+"ALiBi (L=3072, Lvalid = 3072)","University of Washington,Facebook AI Research,Allen Institute for AI",2021-08-27,"Academia,Industry,Research collective",1300000000.0
+XLMR-XXL,Facebook AI Research,2021-08-17,Industry,10700000000.0
+ProteinLM,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,Tencent",2021-08-17,"Academia,Academia,Industry",3000000000.0
+DNABERT,Northeastern University,2021-08-15,Academia,110000000.0
+"GPT-2 (1.5B, Curriculum Learning 45K)",Microsoft,2021-08-13,Industry,1500000000.0
+"GPT-2 (117M, SLW 110K)",Microsoft,2021-08-13,Industry,117000000.0
+Zidong Taichu,"Chinese Academy of Sciences,Wuhan AI Computing Center",2021-08-11,"Academia,Government",3200000000.0
+W2v-BERT,"Google Brain,Massachusetts Institute of Technology (MIT)",2021-08-07,"Industry,Academia",1000000000.0
+YOLOX-X,Megvii Inc,2021-08-06,Industry,99100000.0
+FMMformer (2-kernel fast weight + Band20),"University of California Los Angeles (UCLA),University of Utah",2021-08-05,"Academia,Academia",40000000.0
+6-Act Tether,"Facebook AI Research,Georgia Institute of Technology",2021-08-03,"Industry,Academia",5000000.0
+SEER,"Facebook AI Research,INRIA",2021-07-29,"Industry,Academia",1300000000.0
+GOAT,DeepMind,2021-07-27,Industry,3472816.0
+HuBERT,Facebook AI Research,2021-07-27,Industry,1000000000.0
+FNetAR Medium,X-Mechanics,2021-07-22,Research collective,34300000.0
+Codex,OpenAI,2021-07-07,Industry,12000000000.0
+ERNIE 3.0,Baidu,2021-07-05,Industry,10000000000.0
+GemNet-T (OC20),Technical University of Munich,2021-07-01,Academia,1900000.0
+DEQ-Transformer (Post-LN) + Jacobian Regularisation,"Carnegie Mellon University (CMU),Intel Labs",2021-06-28,"Academia,Industry",98000000.0
+Adaptive Input Transformer + RD,"Microsoft Research Asia,Soochow University",2021-06-28,"Industry,Academia",247000000.00000003
+CPM-2,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2021-06-24,"Academia,Academia",11000000000.0
+Fold2Seq,"IBM,Texas A&M",2021-06-24,"Industry,Academia",12427904.0
+EfficientNetV2-XL,"Google,Google Brain",2021-06-23,"Industry,Industry",208000000.0
+StyleGAN3-T,"Nvidia,Aalto University",2021-06-21,"Industry,Academia",2230000.0
+StyleGAN3-R,"Nvidia,Aalto University",2021-06-21,"Industry,Academia",1580000.0
+ALIGN,Google Research,2021-06-11,Industry,820000000.0
+Denoising Diffusion Probabilistic Models (LSUN Bedroom),University of California (UC) Berkeley,2021-06-11,Academia,256000000.0
+Delta RNN (+ full context),"IDSIA,SUPSI,King Abdullah University of Science and Technology (KAUST)",2021-06-11,"Academia,Academia,Academia",44600000.0
+DeBERTa,Microsoft,2021-06-10,Industry,1500000000.0
+CoAtNet,"Google,Google Research,Google Brain",2021-06-09,"Industry,Industry,Industry",2440000000.0
+EMDR,"Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),McGill University,DeepMind",2021-06-09,"Academia,Academia,Industry",440000000.0
+ViT-G/14,"Google Brain,Google Research",2021-06-08,"Industry,Industry",1843000000.0
+AFP+FPI (PTB),University of Sheffield,2021-06-04,Academia,2040000.0
+AFP+FPI (WT2),University of Sheffield,2021-06-04,Academia,13600000.0
+GPT2-Large+LHOPT,OpenAI,2021-06-02,Industry,760000000.0
+CODA,"The University of Hong Kong,Sun Yat-sen University,Shanghai AI Lab",2021-05-31,"Academia,Academia,Academia",246930000.0
+ByT5-XXL,"Google,Google Research",2021-05-28,"Industry,Industry",12900000000.0
+Transformer local-attention (NesT-B),"Google Cloud,Google Research",2021-05-26,"Industry,Industry",90100000.0
+CogView,"Tsinghua University,Alibaba DAMO Academy",2021-05-26,"Academia,Industry",4000000000.0
+ConSERT,"Meituan University,Beijing University of Posts and Telecommunications",2021-05-25,"Academia,Academia",340000000.0
+MedBERT,"Peng Cheng Laboratory,University of Texas at Houston",2021-05-20,"Academia,Academia",17000000.0
+ADM,OpenAI,2021-05-11,Industry,559000000.0
+ProtT5-XXL,"Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University",2021-05-04,"Academia,Industry,Government,Industry,Academia",11000000000.0
+ProtT5-XXL-BFD,"Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University",2021-05-04,"Academia,Industry,Government,Industry,Academia",11000000000.0
+ProtBERT-BFD,"Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology",2021-05-04,"Academia,Industry,Academia,Industry,Government",420000000.0
+ProtBERT-UniRef,"Technical University of Munich,Nvidia,Seoul National University,Google,Oak Ridge National Laboratory,Med AI Technology",2021-05-04,"Academia,Industry,Academia,Industry,Government",420000000.0
+ProtT5-XL-U50,"Technical University of Munich,Med AI Technology,Nvidia,Oak Ridge National Laboratory,Google,Seoul National University",2021-05-04,"Academia,Industry,Government,Industry,Academia",3000000000.0
+Transformer-XL + SIS,INRIA,2021-05-03,Academia,246000000.0
+GPT-J-6B,"EleutherAI,LAION",2021-05-01,"Research collective,Research collective",6053381344.0
+ViT + DINO,"INRIA,Facebook AI Research",2021-04-29,"Academia,Industry",85000000.0
+DiffQ Transformer (16L),Meta AI,2021-04-20,Industry,247000000.0
+PLUG,Alibaba,2021-04-19,Industry,27000000000.0
+Transformer-C,University of Massachusetts Amherst,2021-04-08,Academia,148000000.0
+TransfoRNN(d=1024)(2-layer) (WT2),Lenovo Research,2021-04-04,Industry,97600000.0
+TransfoRNN(d=1024)(2-layer) (PTB),Lenovo Research,2021-04-04,Industry,97600000.0
+T2R + Random Init,"University of Washington,Microsoft,DeepMind,Allen Institute for AI",2021-03-24,"Academia,Industry,Industry,Research collective",450000000.0
+T2R 75% + Pretrain (WT-103),"University of Washington,Microsoft,DeepMind",2021-03-24,"Academia,Industry,Industry",668893184.0
+T2R + Pretrain,"University of Washington,Microsoft,DeepMind",2021-03-24,"Academia,Industry,Industry",668893184.0
+Unicorn,Allen Institute for AI,2021-03-24,Research collective,11000000000.0
+GPT-Neo-2.7B,EleutherAI,2021-03-21,Research collective,2700000000.0
+GPT-Neo-2.7B (finetuned),EleutherAI,2021-03-21,Research collective,2700000000.0
+GPT-Neo-2.7B (finetuned on PTB),EleutherAI,2021-03-21,Research collective,2700000000.0
+GPT-Neo-125M,EleutherAI,2021-03-21,Research collective,125000000.0
+GPT-Neo-1.3B,EleutherAI,2021-03-21,Research collective,1300000000.0
+GPT-Neo-125M (finetuned),EleutherAI,2021-03-21,Research collective,125000000.0
+GPT-Neo-1.3B (finetuned),EleutherAI,2021-03-21,Research collective,1300000000.0
+GLM-10B,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,Massachusetts Institute of Technology (MIT),Shanghai Qi Zhi institute",2021-03-18,"Academia,Academia,Academia",10000000000.0
+GLM-2B,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,Massachusetts Institute of Technology (MIT)",2021-03-18,"Academia,Academia,Academia",2000000000.0
+GLM-10B-bidirectional,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,Massachusetts Institute of Technology (MIT)",2021-03-18,"Academia,Academia,Academia",10000000000.0
+GLM-10B-unidirectional,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI,Massachusetts Institute of Technology (MIT)",2021-03-18,"Academia,Academia,Academia",10000000000.0
+Very Deep VAEs (ImageNet-64),OpenAI,2021-03-16,Industry,125000000.0
+ResNet-RS,"Google Brain,University of California (UC) Berkeley",2021-03-13,"Industry,Academia",192000000.0
+AraELECTRA,American University of Beirut,2021-03-07,Academia,136000000.0
+Generative BST,Facebook AI Research,2021-03-05,Industry,9431810048.0
+DCTransformer (ImageNet),DeepMind,2021-03-05,Industry,736000000.0
+ProteinGAN,"Vilnius University,Chalmers University of Technology",2021-03-04,"Academia,Academia",60000000.0
+RFA-GATE-Gaussian-Stateful Big,"University of Washington,DeepMind,Allen Institute for AI,Hebrew University of Jerusalem,The University of Hong Kong",2021-03-03,"Academia,Industry,Research collective,Academia,Academia",242000000.0
+Wu Dao - Wen Hui,Beijing Academy of Artificial Intelligence / BAAI,2021-03-01,Academia,11300000000.0
+Wu Dao - Wen Lan,Beijing Academy of Artificial Intelligence / BAAI,2021-03-01,Academia,1000000000.0
+Meta Pseudo Labels,"Google Brain,Google AI",2021-03-01,"Industry,Industry",480000000.0
+M6-10B,"Tsinghua University,Alibaba",2021-03-01,"Academia,Industry",10000000000.0
+SRU++ Large,ASAPP,2021-02-24,Industry,234000000.0
+SRU++ Base,ASAPP,2021-02-24,Industry,148000000.0
+SRU++ Large only 2 attention layers (k=5) (WT103),ASAPP,2021-02-24,Industry,225000000.0
+Linear Transformer (large),IDSIA,2021-02-22,Academia,90000000.0
+Linear Transformer (small),"IDSIA,SUPSI",2021-02-22,"Academia,Academia",40000000.0
+Rational DQN Average,TU Darmstadt,2021-02-18,Academia,1683456.0
+MSA Transformer,"Facebook AI Research,University of California (UC) Berkeley,New York University (NYU)",2021-02-13,"Industry,Academia,Academia",100000000.0
+DLWP,"University of Washington,Microsoft Research",2021-02-09,"Academia,Industry",2676376.0
+Selfish-RNN (SNT-ASGD) Stacked LSTMs,"Eindhoven University of Technology,University of Twente",2021-01-22,"Academia,Academia",25200000.0
+Selfish-RNN (ON-LSTM),Eindhoven University of Technology,2021-01-22,Academia,25200000.0
+Selfish-RNN (SNT-ASGD)RHNs,Eindhoven University of Technology,2021-01-22,Academia,7600000.0
+Selfish-RNN (AWD-LSTM-MoS),Eindhoven University of Technology,2021-01-22,Academia,15600000.0
+DeiT-B,"Meta AI,Sorbonne University",2021-01-15,"Industry,Academia",86000000.0
+Wu Dao - Wen Yuan,Beijing Academy of Artificial Intelligence / BAAI,2021-01-11,Academia,2600000000.0
+BigSSL,"Google,Apple",2021-01-10,"Industry,Industry",8000000000.0
+DALL-E,OpenAI,2021-01-05,Industry,12000000000.0
+CLIP (ViT L/14@336px),OpenAI,2021-01-05,Industry,370000000.0
+CLIP (ResNet-50),OpenAI,2021-01-05,Industry,88600000.0
+Transformer-XL + AutoDropout (WT2),"Google Brain,Carnegie Mellon University (CMU)",2021-01-05,"Industry,Academia",35000000.0
+Transformer-XL + AutoDropout (PTB),Google Research,2021-01-05,Industry,24000000.0
+Subformer (122M),"National Institute of Advanced Industrial Science and Technology (AIST),University of Tokyo",2021-01-01,"Academia,Academia",122000000.0
+Subformer (83M),"University of Tokyo,National Institute of Advanced Industrial Science and Technology (AIST)",2021-01-01,"Academia,Academia",83000000.0
+Subformer (96M),"University of Tokyo,National Institute of Advanced Industrial Science and Technology (AIST)",2021-01-01,"Academia,Academia",96000000.0
+AraGPT2-Mega,American University of Beirut,2020-12-31,Academia,1500000000.0
+Shortformer,"University of Washington,Facebook AI Research,Allen Institute for AI",2020-12-31,"Academia,Industry,Research collective",247000000.0
+ERNIE-Doc (247M),Baidu,2020-12-31,Industry,247000000.00000003
+"ERNIE-Doc Base (151M, WT103)",Baidu,2020-12-31,Industry,151000000.0
+CT-MoS (WT2),"Google,National Tsing Hua University",2020-12-25,"Industry,Academia",45000000.0
+CT-MoS + DynamicEval (WT2),"National Tsing Hua University,Google",2020-12-25,"Academia,Industry",45000000.0
+CT-MoS (PTB),"National Tsing Hua University,Google",2020-12-25,"Academia,Industry",24000000.0
+CT-MoS + DynamicEval (PTB),"National Tsing Hua University,Google",2020-12-25,"Academia,Industry",24000000.0
+ESM1b,"Facebook AI Research,New York University (NYU)",2020-12-15,"Industry,Academia",652400000.0
+CPM-Large,"Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",2020-12-01,"Academia,Academia",2600000000.0
+AlphaFold 2,DeepMind,2020-11-30,Industry,93000000.0
+KEPLER,"Tsinghua University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),HEC,CIFAR AI Research,Princeton University,University of Montreal / Université de Montréal",2020-11-23,"Academia,Academia,Academia,Research collective,Academia,Academia",125000000.0
+AWD-FWM (WT2),"IDSIA,Microsoft Research",2020-11-16,"Academia,Industry",37000000.0
+AWD-FWM (PTB),"IDSIA,Microsoft Research",2020-11-16,"Academia,Industry",24000000.0
+CPCProt,University of Toronto,2020-11-10,Academia,1700000.0
+SimCLRv2,Google Brain,2020-10-26,Industry,795000000.0
+ChemBERTa,"University of Toronto,Reverie Labs,DeepChem",2020-10-23,"Academia,Industry,Industry",125000000.0
+ViT-Huge/14,"Google Brain,Google Research",2020-10-22,"Industry,Industry",632000000.0
+wave2vec 2.0 LARGE,Facebook,2020-10-22,Industry,317000000.0
+ViT-Base/32,Google Brain,2020-10-22,Industry,86000000.0
+GBERT-Large,"deepset,Bayerische Staatsbibliothek Muenchen",2020-10-21,"Industry,Government",335000000.0
+German ELECTRA Large,"deepset,Bayerische Staatsbibliothek Muenchen",2020-10-21,"Industry,Government",335000000.0
+Conformer + Wav2vec 2.0 + Noisy Student,"Google,Google Research,Google Brain",2020-10-20,"Industry,Industry,Industry",1000000000.0
+mT5-XXL,"Google,Google Research",2020-10-20,"Industry,Industry",13000000000.0
+TinyBert,"Huazhong University of Science and Technology,Huawei Noah's Ark Lab,Huawei",2020-10-16,"Academia,Industry,Industry",67000000.0
+Memformer (4 encoder + 16 decoder),"UC Davis,Westlake University,Facebook AI",2020-10-14,"Academia,Academia,Industry",76200000.0
+LUKE,"University of Washington,National Institute of Informatics",2020-10-02,Academia,483000000.0
+Frage-AWD-LSTM-MemoryAug-NeuralCache (WT2),"Johns Hopkins University,Xiaomi Corp",2020-09-29,"Academia,Industry",33000000.0
+Frage-AWD-LSTM-MemoryAug-NeuralCache (PTB),"Johns Hopkins University,Xiaomi Corp",2020-09-29,"Academia,Industry",24000000.0
+LSTM-MemoryAug (WT2),"Johns Hopkins University,Xiaomi Corp",2020-09-29,"Academia,Industry",28500000.0
+LSTM-MemoryAug (PTB),"Johns Hopkins University,Xiaomi Corp",2020-09-29,"Academia,Industry",13300000.0
+Integer Transformer,"Northeastern University (China),NiuTrans Research,Chinese Academy of Sciences",2020-09-17,"Academia,Academia",247000000.00000003
+ProBERTa,"University of Illinois Urbana-Champaign (UIUC),Reed College",2020-09-01,"Academia,Academia",44000000.0
+ESM1-670M (UR50/S),"Facebook AI Research,New York University (NYU)",2020-08-31,"Industry,Academia",669200000.0
+ESM1-670M (UR50/D),"Facebook AI Research,New York University (NYU)",2020-08-31,"Industry,Academia",669200000.0
+ESM1-670M (UR100),"Facebook AI Research,New York University (NYU)",2020-08-31,"Industry,Academia",669200000.0
+ESM1-85M,"Facebook AI Research,New York University (NYU)",2020-08-31,"Industry,Academia",85100000.0
+ESM1-43M,"Facebook AI Research,New York University (NYU)",2020-08-31,"Industry,Academia",42600000.0
+Transformer+Recurrent Windows of Context,"Toyota Technological Institute at Chicago,University of Chicago",2020-08-16,"Academia,Academia",124000000.0
+ERNIE-GEN (large),Baidu,2020-08-06,Industry,340000000.0
+DeLighT,"University of Washington,Allen Institute for AI,Facebook AI Research",2020-08-03,"Academia,Research collective,Industry",99000000.0
+mBART-50,Facebook AI,2020-08-02,Industry,610000000.0
+EfficientDet,Google Brain,2020-07-27,Industry,77000000.0
+1-layer-LSTM,Harvard University,2020-07-13,Academia,86500000.0
+GShard (dense),Google,2020-06-30,Industry,2300000000.0
+GPT-3 6.7B,OpenAI,2020-06-22,Industry,6660000000.0
+GPT-3 XL,OpenAI,2020-06-22,Industry,1320000000.0
+GPT-3 Small,OpenAI,2020-06-22,Industry,125000000.0
+GPT-3 Medium,OpenAI,2020-06-22,Industry,356000000.0
+GPT-3 Large,OpenAI,2020-06-22,Industry,760000000.0
+GPT-3 2.7B,OpenAI,2020-06-22,Industry,2650000000.0
+GPT-3 13B,OpenAI,2020-06-22,Industry,12850000000.0
+iGPT-XL,OpenAI,2020-06-17,Industry,6801000000.0
+iGPT-L,OpenAI,2020-06-17,Industry,1362000000.0
+Transformer-XL+AdamP,"Naver AI Lab,Naver Clova",2020-06-15,"Industry,Industry",256999999.99999997
+Transformer-XL+WN+AdamP,"Naver AI Lab,Naver Clova",2020-06-15,"Industry,Industry",256999999.99999997
+SqueezeBERT,University of California (UC) Berkeley,2020-06-10,Academia,51100000.0
+6-Layer-Tensor-Transformer+AdaHessian,"NERSC, Lawrence Berkeley National Laboratory,University of California (UC) Berkeley",2020-06-01,"Government,Academia",85500000.0
+GPT3-6.7B (rerun of original),"Microsoft,OpenAI",2020-05-28,"Industry,Industry",6700000000.0
+DETR,Facebook,2020-05-26,Industry,60000000.0
+Retrieval-Augmented Generator,"Facebook,New York University (NYU),University College London (UCL)",2020-05-22,"Industry,Academia,Academia",626000000.0
+rTop-k(distributed setting),Stanford University,2020-05-21,Academia,69000000.0
+Specter,"Allen Institute for AI,University of Washington",2020-05-20,"Research collective,Academia",110000000.0
+Decay RNN,Indian Institute of Technology Delhi,2020-05-17,Academia,1400000.0
+Conformer,Google,2020-05-16,Industry,118800000.0
+ONLSTM-SYD,"Westlake University,Institute for Advanced Study,McGill University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),CIFAR AI Research,University of Montreal / Université de Montréal",2020-05-12,"Academia,Academia,Academia,Academia,Research collective,Academia",25000000.0
+ContextNet,Google,2020-05-07,Industry,112700000.0
+NAS+ESS (156M),"Northeastern University (China),Chinese Academy of Sciences,NiuTrans Research,Kingsoft",2020-05-06,"Academia,Academia,Industry",156000000.0
+NAS+ESS (23M),"Northeastern University (China),NiuTrans Research,Kingsoft",2020-05-06,"Academia,Industry",23000000.0
+UnifiedQA,"Allen Institute for AI,University of Washington",2020-05-02,"Research collective,Academia",11000000000.0
+"Segatron XL large, M=384","University of Waterloo,Peking University,RSVP.ai",2020-04-30,"Academia,Academia,Industry",256999999.99999997
+"Segatron XL base, M=384","University of Waterloo,RSVP.ai,Peking University",2020-04-30,"Academia,Industry,Academia",257000000.0
+Once for All,"MIT-IBM Watson AI Lab,Massachusetts Institute of Technology (MIT),IBM",2020-04-29,"Academia,Industry,Academia,Industry",7700000.0
+CURL,University of California (UC) Berkeley,2020-04-08,Academia,907264.0
+MobileBERT,"Carnegie Mellon University (CMU),Google Brain",2020-04-06,"Academia,Industry",25300000.0
+DiffStk-MRNN,"Pennsylvania State University,Rochester Institute of Technology",2020-04-04,"Academia,Academia",1010000.0
+AraBERT,American University of Beirut,2020-03-30,Academia,110000000.0
+AraBERT LArge v2,American University of Beirut,2020-03-30,Academia,371000000.0
+MetNet,Google,2020-03-24,Industry,225000000.0
+ELECTRA,"Stanford University,Google,Google Brain",2020-03-23,"Academia,Industry,Industry",335000000.0
+Tensor-Transformer(1core)+PN (WT103),University of California (UC) Berkeley,2020-03-17,Academia,85300000.0
+WDC20 / DLWP,"University of Washington,Microsoft Research",2020-03-15,"Academia,Industry",672080.0
+ProGen,"Salesforce Research,Stanford University",2020-03-13,"Industry,Academia",1200000000.0
+Routing Transformer (WT-103),Google Research,2020-03-12,Industry,79500000.0
+TransformerXL + spectrum control,"University of California Los Angeles (UCLA),JD.com",2020-03-11,"Academia,Industry",151000000.0
+LSTM-3-layer+Gadam,"University of Oxford,University of Bristol,University of Cambridge",2020-03-02,"Academia,Academia,Academia",24000000.0
+TCAN (WT2),"Nanjing University,Ant Group",2020-02-28,"Academia,Industry",33000000.0
+TCAN (PTB),Ant Group,2020-02-28,Industry,13000000.0
+Feedback Transformer,"LORIA,University of Lorraine,Facebook AI Research",2020-02-21,"Academia,Academia,Industry",126000000.0
+FFN SwiGLU,Google,2020-02-14,Industry,220000000.0
+SimCLR,Google Brain,2020-02-13,Industry,375000000.0
+Turing-NLG,Microsoft,2020-02-13,Industry,17000000000.0
+ALBERT-xxlarge,"Toyota Technological Institute at Chicago,Google",2020-02-09,"Academia,Industry",235000000.0
+Perceiver IO (optical flow),DeepMind,2020-02-08,Industry,27900000.0
+TaLK Convolution,Carleton University,2020-02-08,Academia,240000000.0
+Theseus 6/768,"University of California San Diego,Beihang University,Microsoft",2020-02-07,"Academia,Academia,Industry",66000000.0
+Meena,Google Brain,2020-01-28,Industry,2600000000.0
+AlphaFold,DeepMind,2020-01-15,Industry,16340840.0
+"MicroNet (Adaptive, Cache)","Massachusetts Institute of Technology (MIT),Harvard University",2020-01-01,"Academia,Academia",8300000.000000001
+Big Transfer (BiT-L),Google Brain,2019-12-24,Industry,928000000.0
+Big Transfer (BiT-M),Google Brain,2019-12-24,Industry,928000000.0
+SeqVec,Technical University of Munich,2019-12-17,Academia,93000000.0
+OpenAI Five,OpenAI,2019-12-13,Industry,159000000.0
+OpenAI Five Rerun,OpenAI,2019-12-13,Industry,159000000.0
+MMLSTM (WT-103),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,"Academia,Academia",75000000.0
+MMLSTM (WT-2),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,"Academia,Academia",32300000.0
+MMLSTM (PTB),"Beijing University of Posts and Telecommunications,University of West London",2019-12-05,"Academia,Academia",21300000.0
+StyleGAN2,"Nvidia,Aalto University",2019-12-03,"Industry,Academia",30000000.0
+bRSM + cache,"Numenta,Incubator 491",2019-12-02,"Industry,Industry",2550000.0
+Transformer-XL DeFINE (141M),"University of Washington,Allen Institute for AI",2019-11-27,"Academia,Research collective",141000000.0
+Transformer-XL DeFINE (107M),University of Washington,2019-11-27,Academia,107370000.0
+Adaptive LSTM + DeFINE,University of Washington,2019-11-27,Academia,48690000.0
+AWD-LSTM + DeFINE,University of Washington,2019-11-27,Academia,20000000.0
+FastSpeech,"Zhejiang University (ZJU),Microsoft Research",2019-11-20,"Academia,Industry",30100000.0
+MuZero,DeepMind,2019-11-19,Industry,36864000.0
+Transformer - LibriVox + Decoding/Rescoring,Facebook,2019-11-19,Industry,296000000.0
+MoCo,Facebook AI,2019-11-13,Industry,375000000.0
+Noisy Student (L2),"Carnegie Mellon University (CMU),Google",2019-11-11,"Academia,Industry",480000000.0
+Sandwich Transformer,"Allen Institute for AI,Facebook AI Research",2019-11-10,"Research collective,Industry",209000000.0
+CamemBERT,"Facebook,INRIA,Sorbonne University",2019-11-10,"Industry,Academia,Academia",335000000.0
+Self-Attention and Convolutional Layers,Ecole Polytechnique F´ed´erale de Lausanne (EPFL),2019-11-08,Academia,29500000.0
+XLM-RoBERTa,Facebook AI,2019-11-05,Industry,550000000.0
+Base LM + kNN LM + Continuous Cache,"Stanford University,Facebook AI Research",2019-11-01,"Academia,Industry",247000000.00000003
+AlphaStar,DeepMind,2019-10-30,Industry,139000000.0
+BART-large,Facebook AI,2019-10-29,Industry,406291456.0
+Amended-DARTS,"Tsinghua University,Huawei,Tongji University",2019-10-25,"Academia,Industry,Academia",23000000.0
+T5-3B,Google,2019-10-23,Industry,2800000000.0
+T5-11B,Google,2019-10-23,Industry,11000000000.0
+LSTM(large)+Sememe+cell,"Tsinghua University,Beijing University of Posts and Telecommunications,Huawei Noah's Ark Lab",2019-10-20,"Academia,Academia,Industry",48000000.0
+LSTM(medium)+Sememe+cell (WT2),"Tsinghua University,Beijing University of Posts and Telecommunications,Huawei Noah's Ark Lab",2019-10-20,"Academia,Academia,Industry",24000000.0
+RMSNorm (Transformer-base),"University of Edinburgh,University of Zurich",2019-10-16,"Academia,Academia",65000000.0
+Rubik's cube ADR robot,OpenAI,2019-10-15,Industry,27769565.0
+dense-IndRNN+dynamic eval,"Shandong University,University of Wollongong",2019-10-11,"Academia,Academia",44100000.0
+AlphaX-1,"Facebook AI Research,Brown University",2019-10-02,"Industry,Academia",5400000.0
+DistilBERT,Hugging Face,2019-10-02,Industry,66000000.0
+ALBERT,"Toyota Technological Institute at Chicago,Google Research",2019-09-26,"Academia,Industry",18000000.0
+Adaptive Inputs + LayerDrop,"Facebook AI Research,LORIA",2019-09-25,"Industry,Academia",423000000.00000006
+Transformer-XL+AdamGapAware(GA),Technion - Israel Institute of Technology,2019-09-24,Academia,256999999.99999997
+Megatron-BERT,Nvidia,2019-09-17,Industry,3900000000.0
+Megatron-LM (8.3B),Nvidia,2019-09-17,Industry,8300000000.0
+Hide and Seek,OpenAI,2019-09-17,Industry,1600000.0
+Megatron-LM (2.5B),Nvidia,2019-09-17,Industry,2500000000.0
+Megatron-LM (355M),Nvidia,2019-09-17,Industry,355000000.0
+Megatron-LM (1.2B),Nvidia,2019-09-17,Industry,1200000000.0
+ResNet-152 + ObjectNet,Massachusetts Institute of Technology (MIT),2019-09-06,Academia,38000000.0
+"Mogrifier (d2, MoS2, MC) + dynamic eval","DeepMind,University of Oxford",2019-09-04,"Industry,Academia",35000000.0
+"Mogrifier (d2, MC) + dynamic eval",DeepMind,2019-09-04,Industry,24000000.0
+UDSMProt,Fraunhofer Heinrich Hertz Institute,2019-09-04,Research collective,28303800.0
+"DEQ-Transformer (Medium, Adaptive Embedding)","Carnegie Mellon University (CMU),Intel Labs",2019-09-03,"Academia,Industry",110000000.00000001
+DEQ-TrellisNet (PTB),"Carnegie Mellon University (CMU),Intel Labs",2019-09-03,"Academia,Industry",24000000.0
+DEQ-TrellisNet (WT-103),"Carnegie Mellon University (CMU),Intel Labs",2019-09-03,"Academia,Industry",180000000.0
+LSTM-Large+Behaviorial-Gating,University of Southern California,2019-08-31,Academia,67000000.0
+AWD-LSTM+Behaviorial-Gating,University of Southern California,2019-08-31,Academia,27000000.0
+LSTM-Medium+Behaviorial-Gating (PTB),University of Southern California,2019-08-31,Academia,20000000.0
+L_UL-seq,"New York University (NYU),Facebook AI Research,CIFAR AI Research",2019-08-12,"Academia,Industry,Research collective",247000000.00000003
+EN^2AS with performance reward,"Beijing Institute of Technology,University of Technology Sydney,Monash University",2019-07-22,"Academia,Academia,Academia",23000000.0
+LSTM+Adam+Lookahead,University of Toronto,2019-07-19,Academia,7190000.0
+RNN + char4-MS-vec,"NTT Communication Science Laboratories,Tohoku University",2019-07-17,"Industry,Academia",225999999.99999997
+RNN + char3-MS-vec,"NTT Communication Science Laboratories,Tohoku University",2019-07-16,"Industry,Academia",175000000.0
+R-Transformer,"Michigan State University,TAL Education Group (Xueersi)",2019-07-12,"Academia,Industry",15800000.0
+BigBiGAN,Google,2019-07-04,Industry,86000000.0
+All-attention network + adaptive span,Facebook AI Research,2019-07-02,Industry,133000000.0
+RoBERTa Large,"Facebook,University of Washington",2019-07-01,"Industry,Academia",355000000.0
+RoBERTa Base,"Facebook,University of Washington",2019-07-01,"Industry,Academia",125000000.0
+Tensorized Transformer (257M),"Tianjin University,Microsoft Research Asia,Beijing Institute of Technology",2019-06-24,"Academia,Industry,Academia",256999999.99999997
+Tensorized Transformer (OBW),"Tianjin University,Microsoft Research Asia,Beijing Institute of Technology",2019-06-24,"Academia,Industry,Academia",160000000.0
+Tensorized Transformer (PTB),"Tianjin University,Microsoft Research Asia,Beijing Institute of Technology",2019-06-24,"Academia,Industry,Academia",12000000.0
+Tensorized Transformer (W103),"Tianjin University,Microsoft Research Asia,Beijing Institute of Technology",2019-06-24,"Academia,Industry,Academia",85300000.0
+TAPE Transformer,"University of California (UC) Berkeley,Covariant,Google,Chan Zuckerberg Initiative",2019-06-19,"Academia,Industry,Industry,Research collective",38000000.0
+Stacked-LSTM+PruningNo,"University of Electronic Science and Technology of China,Chinese University of Hong Kong (CUHK),Peng Cheng Laboratory",2019-06-17,"Academia,Academia,Academia",6160000.0
+LaNet-L (CIFAR-10),"Brown University,Facebook",2019-06-17,"Academia,Industry",44100000.0
+FixRes ResNeXt-101 WSL,Facebook AI,2019-06-14,Industry,829000000.0
+RNN + char2-MS-vec,"NTT Communication Science Laboratories,Tohoku University",2019-06-13,"Industry,Academia",158000000.0
+AWD-LSTM + MoS + Partial Shuffled,University of Texas at Austin,2019-06-10,Academia,35000000.0
+Transformer-XL Large + Phrase Induction,"Massachusetts Institute of Technology (MIT),University of Illinois Urbana-Champaign (UIUC)",2019-06-04,"Academia,Academia",256999999.99999997
+AWD-LSTM + Phrase Induction + finetuning (PTB),"Massachusetts Institute of Technology (MIT),University of Illinois Urbana-Champaign (UIUC)",2019-06-04,"Academia,Academia",24000000.0
+AMDIM,Microsoft Research,2019-06-03,Industry,626000000.0
+XLNet,"Carnegie Mellon University (CMU),Google Brain",2019-06-01,"Academia,Industry",340000000.0
+XLM,Facebook,2019-06-01,Industry,665000000.0
+Grover-Mega,University of Washington,2019-05-29,Academia,1500000000.0
+MnasNet-A3,Google,2019-05-29,Industry,5200000.0
+MnasNet-A1 + SSDLite,Google,2019-05-29,Industry,4900000.0
+EfficientNet-L2,Google,2019-05-28,Industry,480000000.0
+EfficientNet-B1,Google,2019-05-28,Industry,7800000.0
+CPC v2,"DeepMind,University of California (UC) Berkeley",2019-05-22,"Industry,Academia",303000000.0
+Flow++ (CIFAR10),"University of California (UC) Berkeley,Covariant",2019-05-15,"Academia,Industry",31400000.0
+AWD-LSTM-DRILL + dynamic evaluation† (WT2),IDIAP,2019-05-14,Academia,34000000.0
+AWD-LSTM-DRILL + dynamic evaluation† (PTB),IDIAP,2019-05-14,Academia,24000000.0
+ResNet-50 Billion-scale,Facebook AI,2019-05-02,Industry,25000000.0
+ResNeXt-101 Billion-scale,Facebook AI,2019-05-02,Industry,193000000.0
+MuseNet,OpenAI,2019-04-25,Industry,2038431744.0
+Sparse Transformer (Enwik8),OpenAI,2019-04-23,Industry,95000000.0
+Sparse Transformer (CIFAR10),OpenAI,2019-04-23,Industry,59000000.0
+Sparse Transformer (ImageNet),OpenAI,2019-04-23,Industry,152000000.0
+BERT-Large-CAS (PTB+WT2+WT103),Amazon,2019-04-20,Industry,395000000.0
+BERT-Large-CAS (WT103),Amazon,2019-04-20,Industry,340000000.0
+BERT-Large-CAS (WT2),Amazon,2019-04-20,Industry,340000000.0
+Transformer-XL + RMS dynamic eval,University of Edinburgh,2019-04-17,Academia,256999999.99999997
+MEGNet (molecule model),University of California San Diego,2019-04-10,Academia,8720.0
+MEGNet (crystal formation energy model),University of California San Diego,2019-04-10,Academia,26128.0
+MEGNet (crystal band gap model),University of California San Diego,2019-04-10,Academia,26128.0
+MEGNet (crystal elasticity model),University of California San Diego,2019-04-10,Academia,26128.0
+True-Regularization+Finetune,"Mobvoi,Williams College",2019-04-08,"Industry,Academia",7000000.0
+True-Regularization+Finetune+Dynamic-Eval,"Mobvoi,Williams College",2019-04-08,"Industry,Academia",7000000.0
+WeNet (WT2),Amazon,2019-04-08,Industry,33000000.0
+WeNet (PTB),Amazon,2019-04-08,Industry,23000000.0
+WeNet (Penn Treebank),Amazon,2019-04-08,Industry,23000000.0
+FAIRSEQ Adaptive Inputs,"Facebook AI Research,Google Brain",2019-04-01,"Industry,Industry",247000000.00000003
+UniRep,Harvard University,2019-03-26,Academia,18200000.0
+SciBERT,Allen Institute for AI,2019-03-26,Research collective,110000000.0
+DOC + Finetune∗ + Partial Shuffle (WT2),University of Washington,2019-03-11,Academia,67300000.0
+NMT Transformer 437M,"Google,Bar-Ilan University",2019-02-28,"Industry,Academia",437700000.0
+KataGo,Jane Street,2019-02-27,Industry,2500000.0
+code2seq,"Technion - Israel Institute of Technology,Facebook AI Research",2019-02-21,"Academia,Industry",37000000.0
+GPT-2 (1.5B),OpenAI,2019-02-14,Industry,1500000000.0
+GPT-2 (124M),OpenAI,2019-02-14,Industry,124000000.0
+GPT-2 (774M),OpenAI,2019-02-14,Industry,774000000.0
+GPT-2 (355M),OpenAI,2019-02-14,Industry,355000000.0
+Compress-LSTM (66M),"Samsung R&D Institute Russia,National Research University Higher School of Economics",2019-02-06,"Industry,Academia",66000000.0
+Compress-LSTM (4.6M),"Samsung R&D Institute Russia,National Research University Higher School of Economics",2019-02-06,"Industry,Academia",4600000.0
+Hanabi 4 player,"DeepMind,University of Oxford,Carnegie Mellon University (CMU),Google Brain",2019-02-01,"Industry,Academia,Academia,Industry",764000.0
+MT-DNN,Microsoft,2019-01-31,Industry,330000000.0
+TSLM+MoS (WT2),"Tianjin University,Beijing Institute of Technology",2019-01-31,"Academia,Academia",9120000.0
+H-LSTM+wg+rcp+rcg+wp,"Princeton University,Alibaba",2019-01-30,"Academia,Industry",800000.0
+Transformer-XL (257M),"Carnegie Mellon University (CMU),Google Brain",2019-01-09,"Academia,Industry",256999999.99999997
+Transformer-XL-ptb,"Carnegie Mellon University (CMU),Google Brain",2019-01-09,"Academia,Industry",24000000.0
+Decoupled weight decay regularization,University of Freiburg,2019-01-04,Academia,36500000.0
+Transformer ELMo,"Allen Institute for AI,University of Washington",2019-01-01,"Research collective,Academia",56000000.0
+StyleGAN,Nvidia,2018-12-12,Industry,26200000.0
+SPN (ImageNet 128),"Google Brain,DeepMind",2018-12-04,"Industry,Industry",250000000.0
+SPN (CelebA HQ),"Google Brain,DeepMind",2018-12-04,"Industry,Industry",50000000.0
+DMPFold,University College London (UCL),2018-11-29,Academia,3800000.0
+GPipe (Transformer),Google,2018-11-16,Industry,6000000000.0
+GPipe (Amoeba),Google,2018-11-16,Industry,557000000.0
+Multi-cell LSTM,University of Hyderabad,2018-11-15,Academia,7200000.0
+Fine-tuned-AWD-LSTM-DOC (fin),Samsung R&D Institute Russia,2018-11-12,Industry,46000000.0
+Discriminator-tuned LSTM,Samsung R&D Institute Russia,2018-11-12,Industry,111920000.0
+Mesh-TensorFlow Transformer 4.9B (language),Google Brain,2018-11-05,Industry,4900000000.0
+Mesh-TensorFlow Transformer 2.9B (translation),Google Brain,2018-11-05,Industry,2900000000.0
+TrellisNet,"Carnegie Mellon University (CMU),Bosch Center for Artificial Intelligence,Intel Labs",2018-10-15,"Academia,Industry,Industry",180000000.0
+TrellisNet-MoS (1.4x larger) PTB,"Carnegie Mellon University (CMU),Intel Labs,Bosch Center for Artificial Intelligence",2018-10-15,"Academia,Industry,Industry",34000000.0
+BERT-Large,Google,2018-10-11,Industry,340000000.0
+MetaMimic,Google,2018-10-11,Industry,22000000.0
+BigGAN-deep 512x512,"Heriot-Watt University,DeepMind",2018-09-28,"Academia,Industry",112694781.0
+Transformer (Adaptive Input Embeddings) WT103,Facebook AI Research,2018-09-28,Industry,247000000.0
+LSTM+NeuralCache,"KU Leuven,ESAT - PSI,Apple",2018-09-24,"Academia,Academia,Industry",2100000.0
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2018)","Peking University,Microsoft Research Asia",2018-09-18,"Academia,Industry",35000000.0
+"AWD-LSTM-MoS + dynamic evaluation (PTB, 2018)","Peking University,Microsoft Research Asia",2018-09-18,"Academia,Industry",24000000.0
+Transformer + Simple Recurrent Unit,"ASAPP,Cornell University,Google,Princeton University",2018-09-17,"Industry,Academia,Industry,Academia",90000000.0
+(ensemble): AWD-LSTM-DOC (fin) × 5 (WT2),"NTT Communication Science Laboratories,Tohoku University",2018-08-30,"Industry,Academia",185000000.0
+AWD-LSTM-DOC (fin) (37M),"NTT Communication Science Laboratories,Tohoku University",2018-08-30,"Industry,Academia",37000000.0
+AWD-LSTM-DOC (fin) (23M),"NTT Communication Science Laboratories,Tohoku University",2018-08-30,"Industry,Academia",23000000.0
+AWD-LSTM-MoS+PDR + dynamic evaluation (WT2),IBM,2018-08-14,Industry,35000000.0
+AWD-LSTM-MoS+PDR + dynamic evaluation (PTB),IBM,2018-08-14,Industry,60852800.0
+RGC+ASQ (WT2),"Tsinghua University,University of California Los Angeles (UCLA)",2018-08-13,"Academia,Academia",209000000.0
+RGC+ASQ (PTB),"Tsinghua University,University of California Los Angeles (UCLA)",2018-08-13,"Academia,Academia",53477376.0
+Dexterous In-Hand Manipulation [control policy],OpenAI,2018-08-01,Industry,3181588.0
+Big-Little Net,IBM,2018-07-10,Industry,77360000.0
+Big-Little Net (vision),IBM,2018-07-10,Industry,77360000.0
+Big-Little Net (speech),IBM,2018-07-10,Industry,3320000.0
+RCAN,Northeastern University,2018-07-08,Academia,16000000.0
+FTW (For The Win),DeepMind,2018-07-03,Industry,126001330.0
+ShuffleNet v2,"Tsinghua University,Megvii Inc",2018-06-30,"Academia,Industry",2280000.0
+QT-Opt,"Google Brain,University of California (UC) Berkeley",2018-06-27,"Industry,Academia",1200000.0
+DARTS,"DeepMind,Carnegie Mellon University (CMU)",2018-06-24,"Industry,Academia",33000000.0
+DARTS (second order) (PTB),"Carnegie Mellon University (CMU),DeepMind",2018-06-24,"Academia,Industry",23000000.0
+MobileNetV2,Google,2018-06-18,Industry,3400000.0
+GPT-1,OpenAI,2018-06-01,Industry,117000000.0
+2-layer skip-LSTM + dropout tuning (WT2),DeepMind,2018-05-23,Industry,5400000.0
+2-layer skip-LSTM + dropout tuning (PTB),DeepMind,2018-05-23,Industry,24000000.0
+aLSTM(depth-2)+RecurrentPolicy (WT2),"University of Manchester,Alan Turing Institute",2018-05-22,"Academia,Government",32000000.0
+aLSTM(depth-2)+RecurrentPolicy (PTB),University of Manchester,2018-05-22,Academia,24000000.0
+Dropout-LSTM+Noise(Bernoulli) (WT2),"Columbia University,New York University (NYU),Princeton University",2018-05-03,"Academia,Academia,Academia",51000000.0
+LSTM+Noise(Beta),"Columbia University,New York University (NYU),Princeton University",2018-05-03,"Academia,Academia,Academia",51000000.0
+AWD-LSTM-MoS+Noisin+dynamic evaluation (PTB),"Columbia University,New York University (NYU),Princeton University",2018-05-03,"Academia,Academia,Academia",22000000.0
+Dropout-LSTM+Noise(Laplace) - medium (WT2),"Columbia University,New York University (NYU),Princeton University",2018-05-03,"Academia,Academia,Academia",13000000.0
+Dropout-LSTM+Noise(Bernoulli) - large(PTB),"Columbia University,New York University (NYU),Princeton University",2018-05-03,"Academia,Academia,Academia",51000000.0
+ResNeXt-101 32x48d,Facebook,2018-05-02,Industry,829000000.0
+RNNLM + Dynamic KL Regularization (WT2),Northwestern University,2018-04-27,Academia,87600000.0
+RNMT+,Google AI,2018-04-26,Industry,378900000.0
+Diffractive Deep Neural Network,University of California Los Angeles (UCLA),2018-04-14,Academia,8000000000.0
+YOLOv3,University of Washington,2018-04-08,Academia,56933216.0
+"LSTM (Hebbian, Cache, MbPA)","DeepMind,University College London (UCL)",2018-03-27,"Industry,Academia",530442240.0
+4 layer QRNN (h=2500),Salesforce Research,2018-03-22,Industry,151000000.0
+Rotation,École des Ponts ParisTech,2018-03-21,Academia,86000000.0
+LSTM (2018),"Intel Labs,Carnegie Mellon University (CMU)",2018-03-04,"Industry,Academia",13000000.0
+Multipop Adaptive Continuous Stack (WT2),"DeepMind,University of Oxford",2018-02-15,"Industry,Academia",26000000.0
+TCN (148M),"Carnegie Mellon University (CMU),Intel Labs",2018-02-15,"Academia,Industry",148000000.0
+TCN (13M),"Carnegie Mellon University (CMU),Intel Labs",2018-02-15,"Academia,Industry",13000000.0
+Multipop Adaptive Continuous Stack (PTB),"DeepMind,University of Oxford",2018-02-15,"Industry,Academia",40000000.0
+TCN (P-MNIST),"Carnegie Mellon University (CMU),Intel Labs",2018-02-15,"Academia,Industry",42000.0
+ENAS,"Google Brain,Carnegie Mellon University (CMU),Stanford University",2018-02-09,"Industry,Academia,Academia",24000000.0
+AmoebaNet-A (F=448),Google Brain,2018-02-05,Industry,469000000.0
+AmoebaNet-A (F=190),Google Brain,2018-02-05,Industry,87000000.0
+IMPALA,DeepMind,2018-02-05,Industry,1600000.0
+ELMo,"University of Washington,Allen Institute for AI",2018-02-01,"Academia,Research collective",94000000.0
+QRNN,Salesforce Research,2018-02-01,Industry,135000000.0
+DenseNet201,"Tsinghua University,Facebook AI Research,Cornell University",2018-01-28,"Academia,Industry,Academia",20000000.0
+ULM-FiT,"University of San Francisco,Insight Centre NUI Galway,Fast.ai",2018-01-18,"Academia,Academia",441000000.0
+RNNLM + Dynamic KL Regularization,Northwestern University,2018-01-01,Academia,13275200.0
+2-layer-LSTM+Deep-Gradient-Compression,"Tsinghua University,Stanford University,Nvidia",2017-12-05,"Academia,Academia,Industry",6020000.0
+PNAS-net,"Johns Hopkins University,Google AI,Stanford University",2017-12-02,"Academia,Industry,Academia",86000000.0
+PNASNet-5,"Johns Hopkins University,Google AI,Stanford University",2017-12-02,"Academia,Industry,Academia",86100000.0
+DL scaling speech,Baidu,2017-12-01,Industry,193000000.0
+DL scaling LM,Baidu,2017-12-01,Industry,177000000.0
+DL scaling Image,Baidu,2017-12-01,Industry,121000000.0
+"AWD-LSTM-MoS + dynamic evaluation (WT2, 2017)",Carnegie Mellon University (CMU),2017-11-10,Academia,35000000.0
+"AWD-LSTM-MoS + dynamic evaluation (PTB, 2017)",Carnegie Mellon University (CMU),2017-11-10,Academia,22000000.0
+Fraternal dropout + AWD-LSTM 3-layer (WT2),"Jagiellonian University,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms),University of Montreal / Université de Montréal",2017-10-31,"Academia,Academia,Academia",34000000.0
+Fraternal dropout + AWD-LSTM 3-layer (PTB),"University of Montreal / Université de Montréal,Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)",2017-10-31,"Academia,Academia",24000000.0
+CapsNet (MultiMNIST),Google Brain,2017-10-26,Industry,11360000.0
+CapsNet (MNIST),Google Brain,2017-10-26,Industry,8200000.0
+AlphaGo Zero,DeepMind,2017-10-18,Industry,46400244.0
+AWD-LSTM+WT+Cache+IOG (WT2),NTT Communication Science Laboratories,2017-09-26,Industry,53000000.0
+AWD-LSTM+WT+Cache+IOG (PTB),NTT Communication Science Laboratories,2017-09-26,Industry,30000000.0
+LSTM + dynamic eval,University of Edinburgh,2017-09-21,Academia,50000000.0
+AWD-LSTM + dynamic eval (PTB),University of Edinburgh,2017-09-21,Academia,24000000.0
+AWD-LSTM + dynamic eval (WT2),University of Edinburgh,2017-09-21,Academia,33000000.0
+ISS,"Duke University,Microsoft",2017-09-15,"Academia,Industry",11100000.000000002
+PyramidNet,Korea Advanced Institute of Science and Technology (KAIST),2017-09-06,Academia,26000000.0
+SENet (ImageNet),"Chinese Academy of Sciences,University of Oxford",2017-09-05,"Academia,Academia",28100000.0
+GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (WT2),Ben-Gurion University of the Negev,2017-08-29,Academia,38000000.0
+GL-LWGC-AWD-MoS-LSTM + dynamic evaluation (PTB),Ben-Gurion University,2017-08-29,Academia,26000000.0
+NMM(LSTM+RNN),Saarland University,2017-08-23,Academia,5180000.0
+D-LSRC(200)+KN5,Saarland University,2017-08-22,Academia,7160000.0
+D-LSRC(100)+KN5 (PTB),Saarland University,2017-08-22,Academia,5970000.0
+GRU + p-tHSM (pretrain via Brown) (WT103),"Beihang University,University of Montreal / Université de Montréal,Chongqing University",2017-08-19,"Academia,Academia,Academia",206000000.0
+Adversarial Joint Adaptation Network (ResNet),"Tsinghua University,University of California (UC) Berkeley",2017-08-17,"Academia,Academia",60000000.0
+EI-REHN-1000D,Korea Advanced Institute of Science and Technology (KAIST),2017-08-14,Academia,19000000.0
+EI-REHN-1200D (PTB),Korea Advanced Institute of Science and Technology (KAIST),2017-08-14,Academia,25000000.0
+RetinaNet-R50,Facebook AI Research,2017-08-07,Industry,34000000.0
+RetinaNet-R101,Facebook AI Research,2017-08-07,Industry,53000000.0
+AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (WT2),Salesforce Research,2017-08-07,Industry,33000000.0
+AWD-LSTM - 3-layer LSTM (tied) + continuous cache pointer (PTB),Salesforce Research,2017-08-07,Industry,24000000.0
+NASNet-A,Google Brain,2017-07-21,Industry,89000000.0
+Densely Connected LSTM + Var. Dropout,Ghent University,2017-07-19,Academia,23000000.0
+4 layer Densely Connected LSTM 14M (PTB),Ghent University,2017-07-19,Academia,14000000.0
+AWD-LSTM,"DeepMind,University of Oxford",2017-07-18,"Industry,Academia",24000000.0
+JFT,"Google Research,Carnegie Mellon University (CMU)",2017-07-10,"Industry,Academia",44654504.0
+ShuffleNet v1,Megvii Inc,2017-07-03,Industry,2430000.0
+Transformer,"Google Research,Google Brain",2017-06-12,"Industry,Industry",213000000.0
+MobileNet,Google,2017-04-17,Industry,4200000.0
+AlexNet + coordinating filters,"University of Pittsburgh,Duke University",2017-03-28,"Academia,Academia",60000000.0
+Word-Independent-SRNN+KN5,Saarland University,2017-03-23,Academia,5320000.0
+VDCNN (on Amazon Review Full dataset),"Facebook AI Research,University of Le Mans",2017-01-27,"Industry,Academia",7800000.0
+MoE-Multi,"Jagiellonian University,Google Brain",2017-01-23,"Academia,Industry",8700000000.0
+OR-WideResNet,"Duke University,University of Chinese Academy of Sciences",2017-01-07,"Academia,Academia",18200000.0
+DeepStack,"University of Alberta,Charles University,Czech Technical University",2017-01-06,"Academia,Academia,Academia",2500000.0
+YOLOv2,"University of Washington,Allen Institute for AI",2016-12-25,"Academia,Research collective",51000000.0
+EnhanceNet,Max Planck Institute for Intelligent Systems,2016-12-23,Academia,814464.0
+"GCRN-M1, dropout",Ecole Polytechnique F´ed´erale de Lausanne (EPFL),2016-12-22,Academia,42000000.0
+3DMM-CNN,University of Southern California,2016-12-15,Academia,44500000.0
+Neural cache model (size=2000) (300M),Facebook AI Research,2016-12-13,Industry,300000000.0
+HR-ResNet101,Carnegie Mellon University (CMU),2016-12-13,Academia,44500000.0
+PolyNet,Chinese University of Hong Kong (CUHK),2016-11-17,Academia,92000000.0
+ResNeXt-50,"University of California San Diego,Facebook",2016-11-16,"Academia,Industry",25000000.0
+ResNeXt-101 (64×4d),"University of California San Diego,Facebook",2016-11-16,"Academia,Industry",83000000.0
+DLDL (PASCAL),University of Oxford,2016-11-06,Academia,564000000.0
+NASv3 (CIFAR-10),Google Brain,2016-11-05,Industry,37400000.0
+NAS with base 8 and shared embeddings,Google Brain,2016-11-05,Industry,54000000.0
+BIDAF,"University of Washington,Allen Institute for AI",2016-11-05,"Academia,Research collective",2600000.0
+VD-LSTM+REAL Large,"Salesforce Research,Stanford University",2016-11-04,"Industry,Academia",51000000.0
+VD-LSTM+REAL Medium,"Stanford University,Salesforce Research",2016-11-04,"Academia,Industry",22100000.0
+VD-LSTM+REAL Small,"Stanford University,Salesforce Research",2016-11-04,"Academia,Industry",6800000.0
+SPIDER2,"Griffith University,University of Iowa,Dezhou University",2016-10-28,"Academia,Academia,Academia",409536.0
+Xception,Google,2016-10-07,Industry,22855952.0
+GNMT,Google,2016-09-26,Industry,278000000.0
+Pointer Sentinel-LSTM (medium),"MetaMind Inc,Salesforce",2016-09-26,"Industry,Industry",21000000.0
+Zoneout + Variational LSTM (WT2),"MetaMind Inc,Salesforce",2016-09-26,"Industry,Industry",21000000.0
+Byte-mLSTM+emb+WN+VD,"University of Edinburgh,Toyota Technological Institute at Chicago",2016-09-26,"Academia,Academia",46000000.0
+Zoneout + Variational LSTM (PTB),MetaMind Inc,2016-09-26,Industry,20000000.0
+Pointer Sentinel-LSTM (WT2),MetaMind Inc,2016-09-26,Industry,21000000.0
+Knowledge distillation student model,Harvard University,2016-09-22,Academia,84000000.0
+ResNet-1001,Microsoft,2016-09-17,Industry,10200000.0
+MS-ensemble-speech-recognition,Microsoft,2016-09-12,Industry,3172117056.0
+LF-MMI,"Johns Hopkins University,Cornell University",2016-09-08,"Academia,Academia",16600000.0
+DenseNet-264,"Tsinghua University,Facebook AI Research,Cornell University",2016-08-25,"Academia,Industry,Academia",34000000.0
+SimpleNet,"Sensifai,Islamic Azad University,Technicolor R&I,Institute for Research in Fundamental Sciences (IPM)",2016-08-22,"Industry,Academia",5480000.0
+Attend-Infer-Repeat,Google DeepMind,2016-08-12,Industry,82130304.0
+Layer Normalization: Handwriting sequence generation,University of Toronto,2016-07-21,Academia,3700000.0
+VD-RHN,"ETH Zurich,IDSIA",2016-07-12,"Academia,Academia",32000000.0
+Variational RHN + WT (PTB),"ETH Zurich,IDSIA",2016-07-12,"Academia,Academia",23000000.0
+node2vec,Stanford University,2016-07-03,Academia,1280000.0
+CMS-RCNN,IEEE,2016-06-17,Industry,138000000.0
+LRR-4X,UC Irvine,2016-05-08,Academia,138000000.0
+Gated HORNN (3rd order),York University,2016-04-30,Academia,8970000.0
+Dueling DQN,Google DeepMind,2016-04-05,Industry,1700000.0
+Binarized Neural Network (MNIST),"Technion - Israel Institute of Technology,Columbia University,University of Montreal / Université de Montréal",2016-03-17,"Academia,Academia,Academia",37000000.0
+Template Adaptation,University of Oxford,2016-03-12,Academia,138000000.0
+Double DQN,Google DeepMind,2016-03-02,Industry,1500000.0
+SqueezeNet,"DeepScale,University of California (UC) Berkeley,Stanford University",2016-02-24,"Academia,Academia",1200000.0
+Inception-ResNet-V2,Google,2016-02-23,Industry,56000000.0
+Inceptionv4,Google,2016-02-23,Industry,43000000.0
+BIG LSTM+CNN INPUTS,Google Brain,2016-02-11,Industry,1040000000.0
+10 LSTMS + KN-5 (OPTIMAL WEIGHTS),Google Brain,2016-02-11,Industry,1040000000.0

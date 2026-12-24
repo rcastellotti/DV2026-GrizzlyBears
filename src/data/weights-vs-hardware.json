@@ -1,0 +1,394 @@
+{
+  "models": [
+    {
+      "model": "Kimi K3.1 Pro",
+      "organization": "Moonshot",
+      "date": "2026-10-23",
+      "eci": 161.08,
+      "parametersBillion": 2800.0,
+      "memoryGb": 1400.0
+    },
+    {
+      "model": "Tencent Hy4",
+      "organization": "Tencent",
+      "date": "2026-11-04",
+      "eci": 160.29,
+      "parametersBillion": 771.2,
+      "memoryGb": 385.6
+    },
+    {
+      "model": "Mistral 5 Flash Preview",
+      "organization": "Mistral AI,Nvidia",
+      "date": "2026-12-17",
+      "eci": 160.13,
+      "parametersBillion": 422.1,
+      "memoryGb": 211.1
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "organization": "DeepSeek",
+      "date": "2026-10-17",
+      "eci": 158.75,
+      "parametersBillion": 552.0,
+      "memoryGb": 276.0
+    },
+    {
+      "model": "Inkling 2 Small",
+      "organization": "Thinking Machines",
+      "date": "2026-11-05",
+      "eci": 158.46,
+      "parametersBillion": 594.0,
+      "memoryGb": 297.0
+    },
+    {
+      "model": "Kimi K3",
+      "organization": "Moonshot",
+      "date": "2026-07-16",
+      "eci": 158.36,
+      "parametersBillion": 2800.0,
+      "memoryGb": 1400.0
+    },
+    {
+      "model": "Mistral 5 Nano Preview",
+      "organization": "Mistral AI,Nvidia",
+      "date": "2026-12-17",
+      "eci": 157.43,
+      "parametersBillion": 95.2,
+      "memoryGb": 47.6
+    },
+    {
+      "model": "Amazon Ergo",
+      "organization": "Amazon",
+      "date": "2026-12-01",
+      "eci": 157.22,
+      "parametersBillion": 1100.0,
+      "memoryGb": 550.0
+    },
+    {
+      "model": "GLM-5.3",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-08-14",
+      "eci": 156.81,
+      "parametersBillion": 744.0,
+      "memoryGb": 372.0
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "organization": "Meta AI",
+      "date": "2026-12-18",
+      "eci": 156.81,
+      "parametersBillion": 30.0,
+      "memoryGb": 15.0
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "organization": "DeepSeek",
+      "date": "2026-09-09",
+      "eci": 156.66,
+      "parametersBillion": 552.0,
+      "memoryGb": 276.0
+    },
+    {
+      "model": "DeepSeek V4 Pro 0813",
+      "organization": "DeepSeek",
+      "date": "2026-08-13",
+      "eci": 155.68,
+      "parametersBillion": 1600.0,
+      "memoryGb": 800.0
+    },
+    {
+      "model": "Muse Spark Open",
+      "organization": "Meta AI",
+      "date": "2026-10-15",
+      "eci": 155.25,
+      "parametersBillion": 816.0,
+      "memoryGb": 408.0
+    },
+    {
+      "model": "DeepSeek V4 Flash 0731",
+      "organization": "DeepSeek",
+      "date": "2026-07-31",
+      "eci": 154.09,
+      "parametersBillion": 284.0,
+      "memoryGb": 142.0
+    },
+    {
+      "model": "Mistral Large 4",
+      "organization": "Mistral AI",
+      "date": "2026-10-29",
+      "eci": 153.9,
+      "parametersBillion": 1050.0,
+      "memoryGb": 525.0
+    },
+    {
+      "model": "GLM-5.3-Flash",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-08-20",
+      "eci": 153.42,
+      "parametersBillion": 320.0,
+      "memoryGb": 160.0
+    },
+    {
+      "model": "GLM-5.2",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-06-16",
+      "eci": 153.0,
+      "parametersBillion": 744.0,
+      "memoryGb": 372.0
+    },
+    {
+      "model": "Kimi K2.6",
+      "organization": "Moonshot",
+      "date": "2026-04-20",
+      "eci": 151.52,
+      "parametersBillion": 1040.0,
+      "memoryGb": 520.0
+    },
+    {
+      "model": "Kimi K2.7 Code",
+      "organization": "Moonshot",
+      "date": "2026-06-12",
+      "eci": 151.02,
+      "parametersBillion": 1040.0,
+      "memoryGb": 520.0
+    },
+    {
+      "model": "Inkling 2 Mini",
+      "organization": "Thinking Machines",
+      "date": "2026-11-20",
+      "eci": 150.96,
+      "parametersBillion": 26.4,
+      "memoryGb": 13.2
+    },
+    {
+      "model": "Beam 1.0",
+      "organization": "Reflection",
+      "date": "2026-10-05",
+      "eci": 150.88,
+      "parametersBillion": 501.0,
+      "memoryGb": 250.5
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "organization": "Alibaba",
+      "date": "2026-12-04",
+      "eci": 150.88,
+      "parametersBillion": 35.0,
+      "memoryGb": 17.5
+    },
+    {
+      "model": "Qwen 3.8 27B",
+      "organization": "Alibaba",
+      "date": "2026-08-14",
+      "eci": 150.7,
+      "parametersBillion": 27.0,
+      "memoryGb": 13.5
+    },
+    {
+      "model": "Inkling-Small",
+      "organization": "Thinking Machines",
+      "date": "2026-07-15",
+      "eci": 150.49,
+      "parametersBillion": 276.0,
+      "memoryGb": 138.0
+    },
+    {
+      "model": "GLM-5.1",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-04-07",
+      "eci": 150.35,
+      "parametersBillion": 754.0,
+      "memoryGb": 377.0
+    },
+    {
+      "model": "DeepSeek-V4-Pro",
+      "organization": "DeepSeek",
+      "date": "2026-04-24",
+      "eci": 149.94,
+      "parametersBillion": 1600.0,
+      "memoryGb": 800.0
+    },
+    {
+      "model": "MiniMax-M3",
+      "organization": "MiniMax",
+      "date": "2026-06-01",
+      "eci": 148.75,
+      "parametersBillion": 428.0,
+      "memoryGb": 214.0
+    },
+    {
+      "model": "Kimi K2.5",
+      "organization": "Moonshot",
+      "date": "2026-01-27",
+      "eci": 148.48,
+      "parametersBillion": 1040.0,
+      "memoryGb": 520.0
+    },
+    {
+      "model": "Inkling",
+      "organization": "Thinking Machines",
+      "date": "2026-07-15",
+      "eci": 147.92,
+      "parametersBillion": 975.0,
+      "memoryGb": 487.5
+    },
+    {
+      "model": "Qwen3.5 397B-A17B",
+      "organization": "Alibaba",
+      "date": "2026-02-13",
+      "eci": 147.58,
+      "parametersBillion": 397.0,
+      "memoryGb": 198.5
+    },
+    {
+      "model": "Nemotron 3 Ultra",
+      "organization": "Nvidia",
+      "date": "2026-06-04",
+      "eci": 146.79,
+      "parametersBillion": 550.0,
+      "memoryGb": 275.0
+    },
+    {
+      "model": "Qwen3.6 27B",
+      "organization": "Alibaba",
+      "date": "2026-04-22",
+      "eci": 146.67,
+      "parametersBillion": 27.0,
+      "memoryGb": 13.5
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "organization": "DeepSeek",
+      "date": "2026-04-24",
+      "eci": 146.65,
+      "parametersBillion": 284.0,
+      "memoryGb": 142.0
+    },
+    {
+      "model": "GLM-5",
+      "organization": "Z.ai (Zhipu AI)",
+      "date": "2026-02-11",
+      "eci": 146.32,
+      "parametersBillion": 744.0,
+      "memoryGb": 372.0
+    },
+    {
+      "model": "Gemma 4 31B IT",
+      "organization": "Google DeepMind",
+      "date": "2026-04-02",
+      "eci": 145.85,
+      "parametersBillion": 31.0,
+      "memoryGb": 15.5
+    },
+    {
+      "model": "MiniMax-M2.5",
+      "organization": "MiniMax",
+      "date": "2026-02-12",
+      "eci": 145.65,
+      "parametersBillion": 229.0,
+      "memoryGb": 114.5
+    },
+    {
+      "model": "Qwen 3.6 35B-A3B",
+      "organization": "Alibaba",
+      "date": "2026-04-14",
+      "eci": 143.91,
+      "parametersBillion": 35.0,
+      "memoryGb": 17.5
+    },
+    {
+      "model": "Qwen3.5-35B-A3B",
+      "organization": "Alibaba",
+      "date": "2026-02-24",
+      "eci": 143.87,
+      "parametersBillion": 35.0,
+      "memoryGb": 17.5
+    },
+    {
+      "model": "Gemma 4 26B A4B",
+      "organization": "Google DeepMind",
+      "date": "2026-04-02",
+      "eci": 141.17,
+      "parametersBillion": 25.2,
+      "memoryGb": 12.6
+    },
+    {
+      "model": "Mistral Medium 3.5",
+      "organization": "Mistral AI",
+      "date": "2026-04-28",
+      "eci": 139.62,
+      "parametersBillion": 128.0,
+      "memoryGb": 64.0
+    },
+    {
+      "model": "Qwen3.5-9B",
+      "organization": "Alibaba",
+      "date": "2026-02-24",
+      "eci": 139.42,
+      "parametersBillion": 9.0,
+      "memoryGb": 4.5
+    }
+  ],
+  "bestPublic": {
+    "model": "Claude Opus 5.6",
+    "organization": "Anthropic",
+    "date": "2026-12-21",
+    "eci": 174.7,
+    "low": 169.98,
+    "high": 180.18
+  },
+  "steam": {
+    "month": "2026-11",
+    "bins": [
+      {
+        "gb": 1,
+        "share": 3.74
+      },
+      {
+        "gb": 2,
+        "share": 2.71
+      },
+      {
+        "gb": 3,
+        "share": 0.73
+      },
+      {
+        "gb": 4,
+        "share": 5.62
+      },
+      {
+        "gb": 6,
+        "share": 7.11
+      },
+      {
+        "gb": 8,
+        "share": 35.01
+      },
+      {
+        "gb": 10,
+        "share": 1.84
+      },
+      {
+        "gb": 11,
+        "share": 0.72
+      },
+      {
+        "gb": 12,
+        "share": 20.81
+      },
+      {
+        "gb": 16,
+        "share": 17.07
+      },
+      {
+        "gb": 20,
+        "share": 0.5
+      },
+      {
+        "gb": 24,
+        "share": 2.32
+      }
+    ],
+    "otherShare": 1.83
+  }
+}

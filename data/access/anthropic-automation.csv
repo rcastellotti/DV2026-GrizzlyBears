@@ -1,0 +1,10 @@
+measure,date,percent,source
+research work led by AI,2026-02,1,https://www.anthropic.com/research/ai-changing-ai-research
+research work led by AI,2026-08,26,https://www.anthropic.com/research/ai-changing-ai-research
+research work led by AI,2026-11,51,https://www.anthropic.com/research/ai-changing-ai-research
+task: Analyze,2026-10,78,https://www.anthropic.com/research/ai-changing-ai-research
+task: Build,2026-10,74,https://www.anthropic.com/research/ai-changing-ai-research
+task: Communicate,2026-10,70,https://www.anthropic.com/research/ai-changing-ai-research
+task: Run,2026-10,64,https://www.anthropic.com/research/ai-changing-ai-research
+task: Design,2026-10,32,https://www.anthropic.com/research/ai-changing-ai-research
+task: Decide,2026-10,14,https://www.anthropic.com/research/ai-changing-ai-research

@@ -1,0 +1,146 @@
+import { Chart } from "@/components/Chart";
+import dataset from "@/data/language-tokens.json";
+import { companyOf } from "./companies";
+
+const { languages } = dataset;
+const tokenColor = companyOf("OpenAI").color;
+const shown = ["English", "Italian", "Hindi", "Burmese", "Amharic"].map((name) =>
+  languages.find(({ language }) => language === name),
+);
+const langCodes = { English: "en", Italian: "it", Hindi: "hi", Burmese: "my", Amharic: "am" };
+const declaration = languages
+  .map(({ language, declarationTokens }) => ({ language, tokens: declarationTokens.openai }))
+  .sort((a, b) => a.tokens - b.tokens);
+const most = declaration.at(-1).tokens;
+const amharic = languages.find(({ language }) => language === "Amharic");
+
+function SimplePlot() {
+  return (
+    <ul class="space-y-5 py-2">
+      {shown.map(({ language, article1, article1Tokens }) => (
+        <li key={language}>
+          <p class="text-sm">
+            <span class="font-bold text-ink">
+              {language}: {article1Tokens.openai} tokens
+            </span>
+          </p>
+          <p class="text-xs text-ink-soft" lang={langCodes[language]}>
+            {article1}
+          </p>
+          <div class="mt-1.5 flex flex-wrap gap-0.5" aria-hidden="true">
+            {Array.from({ length: article1Tokens.openai }, (_, index) => (
+              <span
+                key={index}
+                class="h-3.5 w-2.5 rounded-[2px]"
+                style={{ backgroundColor: tokenColor }}
+              />
+            ))}
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function FullPlot() {
+  return (
+    <ul class="space-y-2 py-2">
+      {declaration.map(({ language, tokens }) => (
+        <li key={language} class="flex items-center gap-2 text-xs">
+          <span class="w-20 shrink-0 text-ink">{language}</span>
+          <span class="flex flex-1 items-center gap-2">
+            <span
+              class="block h-4"
+              style={{ width: `${(tokens / most) * 85}%`, backgroundColor: tokenColor }}
+            />
+            <span class="font-bold text-ink tabular-nums">{tokens.toLocaleString("en-US")}</span>
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function LanguageTokens({ class: className = "", detailed = false }) {
+  return (
+    <Chart
+      detailed={detailed}
+      id="language-tokens"
+      class={className}
+      title={
+        detailed
+          ? "The same text in 22 languages, in tokens"
+          : "The same sentences cost almost six times as much in Amharic as in English"
+      }
+      description={
+        detailed
+          ? "How many tokens OpenAI's GPT-5 has to read for the whole Universal Declaration of Human Rights."
+          : "Article 1 of the Universal Declaration of Human Rights. Each block is one token that OpenAI's GPT-5 has to read."
+      }
+      details={
+        <>
+          <p>
+            A language model reads text in pieces called{" "}
+            <a href="https://en.wikipedia.org/wiki/Byte-pair_encoding">tokens</a>. The list of
+            pieces is learned from a large collection of text, so languages that are common in that
+            collection get long pieces and the others are cut into short ones. In Amharic many
+            pieces are smaller than one letter. Companies that sell a model by use charge per token.
+          </p>
+          <p>
+            The program that cuts text into tokens is called a tokenizer, and some companies publish
+            theirs. We downloaded two, ran each text through them and counted the pieces: OpenAI's{" "}
+            <code>o200k_base</code>, used up to GPT-5, and the one of Mistral Large 4. OpenAI has
+            not said which tokenizer its newer models use, and Anthropic does not publish one for
+            Claude.
+          </p>
+          <p>
+            The result depends on the tokenizer. For the whole Declaration in Amharic, OpenAI's
+            tokenizer needs {Number(amharic.ratio.openai.toFixed(1))} times as many tokens as in
+            English, and Mistral's {amharic.ratio.mistral.toFixed(1)} times.
+          </p>
+          <p>
+            Translations differ in length too, so not all of the gap comes from the tokenizer. A
+            study of 22 languages reached the same conclusion with other texts:{" "}
+            <a href="https://arxiv.org/abs/2305.13707">Do All Languages Cost the Same?</a> People on
+            a monthly plan do not pay per token. A longer count can still use up their limits
+            sooner.
+          </p>
+          <p>
+            The Amharic file separates words with an old sign (፡). We replaced it with the spaces
+            people type today, which lowers the count. Accents stored as separate characters, as in
+            the Vietnamese file, were joined to their letters.
+          </p>
+        </>
+      }
+      source={{
+        items: [
+          {
+            name: "United Nations, via UDHR in XML",
+            href: "https://efele.net/udhr/",
+            use: "text of the declaration",
+          },
+          {
+            name: "OpenAI, tiktoken",
+            href: "https://github.com/openai/tiktoken",
+            use: "tokenizer",
+          },
+          detailed && {
+            name: "Mistral AI, Mistral Large 4",
+            href: "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+            use: "tokenizer",
+          },
+        ].filter(Boolean),
+        terms: detailed
+          ? "We ran each text through the two tokenizers, the programs that cut text into tokens."
+          : "We ran each text through OpenAI's tokenizer, the program that cuts text into tokens.",
+      }}
+      sourceNote={
+        <>
+          Counted by <code>extractors/access_tokens.py</code>.
+        </>
+      }
+    >
+      {detailed ? <FullPlot /> : <SimplePlot />}
+    </Chart>
+  );
+}

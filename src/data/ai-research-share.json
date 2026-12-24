@@ -1,0 +1,56 @@
+{
+  "research": [
+    {
+      "date": "2026-02",
+      "percent": 1.0
+    },
+    {
+      "date": "2026-08",
+      "percent": 26.0
+    },
+    {
+      "date": "2026-11",
+      "percent": 51.0
+    }
+  ],
+  "code": [
+    {
+      "date": "2026-02",
+      "percent": 7
+    },
+    {
+      "date": "2026-08",
+      "percent": 83
+    },
+    {
+      "date": "2026-11",
+      "percent": 97
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Analyze",
+      "percent": 78.0
+    },
+    {
+      "task": "Build",
+      "percent": 74.0
+    },
+    {
+      "task": "Communicate",
+      "percent": 70.0
+    },
+    {
+      "task": "Run",
+      "percent": 64.0
+    },
+    {
+      "task": "Design",
+      "percent": 32.0
+    },
+    {
+      "task": "Decide",
+      "percent": 14.0
+    }
+  ]
+}
