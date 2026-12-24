@@ -1,0 +1,137 @@
+import { CcBy } from "@/components/DataSource";
+import { Chart } from "@/components/Chart";
+import { BestLines, bestSoFar, drawnModels, gapsBetween, models } from "./BestLines";
+import { companyOf, regionColors } from "./companies";
+import { CompanyFilter, Toggle, ToggleRow, useChoices, useCompanies } from "./Filters";
+
+const places = [
+  { id: "us", name: "America", color: regionColors.us },
+  { id: "eu", name: "Europe", color: regionColors.eu },
+  { id: "china", name: "China", color: regionColors.china },
+];
+const linesOf = (group) =>
+  places.map((place) => {
+    const own = group.filter(({ organization }) => companyOf(organization).region === place.id);
+    return { ...place, group: own, best: bestSoFar(own) };
+  });
+const [america, europe, china] = linesOf(models);
+const gaps = gapsBetween(america.best, europe.best);
+const chinaGaps = gapsBetween(america.best, china.best);
+
+function Plot({ detailed }) {
+  const options = useChoices(detailed ? [] : ["gaps"]);
+  const companies = useCompanies(models);
+  const lines = linesOf(models.filter(companies.isOn));
+  const every = options.has("every");
+  const { best, others } = drawnModels(lines, every);
+  const [leader, ...followers] = lines;
+  // One panel per follower, on the same axes. A region without companies has no panel.
+  const panels = followers.filter((follower) => follower.best.length > 0);
+
+  return (
+    <>
+      {detailed ? (
+        <BestLines lines={lines} every={every} margin={186} cursor />
+      ) : (
+        <div class="grid gap-x-6 gap-y-8 py-2 md:grid-cols-2">
+          {(panels.length ? panels : [leader]).map((follower) => (
+            <div
+              key={follower.id}
+              class={`min-w-0 space-y-3 ${panels.length < 2 ? "md:col-span-2" : ""}`}
+            >
+              <h4 class="text-sm font-bold text-ink">
+                {follower === leader || !leader.best.length
+                  ? follower.name
+                  : `${follower.name} and America`}
+              </h4>
+              <BestLines
+                lines={follower === leader ? [leader] : [leader, follower]}
+                every={every}
+                gap={options.has("gaps") ? { leader: "us", follower: follower.id } : undefined}
+                margin={178}
+              />
+            </div>
+          ))}
+        </div>
+      )}
+      <CompanyFilter companies={companies} drawn={[...best, ...others]}>
+        <ToggleRow title="Details">
+          {!detailed && (
+            <Toggle on={options.has("gaps")} onToggle={() => options.toggle("gaps")}>
+              Months behind America
+            </Toggle>
+          )}
+          <Toggle on={every} onToggle={() => options.toggle("every")}>
+            Models that were not the best
+          </Toggle>
+        </ToggleRow>
+      </CompanyFilter>
+    </>
+  );
+}
+
+export function RegionLag({ class: className = "", detailed = false }) {
+  return (
+    <Chart
+      detailed={detailed}
+      id="region-lag"
+      class={className}
+      title={
+        detailed
+          ? "The best model of each region"
+          : "Europe is catching up, but still months behind"
+      }
+      description={
+        detailed
+          ? "Each step is a new best model from that region, among those anyone can buy or download. Each mark has the color of the company that made it."
+          : "Each line follows the best model so far from that place, among those anyone can buy or download. Each mark has the color of the company that made it. The dotted lines show how many months Europe and China needed to reach a score that America already had."
+      }
+      details={
+        <>
+          <p>
+            The score is the <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>,
+            which combines many tests into one number. The chart in the chapter measures the gap at
+            four round scores:{" "}
+            {gaps
+              .map(
+                ({ score, first, second, months }) =>
+                  `${score} (${first.model}, then ${second.model} ${months} months later)`,
+              )
+              .join(", ")}
+            . China needed{" "}
+            {chinaGaps.map(({ score, months }) => `${months} months for ${score}`).join(", ")}.
+          </p>
+          <p>
+            When you remove a company, the lines are worked out again without its models, so they
+            show the best of the companies that are left.
+          </p>
+          <p>
+            Scores have a margin of error of about 2 to 3 points, so the difference between the best
+            models of Europe and China is too small to be sure of. The gap at 140 is the most
+            sensitive one: Mistral Medium 3.5 stopped at 139.6 in April 2026, and with a slightly
+            higher score that gap would be 16 months.
+          </p>
+          <p>
+            Mistral is the only EU company with models on the index. We count Mistral 5 as European,
+            and Epoch lists it as joint work by Mistral AI and Nvidia, an American company.
+          </p>
+        </>
+      }
+      source={{
+        items: [{ name: "Epoch AI, AI models", href: "https://epoch.ai/data/ai-models" }],
+        terms: (
+          <>
+            Retrieved 23 December 2026, <CcBy />.
+          </>
+        ),
+      }}
+      sourceNote={
+        <>
+          Extracted from <code>data/access</code> by <code>extractors/access.py</code>.
+        </>
+      }
+    >
+      <Plot detailed={detailed} />
+    </Chart>
+  );
+}
