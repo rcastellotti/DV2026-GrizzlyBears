@@ -49,7 +49,12 @@ jobs:
             charts/critical-minerals charts/electricity-generation-mix \
             charts/electricity-generation-totals charts/wafer-lithography charts/mineral-prices \
             charts/bond-issuance charts/sox-index charts/openrouter-tokens \
-            charts/datacenter-development charts/cves-by-year charts/consumer-prices; do
+            charts/datacenter-development charts/cves-by-year charts/consumer-prices \
+            charts/frontier-access charts/invitation-head-start charts/weights-vs-hardware charts/price-vs-ability \
+            charts/subscription-affordability charts/access-gates charts/language-tokens \
+            charts/ai-use-map charts/ai-use-italy charts/eu-cloud-market charts/region-lag charts/university-models \
+            charts/university-computers charts/university-partners charts/internal-models \
+            charts/ai-research-share charts/claude-progress; do
             mkdir -p "dist/$route"
             cp dist/index.html "dist/$route/index.html"
           done
