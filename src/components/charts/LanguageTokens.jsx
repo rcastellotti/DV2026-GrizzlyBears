@@ -8,10 +8,6 @@ const shown = ["English", "Italian", "Hindi", "Burmese", "Amharic"].map((name) =
   languages.find(({ language }) => language === name),
 );
 const langCodes = { English: "en", Italian: "it", Hindi: "hi", Burmese: "my", Amharic: "am" };
-const declaration = languages
-  .map(({ language, declarationTokens }) => ({ language, tokens: declarationTokens.openai }))
-  .sort((a, b) => a.tokens - b.tokens);
-const most = declaration.at(-1).tokens;
 const amharic = languages.find(({ language }) => language === "Amharic");
 
 function SimplePlot() {
@@ -42,73 +38,27 @@ function SimplePlot() {
   );
 }
 
-function FullPlot() {
-  return (
-    <ul class="space-y-2 py-2">
-      {declaration.map(({ language, tokens }) => (
-        <li key={language} class="flex items-center gap-2 text-xs">
-          <span class="w-20 shrink-0 text-ink">{language}</span>
-          <span class="flex flex-1 items-center gap-2">
-            <span
-              class="block h-4"
-              style={{ width: `${(tokens / most) * 85}%`, backgroundColor: tokenColor }}
-            />
-            <span class="font-bold text-ink tabular-nums">{tokens.toLocaleString("en-US")}</span>
-          </span>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
 export function LanguageTokens({ class: className = "", detailed = false }) {
   return (
     <Chart
       detailed={detailed}
       id="language-tokens"
       class={className}
-      title={
-        detailed
-          ? "The same text in 22 languages, in tokens"
-          : "The same sentences cost almost six times as much in Amharic as in English"
-      }
-      description={
-        detailed
-          ? "How many tokens OpenAI's GPT-5 has to read for the whole Universal Declaration of Human Rights."
-          : "Article 1 of the Universal Declaration of Human Rights. Each block is one token that OpenAI's GPT-5 has to read."
-      }
+      title="The same sentences cost almost six times as much in Amharic as in English"
+      description="Article 1 of the Universal Declaration of Human Rights. Each block is one token that OpenAI's GPT-5 has to read."
       details={
         <>
           <p>
-            A language model reads text in pieces called{" "}
-            <a href="https://en.wikipedia.org/wiki/Byte-pair_encoding">tokens</a>. The list of
-            pieces is learned from a large collection of text, so languages that are common in that
-            collection get long pieces and the others are cut into short ones. In Amharic many
-            pieces are smaller than one letter. Companies that sell a model by use charge per token.
+            AI reads text in small pieces called{" "}
+            <a href="https://en.wikipedia.org/wiki/Byte-pair_encoding">tokens</a>, learned from a
+            large collection of text. Common languages get long pieces and rare ones get short
+            pieces: in Amharic, many are smaller than a letter.
           </p>
+          <p>Companies charge per token, so more blocks mean a higher price.</p>
           <p>
-            The program that cuts text into tokens is called a tokenizer, and some companies publish
-            theirs. We downloaded two, ran each text through them and counted the pieces: OpenAI's{" "}
-            <code>o200k_base</code>, used up to GPT-5, and the one of Mistral Large 4. OpenAI has
-            not said which tokenizer its newer models use, and Anthropic does not publish one for
-            Claude.
-          </p>
-          <p>
-            The result depends on the tokenizer. For the whole Declaration in Amharic, OpenAI's
-            tokenizer needs {Number(amharic.ratio.openai.toFixed(1))} times as many tokens as in
-            English, and Mistral's {amharic.ratio.mistral.toFixed(1)} times.
-          </p>
-          <p>
-            Translations differ in length too, so not all of the gap comes from the tokenizer. A
-            study of 22 languages reached the same conclusion with other texts:{" "}
-            <a href="https://arxiv.org/abs/2305.13707">Do All Languages Cost the Same?</a> People on
-            a monthly plan do not pay per token. A longer count can still use up their limits
-            sooner.
-          </p>
-          <p>
-            The Amharic file separates words with an old sign (፡). We replaced it with the spaces
-            people type today, which lowers the count. Accents stored as separate characters, as in
-            the Vietnamese file, were joined to their letters.
+            Other companies cut text differently: for the whole Declaration, Amharic needs{" "}
+            {Number(amharic.ratio.openai.toFixed(1))} times as many tokens as English with OpenAI,
+            but {amharic.ratio.mistral.toFixed(1)} times with Mistral.
           </p>
         </>
       }
@@ -124,15 +74,9 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
             href: "https://github.com/openai/tiktoken",
             use: "tokenizer",
           },
-          detailed && {
-            name: "Mistral AI, Mistral Large 4",
-            href: "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
-            use: "tokenizer",
-          },
-        ].filter(Boolean),
-        terms: detailed
-          ? "We ran each text through the two tokenizers, the programs that cut text into tokens."
-          : "We ran each text through OpenAI's tokenizer, the program that cuts text into tokens.",
+        ],
+        terms:
+          "We ran each text through OpenAI's tokenizer, the program that cuts text into tokens.",
       }}
       sourceNote={
         <>
@@ -140,7 +84,7 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }
