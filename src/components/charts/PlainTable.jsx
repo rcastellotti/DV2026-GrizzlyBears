@@ -1,4 +1,4 @@
-// Table for the "more info" pages. Each column has a `label`, a `cell` function
+// Table for the enlarged charts. Each column has a `label`, a `cell` function
 // and optionally `number` (right-aligned), `strong` and `wide` (left out on phones).
 // The first column names the row.
 export function PlainTable({ columns, rows, label, class: className = "" }) {

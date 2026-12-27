@@ -24,6 +24,12 @@
 }
 
 @layer base {
+  /* The page keeps its place and its width behind an enlarged chart. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+    scrollbar-gutter: stable;
+  }
+
   body {
     min-width: 300px;
     margin: 0;

@@ -1,6 +1,9 @@
+import { useContext } from "preact/hooks";
 import { DataSource } from "@/components/DataSource";
+import { OpenChart } from "@/openChart";
 
-const basePath = import.meta.env.BASE_URL;
+const headerButton =
+  "shrink-0 cursor-pointer text-xs whitespace-nowrap underline underline-offset-3 hover:no-underline focus-visible:outline focus-visible:outline-offset-2";
 
 export function ChartHint({ children, detail }) {
   return (
@@ -12,6 +15,7 @@ export function ChartHint({ children, detail }) {
   );
 }
 
+// `detailed` is the enlarged version, which `ChartDialog` shows.
 export function Chart({
   id,
   title,
@@ -28,24 +32,25 @@ export function Chart({
   class: className = "",
   children,
 }) {
+  const openChart = useContext(OpenChart);
+
   return (
     <article
-      id={id}
-      class={`flex min-w-0 flex-col overflow-hidden border border-ink bg-paper p-0 shadow-[4px_4px_0_rgba(24,24,24,0.12)] ${className}`}
+      id={detailed ? undefined : id}
+      class={`flex min-w-0 flex-col ${detailed ? "" : "overflow-hidden"} border border-ink bg-paper p-0 shadow-[4px_4px_0_rgba(24,24,24,0.12)] ${className}`}
     >
       <header
-        class={`flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite px-2.5 py-1 ${draft ? "bg-red-600 text-white" : "bg-ink text-paper"}`}
+        class={`flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite px-2.5 py-1 ${detailed ? "sticky top-0 z-30" : ""} ${draft ? "bg-red-600 text-white" : "bg-ink text-paper"}`}
       >
-        <h3 id={`${id}-title`} class="min-w-0 text-base font-bold">
-          {draft ? `Draft: ${title}` : title}
-        </h3>
-        {!detailed && (
-          <a
-            class="shrink-0 text-xs whitespace-nowrap text-inherit normal-case hover:text-inherit focus-visible:outline focus-visible:outline-offset-2"
-            href={`${basePath}charts/${id}/`}
-          >
+        <h3 class="min-w-0 text-base font-bold">{draft ? `Draft: ${title}` : title}</h3>
+        {detailed ? (
+          <form method="dialog" class="contents">
+            <button class={headerButton}>close</button>
+          </form>
+        ) : (
+          <button type="button" class={headerButton} onClick={() => openChart(id)}>
             more info
-          </a>
+          </button>
         )}
       </header>
       {description && <p class="px-4 pt-4 pb-1 text-xs text-ink-soft">{description}</p>}

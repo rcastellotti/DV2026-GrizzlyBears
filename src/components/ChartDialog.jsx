@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "preact/hooks";
 import { CapexBarchart } from "@/components/charts/CapexBarchart";
 import { CdsSpreads } from "@/components/charts/CdsSpreads";
 import { CarbonIntensityMap } from "@/components/charts/CarbonIntensityMap";
@@ -72,20 +73,28 @@ const charts = new Map([
   ["university-partners", UniversityPartners],
 ]);
 
-export function ChartPage({ slug }) {
+// Shows a chart larger, with its additional information, over the blurred page.
+// The browser closes a <dialog> on Escape and gives the focus back to the button.
+export function ChartDialog({ slug, onClose }) {
+  const dialog = useRef(null);
+  const pressedOutside = useRef(false);
   const SelectedChart = charts.get(slug);
 
-  if (!SelectedChart) {
-    return (
-      <div class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10">
-        <p class="text-sm text-ink-soft">Chart not found.</p>
-      </div>
-    );
-  }
+  useEffect(() => dialog.current.showModal(), []);
+
+  // The chart covers the whole dialog, so a click on the dialog itself is on the background.
+  // The press must start there too, or selecting text up to the edge would close it.
+  const isOutside = ({ target }) => target === dialog.current;
 
   return (
-    <div class="px-[72px] max-[1120px]:px-[52px] max-[920px]:px-[30px] max-[620px]:px-[18px] flex-1 py-8 sm:py-10">
+    <dialog
+      ref={dialog}
+      onClose={onClose}
+      onPointerDown={(event) => (pressedOutside.current = isOutside(event))}
+      onClick={(event) => pressedOutside.current && isOutside(event) && dialog.current.close()}
+      class="m-auto max-h-[calc(100dvh-3rem)] w-[calc(100%-3rem)] max-w-[1140px] overflow-y-auto overscroll-contain bg-paper text-ink backdrop:bg-ink/25 backdrop:backdrop-blur-sm max-[620px]:w-[calc(100%-1.5rem)]"
+    >
       <SelectedChart class="w-full" detailed />
-    </div>
+    </dialog>
   );
 }
