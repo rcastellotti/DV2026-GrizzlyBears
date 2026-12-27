@@ -5,6 +5,7 @@ import { Chart } from "@/components/Chart";
 import dataset from "@/data/weights-vs-hardware.json";
 import { formatDay, usePlotWidth } from "./access";
 import { CompanyMark, companyOf, drawMarks } from "./companies";
+import { AbilityScore } from "./AbilityScore";
 import { CompanyFilter, useCompanies } from "./Filters";
 import { pointTooltip } from "./pointTooltip";
 import { Waffle } from "./Waffle";
@@ -238,25 +239,30 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="weights-vs-hardware"
       class={className}
-      title={
-        detailed
-          ? `Only ${countIn(quadrants[0], models)} of ${models.length} free models are powerful and efficient`
-          : "Few gaming PCs can run the best free AI"
-      }
-      description={
-        detailed
-          ? `Each mark is a free model released in 2026, in the color of the company that made it. Efficient means that it fits in ${largestCard} GB, the most graphics memory in a survey of gaming PCs. Powerful means that it scores at least ${powerfulFrom}, like GPT-5 in August 2025.`
-          : "Each square is one gaming PC out of 100. Colored squares have enough graphics memory for the model. November 2026."
-      }
+      title="Few gaming PCs can run the best free AI"
+      description="Each square is one gaming PC out of 100. Colored squares have enough graphics memory for the model. November 2026."
       details={
         <>
           <p>
-            The ability score is the{" "}
-            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>, which combines
-            many benchmarks into one number. The best paid model scores{" "}
-            {Math.round(dataset.bestPublic.eci)}. Scores have a margin of error of about 2 to 3
-            points, so models close to the line at {powerfulFrom} could fall on either side: three
-            of the four powerful and efficient ones are within one point of it.
+            The weights of a model are the numbers it learned in training. To run a model on your
+            own computer, its weights have to fit in the memory of the graphics card.
+          </p>
+          <AbilityScore />
+          <p>
+            The plot shows how many gaming PCs out of 100 have enough graphics memory for two
+            models: the best of the small free ones, and the best free one. The PCs are those in
+            Valve's survey of Steam users.
+          </p>
+          <p>
+            The chart at the end has all the free models of 2026, by the memory they need and by
+            their score. The vertical line is at {largestCard} GB, the most graphics memory in the
+            survey. The horizontal line is at {powerfulFrom}, the score of GPT-5.
+          </p>
+          <p>
+            Only {countIn(quadrants[0], models)} of {models.length} models are both powerful and
+            efficient. Scores have a margin of error of about 2 to 3 points, and three of the four
+            are within one point of the line, so they could fall on either side of it. The best paid
+            model scores {Math.round(dataset.bestPublic.eci)}.
           </p>
           <p>
             Memory is the number of parameters times half a byte. Storing each parameter in 4 bits
@@ -276,6 +282,11 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
           </p>
         </>
       }
+      more={{
+        title: `Only ${countIn(quadrants[0], models)} of ${models.length} free models are powerful and efficient`,
+        description: `Each mark is a free model released in 2026, in the color of the company that made it. Efficient means that it fits in ${largestCard} GB, the most graphics memory in a survey of gaming PCs. Powerful means that it scores at least ${powerfulFrom}, like GPT-5 in August 2025.`,
+        chart: <FullPlot />,
+      }}
       source={{
         items: [
           {
@@ -302,13 +313,13 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
       }}
       sourceNote={
         <>
-          Extracted from <code>data/access</code> by <code>extractors/access.py</code>.
-          Compressed re-releases of a model already shown are left out. Inkling 2 Mini and Qwen 3.8
-          27B would overlap, so they are drawn side by side.
+          Extracted from <code>data/access</code> by <code>extractors/access.py</code>. Compressed
+          re-releases of a model already shown are left out. Inkling 2 Mini and Qwen 3.8 27B would
+          overlap, so they are drawn side by side.
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }

@@ -67,25 +67,42 @@ export function EuCloudMarket({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The largest European providers, SAP and Deutsche Telekom, have about 2% of the market
-            each. The figures come from Synergy Research Group, a market research company, as quoted
-            by the European Commission in the study behind its{" "}
+            Cloud computing means renting someone else's computers. Many AI services run on them, so
+            the owner of the computers can raise the price, change the rules or switch a customer
+            off.
+          </p>
+          <p>
+            The squares show how every €100 that Europe spent on cloud in {dataset.year} was
+            divided. The bars show the whole market from 2017 to 2024, in billions of euros, and the
+            part paid to European companies.
+          </p>
+          <p>
+            What European companies are paid more than tripled, but the market became more than six
+            times as large, so their share fell from 29% to 15%. The largest of them, SAP and
+            Deutsche Telekom, have about 2% of the market each.
+          </p>
+          <p>
+            The figures come from Synergy Research Group, a market research company, as quoted by
+            the European Commission in the study behind its{" "}
             <a href="https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada">
               proposal for a Cloud and AI Development Act
             </a>
-            .
+            . To read them:
           </p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>
+              the yearly values were read off the chart that Synergy published in July 2025, so they
+              can be wrong by a few hundred million euros or half a percentage point
+            </li>
+            <li>what European companies are paid is their share times the size of the market</li>
+            <li>
+              "Other providers" is what remains, by our subtraction. Synergy says that they are
+              smaller American and Asian providers, so the American part is larger than the three
+              companies alone. We found no published total for it
+            </li>
+          </ul>
           <p>
-            "Other providers" is what remains, by our subtraction. The yearly values were read off
-            the chart that Synergy published in July 2025, so they can be wrong by a few hundred
-            million euros or half a percentage point. What European companies are paid is their
-            share times the size of the market. It more than tripled from 2017 to 2024 while the
-            market became more than six times as large, so their share fell from 29% to 15%.
-          </p>
-          <p>
-            We found no published total for all American companies. Synergy says that the "others"
-            are smaller American and Asian providers, so the American part is larger than the three
-            companies alone. In earlier releases it gave the three of them{" "}
+            In earlier releases Synergy gave the three American companies{" "}
             <a href="https://www.srgresearch.com/articles/european-cloud-providers-double-in-size-but-lose-market-share">
               69% in spring 2021
             </a>{" "}

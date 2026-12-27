@@ -1,6 +1,7 @@
 import { utcDay, utcFormat } from "d3";
 import { CcBy } from "@/components/DataSource";
 import { Chart } from "@/components/Chart";
+import { AbilityScore } from "./AbilityScore";
 import { BestLines, bestSoFar, drawnModels, invitation, models } from "./BestLines";
 import { neutrals } from "./companies";
 import { CompanyFilter, Toggle, ToggleRow, useChoices, useCompanies } from "./Filters";
@@ -126,46 +127,50 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="frontier-access"
       class={className}
-      title={detailed ? "Paid and free AI, large and small" : "Free AI is months behind paid AI"}
-      description={
-        detailed
-          ? "Each line follows the best model so far, and each mark has the color of the company that made it. Small paid models are the cheaper versions that companies sell next to their main ones. Small free models can run on a good laptop."
-          : "Each line follows the best model so far, and steps up when a better one comes out. Each mark has the color of the company that made it. The dotted lines show how many months free AI needed to reach a score that paid AI already had."
-      }
+      title="Free AI is months behind paid AI"
+      description="Each line follows the best model so far, and steps up when a better one comes out. Each mark has the color of the company that made it. The dotted lines show how many months free AI needed to reach a score that paid AI already had."
       details={
         <>
+          <AbilityScore />
           <p>
-            The <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a> (ECI)
-            combines more than 50 benchmarks into one score with{" "}
-            <a href="https://en.wikipedia.org/wiki/Item_response_theory">item response theory</a>,
-            the method used to grade standardized tests: each benchmark gets a difficulty, each
-            model an ability. The scale is fixed so that Claude 3.5 Sonnet scores 130 and GPT-5
-            scores 150. It has no meaningful zero, so the axis starts at 110.
+            Free means open-weight: anyone can download the model. A paid model can be used, but not
+            downloaded.
           </p>
           <p>
-            The months in the table compare the scores as published. Epoch counts a free model as
-            caught up when the difference is not statistically significant, and with that looser
-            rule measured{" "}
+            The plot shows the best score reached so far by paid and by free models. A line steps up
+            when a better model comes out, and each mark is that model. The dotted lines measure how
+            many months free AI needed to reach a score that paid AI already had. The axis starts at
+            110.
+          </p>
+          <p>
+            Free AI follows paid AI by several months. Epoch measured{" "}
             <a href="https://epoch.ai/data-insights/open-closed-eci-gap">four months</a> between
-            January and May 2026, or six months with a strict rule like ours.
+            January and May 2026, because it counts a free model as caught up when the difference is
+            not statistically significant. With a strict rule like ours, it measured six.
           </p>
           <p>
-            When you remove a company, the lines are worked out again without its models, so they
-            show the best of the companies that are left.
+            The chart at the end adds small models, with a table of when each group first reached a
+            round score. We chose the small ones in two ways:
           </p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>
+              free ones have fewer than 40 billion parameters,{" "}
+              <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">
+                Epoch's cut-off
+              </a>{" "}
+              for a laptop
+            </li>
+            <li>
+              companies do not publish the size of their paid models, so we picked the small ones by
+              the name of the tier: Claude Sonnet and Haiku, GPT mini, nano, Terra and Luna, Gemini
+              Flash, Hydrogen and Helium, Muse Ember, and the mini and fast versions of Grok. Three
+              of them, Claude Sonnet 3.5, 3.7 and 4.5, were also the best Claude on sale when they
+              came out
+            </li>
+          </ul>
           <p>
-            Companies do not publish the size of their paid models, so we picked the small ones by
-            the name of the tier: Claude Sonnet and Haiku, GPT mini, nano, Terra and Luna, Gemini
-            Flash, Hydrogen and Helium, Muse Ember, and the mini and fast versions of Grok. Three of
-            them, Claude Sonnet 3.5, 3.7 and 4.5, were also the best Claude on sale when they came
-            out. Gemini Helium (18 December 2026) is not on the line, because it scored 167 and
-            GPT-6.1 Terra had already done slightly better in October.
-          </p>
-          <p>
-            Free means open-weight: anyone can download the model. For free models, small means
-            fewer than 40 billion parameters,{" "}
-            <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Epoch's cut-off</a>{" "}
-            for a laptop.
+            Gemini Helium (18 December 2026) is not on the line, because it scored 167 and GPT-6.1
+            Terra had already done slightly better in October.
           </p>
           <p>
             {invited.model}, which only invited organizations can use, is not on the chart. It
@@ -174,8 +179,18 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
             {bestPaid.low.toFixed(0)} to {bestPaid.high.toFixed(0)}), so its lead is not certain.
             Claude Mythos has no general score from Epoch.
           </p>
+          <p>
+            When you remove a company, the lines are worked out again without its models, so they
+            show the best of the companies that are left.
+          </p>
         </>
       }
+      more={{
+        title: "Paid and free AI, large and small",
+        description:
+          "Each line follows the best model so far, and each mark has the color of the company that made it. Small paid models are the cheaper versions that companies sell next to their main ones. Small free models can run on a good laptop.",
+        chart: <Plot detailed />,
+      }}
       source={{
         items: [
           { name: "Epoch AI, Epoch Capabilities Index", href: "https://epoch.ai/benchmarks/eci" },
@@ -189,12 +204,12 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
       sourceNote={
         <>
           Extracted from <code>data/access/epoch-eci-scores.csv</code> by{" "}
-          <code>extractors/access.py</code>. Access categories are Epoch's "Model
-          accessibility" field.
+          <code>extractors/access.py</code>. Access categories are Epoch's "Model accessibility"
+          field.
         </>
       }
     >
-      <Plot detailed={detailed} />
+      <Plot />
     </Chart>
   );
 }

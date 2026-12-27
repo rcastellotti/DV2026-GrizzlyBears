@@ -32,8 +32,17 @@ export function UniversityComputers({ class: className = "", detailed = false })
       details={
         <>
           <p>
-            Chips of different kinds are converted into the number of Nvidia H100 chips with the
-            same computing power. Alps has 10,752 Nvidia Grace Hopper chips, as its operator{" "}
+            AI models are trained on computers with many AI chips, and{" "}
+            <a href="https://arxiv.org/abs/2410.23261">their price</a> is a big reason why
+            universities make fewer models than before.
+          </p>
+          <p>
+            The plot shows how many chips each computer has. Chips of different kinds are converted
+            into the number of Nvidia H100 chips with the same computing power.
+          </p>
+          <p>
+            Alps, Switzerland's national supercomputer, has less than 1% of the chips of Colossus 2.
+            It has 10,752 Nvidia Grace Hopper chips, as its operator{" "}
             <a href="https://www.cscs.ch/computers/alps">CSCS</a> reports. CSCS belongs to ETH
             Zurich and serves researchers from all over Switzerland. Isambard-AI is run by the
             University of Bristol for the whole United Kingdom. Both are paid for with public money.

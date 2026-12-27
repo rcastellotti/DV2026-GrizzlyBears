@@ -22,6 +22,7 @@ export function Chart({
   description,
   intro,
   details,
+  more,
   detailed = false,
   caption,
   captionClass = "space-y-2",
@@ -69,6 +70,14 @@ export function Chart({
           {intro && <p>{intro}</p>}
           {details && <div class="space-y-3">{details}</div>}
         </aside>
+      )}
+      {/* `more` is a second chart: `{ title, description, chart }`. */}
+      {detailed && more && (
+        <section class="space-y-3 border-t border-ink/25 p-4">
+          <h3 class="text-base font-bold">{more.title}</h3>
+          {more.description && <p class="text-xs text-ink-soft">{more.description}</p>}
+          {more.chart}
+        </section>
       )}
     </article>
   );

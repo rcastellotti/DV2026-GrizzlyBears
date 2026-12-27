@@ -265,9 +265,9 @@ function SearchableMaps() {
 
   return (
     <div class="space-y-4">
+      <Maps found={found} />
       <SearchBox query={query} onQuery={setQuery} />
       <CountryTable rows={rows} columns={columns} label="AI use in every country" />
-      <Maps found={found} />
     </div>
   );
 }
@@ -283,19 +283,21 @@ export function AiUseMap({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            These are estimates by Microsoft. It sees which AI sites and apps are opened on Windows
-            computers that share data with it, then scales that up to the whole population aged 15
-            to 64, phones included. One visit in the period is enough to count as a user.
+            A person counts as a user if they opened an AI site or app at least once between January
+            and March 2026. These are estimates by Microsoft. It sees which ones are opened on
+            Windows computers that share data with it, then scales that up to the whole population
+            aged 15 to 64, phones included.
           </p>
           <p>
-            Where Microsoft has too little data, it gives a country the average of its region.
-            Twelve countries in West Africa have the same number, {byIso3.get("NGA").percent}, for
-            this reason. Surveys that ask people directly usually find more users: Eurostat's gives{" "}
-            <a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table">
-              48 in 100 for the European Union
+            Both plots are{" "}
+            <a href="https://en.wikipedia.org/wiki/Choropleth_map">choropleth maps</a>, where the
+            color of a country stands for its value: the darker, the more people use AI. The
+            projections,{" "}
+            <a href="https://en.wikipedia.org/wiki/Lambert_azimuthal_equal-area_projection">
+              Lambert azimuthal equal-area
             </a>{" "}
-            and ranks some countries differently, but it does not cover the rest of the world. There
-            France is at 55, above the average but 16th out of 27.
+            and <a href="https://en.wikipedia.org/wiki/Equal_Earth_projection">Equal Earth</a>, keep
+            the areas of countries in proportion.
           </p>
           <p>
             Italy is number {italyRank} of {dataset.countries.length} economies. The color scale
@@ -306,13 +308,17 @@ export function AiUseMap({ class: className = "", detailed = false }) {
             are above it, and Singapore is too small to see on this map.
           </p>
           <p>
-            Both are <a href="https://en.wikipedia.org/wiki/Choropleth_map">choropleth maps</a>,
-            where the color of a country stands for its value. The projections,{" "}
-            <a href="https://en.wikipedia.org/wiki/Lambert_azimuthal_equal-area_projection">
-              Lambert azimuthal equal-area
+            Where Microsoft has too little data, it gives a country the average of its region.
+            Twelve countries in West Africa have the same number, {byIso3.get("NGA").percent}, for
+            this reason.
+          </p>
+          <p>
+            Surveys that ask people directly usually find more users: Eurostat's gives{" "}
+            <a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table">
+              48 in 100 for the European Union
             </a>{" "}
-            and <a href="https://en.wikipedia.org/wiki/Equal_Earth_projection">Equal Earth</a>, keep
-            the areas of countries in proportion.
+            and ranks some countries differently, but it does not cover the rest of the world. There
+            France is at 55, above the average but 16th out of 27.
           </p>
         </>
       }

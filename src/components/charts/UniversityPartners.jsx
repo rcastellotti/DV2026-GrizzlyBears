@@ -113,26 +113,30 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
       detailed={detailed}
       id="university-partners"
       class={className}
-      title={
-        detailed
-          ? "The 30 universities closest to industry"
-          : "Famous universities work with companies the most"
-      }
+      title="Famous universities work with companies the most"
       description={`AI models that each university made together with a company since 2020. The number before the name is its place among ${joint.universities} universities.`}
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
-      caption={!detailed && <Key items={regionKey(["china", "us", "eu"])} />}
+      caption={<Key items={regionKey(["china", "us", "eu"])} />}
       details={
         <>
           <p>
-            Of the {joint.models} models made by a university and a company together,{" "}
-            {joint.topTenModels} involve at least one of the first ten universities. {joint.once}{" "}
+            Some universities build AI models together with a company. We count a model when both a
+            university and a company signed it.
+          </p>
+          <p>
+            The plot shows how many of these models seven famous universities have made since 2020,
+            and how many all the Italian ones together. The list at the end has the first 30 of{" "}
+            {joint.universities} universities.
+          </p>
+          <p>
+            Ten universities took part in half of this work. Of the {joint.models} models,{" "}
+            {joint.topTenModels} involve at least one of the first ten, and {joint.once}{" "}
             universities appear only once. The Italian one is DiffSBDD (2022), a model for designing
             medicines, with the University of Rome among eight partners.
           </p>
           <p>
-            We count models that both a university and a company signed. Donations, shared
-            laboratories, professors with a second job in a company and start-ups founded by
-            students do not show up here, so this measures one kind of tie. OpenAI's{" "}
+            This measures one kind of tie. Donations, shared laboratories, professors with a second
+            job in a company and start-ups founded by students do not show up here. OpenAI's{" "}
             <a href="https://openai.com/index/introducing-nextgenai/">NextGenAI</a> program, worth
             50 million dollars, started in 2025 with Harvard, MIT, Oxford and Caltech among its
             members, next to less famous ones such as the University of Mississippi.
@@ -144,6 +148,7 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
           </p>
         </>
       }
+      more={{ title: "The 30 universities closest to industry", chart: <FullPlot /> }}
       source={{
         items: [{ name: "Epoch AI, all AI models", href: "https://epoch.ai/data/ai-models" }],
         terms: (
@@ -158,7 +163,7 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimpleBars rows={simpleRows} />}
+      <SimpleBars rows={simpleRows} />
     </Chart>
   );
 }

@@ -4,6 +4,7 @@ import { CcBy } from "@/components/DataSource";
 import { Chart } from "@/components/Chart";
 import models from "@/data/price-vs-ability.json";
 import { formatDay, usePlotWidth } from "./access";
+import { AbilityScore } from "./AbilityScore";
 import { CompanyMark, companyOf, drawMarks } from "./companies";
 import { CompanyFilter, useCompanies } from "./Filters";
 import { pointTooltip } from "./pointTooltip";
@@ -206,48 +207,63 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="price-vs-ability"
       class={className}
-      title={
-        detailed
-          ? `What one dollar buys from ${models.length} AI models`
-          : "Free AI has caught up on cheap models, not on powerful ones"
-      }
-      description={
-        detailed
-          ? "Each mark is a model released in 2026, sold by the company that made it. The higher the mark, the better the model. The further right, the cheaper."
-          : "The ability score, and the pages of English text that each AI writes for $1 when its maker runs it. The bars of the two groups have different scales. December 2026."
-      }
+      title="Free AI has caught up on cheap models, not on powerful ones"
+      description="The ability score, and the pages of English text that each AI writes for $1 when its maker runs it. The bars of the two groups have different scales. December 2026."
       details={
         <>
           <p>
-            Companies sell AI to developers per <strong>token</strong>, a small piece of text. We
-            turned the price into pages with OpenAI's rule of thumb that{" "}
+            Companies sell AI to developers per token, a small piece of text. We turned the price
+            into pages with OpenAI's rule of thumb that{" "}
             <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">
               100 tokens are about 75 English words
             </a>
-            , and counted 500 words per page. Each company cuts text into tokens in its own way, so
-            the pages are approximate.
+            , and counted 500 words per page.
+          </p>
+          <AbilityScore />
+          <p>
+            The plot shows the score of three cheap models and three powerful ones, and how many
+            pages each writes for one dollar. The chart at the end has all the {models.length}{" "}
+            models of 2026 with at least 150 points, the score of GPT-5. Its horizontal axis is{" "}
+            <a href="https://en.wikipedia.org/wiki/Logarithmic_scale">logarithmic</a>: each mark is
+            ten times the one before.
           </p>
           <p>
-            Two costs are left out: the text that the model reads, and the hidden notes that many
-            models write while they reason, which are billed like the answer. In practice a dollar
-            buys fewer pages than the chart shows.
+            Among the cheap models, free ones score about the same as Claude Haiku 5.5. Among the
+            powerful ones they are still behind: Kimi K3.1 Pro costs half as much as Claude Opus
+            5.6, but scores 14 points less. Scores have a margin of error of about 2 to 5 points, so
+            models near 160 are equally good as far as this index can tell.
           </p>
-          <p>
-            The price is the standard one of the company that made the model, without temporary
-            discounts and without the faster or slower versions. DeepSeek charges twice as much at
-            busy hours, and its price is for a slightly newer version than the one with the score.
-            Models that their own maker does not sell on OpenRouter are missing. Anyone can offer an
-            open-weight model, so some of these cost less elsewhere.
-          </p>
-          <p>
-            The ability score is the{" "}
-            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>. Scores have a
-            margin of error of about 2 to 5 points, so models near 160 are equally good as far as
-            this index can tell. Only models with at least 150 points, the score of GPT-5, are
-            shown.
-          </p>
+          <p>To read the prices:</p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>
+              the pages are approximate, because each company cuts text into tokens in its own way
+            </li>
+            <li>
+              in practice a dollar buys fewer pages. We leave out the text that the model reads and
+              the hidden notes that many models write while they reason, which are billed like the
+              answer
+            </li>
+            <li>
+              the price is the standard one of the company that made the model, without temporary
+              discounts and without the faster or slower versions
+            </li>
+            <li>
+              DeepSeek charges twice as much at busy hours, and its price is for a slightly newer
+              version than the one with the score
+            </li>
+            <li>
+              models that their own maker does not sell on OpenRouter are missing. Anyone can offer
+              an open-weight model, so some of these cost less elsewhere
+            </li>
+          </ul>
         </>
       }
+      more={{
+        title: `What one dollar buys from ${models.length} AI models`,
+        description:
+          "Each mark is a model released in 2026, sold by the company that made it. The higher the mark, the better the model. The further right, the cheaper.",
+        chart: <FullPlot />,
+      }}
       source={{
         items: [
           {
@@ -278,7 +294,7 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }

@@ -21,15 +21,18 @@ export function InternalModels({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The list follows Anthropic's report of 10 December 2026, plus Model 8 from a later post.
-            Number 3 came out as Claude Mythos 5.2, for invited customers. Claude Fable 5.2, which
-            anyone can buy, was released on the same day and is described in the same document.
+            An internal model is one that only the company's own staff can use. Anthropic numbers
+            the ones it used before giving them a public name, from 1 to 8. The count is separate
+            from product names such as Claude 5.
           </p>
           <p>
-            Claude Opus 5.6 and Sonnet 5.6 went on sale on 21 December, after that report. Anthropic
-            has not said whether they come from one of the numbered models. Models that already had
-            a public name when the report came out never get a number, so this is not a count of
-            everything Anthropic makes.
+            The plot shows what happened to each. The list follows Anthropic's report of 10 December
+            2026, plus Model 8 from a later post.
+          </p>
+          <p>
+            Only number 3 came out, as Claude Mythos 5.2, for invited customers. Claude Fable 5.2,
+            which anyone can buy, was released on the same day and is described in the same
+            document.
           </p>
           <p>
             Anthropic writes that Model 7 is more capable than any model it has released and that it
@@ -37,6 +40,12 @@ export function InternalModels({ class: className = "", detailed = false }) {
             but it was slightly better at research on AI. For its first 14 days, Anthropic asked its
             staff to use Model 8 for safety work and not to build stronger AI. By its own estimate,
             0.3% of the use still went to building stronger AI.
+          </p>
+          <p>
+            This is not a count of everything Anthropic makes. Models that already had a public name
+            when the report came out never get a number. Claude Opus 5.6 and Sonnet 5.6 went on sale
+            on 21 December, after that report, and Anthropic has not said whether they come from one
+            of the numbered models.
           </p>
         </>
       }

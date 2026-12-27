@@ -53,10 +53,22 @@ export function InvitationHeadStart({ class: className = "", detailed = false })
       details={
         <>
           <p>
-            The cyber index is built like the Epoch Capabilities Index, from 35 cybersecurity
-            benchmarks. The data stops on 8 October 2026, so Mythos 5.2 (9 November) is not
-            included. By that date no open-weight model had matched any of the Mythos models or
-            GPT-5.5-Cyber. One had matched GPT-5.4-Cyber: Kimi K3, on 16 July.
+            Some AI models are only for customers that the company invites. The ones here are very
+            good at finding security holes in software, which helps to fix them and also to attack.
+          </p>
+          <p>
+            The plot shows for how many days each of them was better than any model on public sale.
+            The count stops when a public model scores at least as high on Epoch's cyber index,
+            which is built like the{" "}
+            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>, from 35
+            cybersecurity benchmarks.
+          </p>
+          <p>
+            The longest lead was{" "}
+            {Math.max(...dataset.rows.map(({ headStartDays }) => headStartDays))} days, and
+            GPT-5.4-Cyber had none. No open-weight model had matched any of the Mythos models or
+            GPT-5.5-Cyber by 8 October 2026, when the data stops. One had matched GPT-5.4-Cyber:
+            Kimi K3, on 16 July. Mythos 5.2 (9 November) came out too late to be included.
           </p>
           <p>
             The scores are uncertain: the 90% intervals of an invitation-only model and of the

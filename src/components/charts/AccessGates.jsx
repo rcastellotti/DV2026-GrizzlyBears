@@ -138,12 +138,25 @@ export function AccessGates({ class: className = "", detailed = false }) {
       title="Each step lets in fewer people"
       description="Six things AI companies offer, and who can use them. December 2026."
       details={
-        <p>
-          The six rows are our selection. We read the companies' own pages on 23 December 2026.
-          These programs changed several times during the year: Anthropic merged Project Glasswing,
-          the first Mythos program, into its Cyber Verification Program on 6 October. Apart from the
-          free models, all of them also require being in a supported country.
-        </p>
+        <>
+          <p>
+            AI companies do not offer everything to everyone. Some things are free, some are for
+            sale, some need the company's approval, and some stay inside.
+          </p>
+          <p>
+            The table shows six of them, and who can use each. A half circle means that only some of
+            those people can.
+          </p>
+          <p>
+            Each row lets in fewer people than the one above. Apart from the free models, all of
+            them also require being in a supported country.
+          </p>
+          <p>
+            The six rows are our selection. We read the companies' own pages on 23 December 2026.
+            These programs changed several times during the year: Anthropic merged Project
+            Glasswing, the first Mythos program, into its Cyber Verification Program on 6 October.
+          </p>
+        </>
       }
       source={{
         items: [{ name: "Company policy pages, linked in each row" }],
