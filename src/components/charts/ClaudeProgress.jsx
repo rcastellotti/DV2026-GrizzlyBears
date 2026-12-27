@@ -154,20 +154,24 @@ export function ClaudeProgress({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The score is Anthropic's version of the{" "}
+            The ability score here is Anthropic's own version of the{" "}
             <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>, which combines
-            many tests into one number. We read the points off the figure in Anthropic's report of
-            10 December 2026. Models 1 and 8 are not in that figure. Two of the empty circles are
-            early versions, of Mythos Preview and of Model 2. The newest scores are the least
-            certain: the 95% range of Model 7 goes from about 179 to 206.
+            many tests into one number.
           </p>
           <p>
-            We fitted a line that may bend once, in October 2025 (
+            The plot shows the score of each Claude model on the day Anthropic's staff could start
+            using it. The line is fitted to the models that beat all the earlier ones, and it may
+            bend once, in October 2025 (
             <a href="https://en.wikipedia.org/wiki/Segmented_regression">segmented regression</a>,
-            by <a href="https://en.wikipedia.org/wiki/Least_squares">least squares</a>), through the
-            models that beat all the earlier ones. It rises {before} points a year before the bend
-            and {after} after it. Anthropic reports 15 and 32.6, or 2.2 times as fast (95% interval
-            1.7 to 2.7). METR measured 1.9 times (1.5 to 2.8) in October.
+            by <a href="https://en.wikipedia.org/wiki/Least_squares">least squares</a>).
+          </p>
+          <p>
+            The line rises {before} points a year before the bend and {after} after it. Anthropic
+            reports 15 and 32.6, or 2.2 times as fast (95% interval 1.7 to 2.7). METR measured 1.9
+            times (1.5 to 2.8) in October. It guesses that about 80% of the current acceleration
+            comes from using AI, "with substantial uncertainty", and that other causes played a
+            large part in late 2025. It ruled out one: the computing power used for training did not
+            start growing faster.
           </p>
           <p>
             Anthropic made this index and measured these scores itself. As an outside check, we
@@ -178,9 +182,10 @@ export function ClaudeProgress({ class: className = "", detailed = false }) {
             interval {outside.low} to {outside.high}). The two scales cannot be mixed.
           </p>
           <p>
-            METR guesses that about 80% of the current acceleration comes from using AI, "with
-            substantial uncertainty", and that other causes played a large part in late 2025. It
-            ruled out one: the computing power used for training did not start growing faster.
+            We read the points off the figure in Anthropic's report of 10 December 2026. Models 1
+            and 8 are not in that figure. Two of the empty circles are early versions, of Mythos
+            Preview and of Model 2. The newest scores are the least certain: the 95% range of Model
+            7 goes from about 179 to 206.
           </p>
         </>
       }

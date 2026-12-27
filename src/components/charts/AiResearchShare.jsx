@@ -52,20 +52,25 @@ export function AiResearchShare({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            Anthropic sorted its research into 542 kinds of work and rated each on a scale made by
-            Epoch AI, from 0 (no AI) to 5 (AI works alone). The squares count level 4 and above. No
-            kind of work had reached level 5. The published figures are "under 1%" for February, 26%
-            for August and 51% for late November.
+            Anthropic sorted its research into 542 kinds of work and rated how much of each AI does,
+            on a scale made by Epoch AI, from 0 (no AI) to 5 (AI works alone).
+          </p>
+          <p>The plot shows two measures, out of every 100:</p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>all research: work at level 4 and above, where AI does most of the job</li>
+            <li>only code: changes added to Anthropic's main code that its AI agents wrote</li>
+          </ul>
+          <p>
+            Research led by AI went from "under 1%" in February to 26% in August and 51% in late
+            November. No kind of work had reached level 5. Writing code is one part of the research,
+            so the two numbers can differ this much.
           </p>
           <p>
-            Code is a different measure: the share of changes added to Anthropic's main code that
-            its AI agents wrote. Anthropic publishes it as a daily chart. We read the values off the
-            chart and averaged each month, because they jump at weekends. The February average
-            starts on the 10th, when the chart begins at 0%. The last day shown, 30 November, is at
-            96.4%. Writing code is one part of the research, so the two numbers can differ this
-            much.
+            Claude did most of the rating, and Anthropic calls its estimates approximate. It
+            publishes the code measure as a daily chart. We read the values off the chart and
+            averaged each month, because they jump at weekends. The February average starts on the
+            10th, when the chart begins at 0%. The last day shown, 30 November, is at 96.4%.
           </p>
-          <p>Claude did most of the rating, and Anthropic calls its estimates approximate.</p>
         </>
       }
       source={{
