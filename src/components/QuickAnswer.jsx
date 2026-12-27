@@ -2,7 +2,7 @@ import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hook
 
 // Round dots with wide gaps. The browser's own dotted underline is too tight to tell
 // from a plain one, and CSS cannot space it, so the dots are a background.
-export const dotted =
+const dotted =
   "bg-[radial-gradient(circle,var(--color-ink)_1.1px,transparent_1.4px)] bg-[length:6px_4px] bg-bottom-left bg-repeat-x pb-[3px] no-underline";
 
 const openDelay = 120;
