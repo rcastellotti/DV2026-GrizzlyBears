@@ -81,29 +81,34 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
         <>
           <p>
             A language model reads text in pieces called{" "}
-            <a href="https://en.wikipedia.org/wiki/Byte-pair_encoding">tokens</a>. The list of
-            pieces is learned from a large collection of text, so languages that are common in that
-            collection get long pieces and the others are cut into short ones. In Amharic many
-            pieces are smaller than one letter. Companies that sell a model by use charge per token.
+            <a href="https://en.wikipedia.org/wiki/Byte-pair_encoding">tokens</a>. The program that
+            cuts the text is called a tokenizer, and it learns its list of pieces from a large
+            collection of text.
+          </p>
+          <p>The same text can need more tokens in one language than in another for two reasons:</p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>
+              the language is rare in that collection, so its words are cut into short pieces. In
+              Amharic many pieces are smaller than one letter
+            </li>
+            <li>the translation itself is longer</li>
+          </ul>
+          <p>
+            The plot shows how many tokens the whole Universal Declaration of Human Rights takes in
+            22 languages with <code>o200k_base</code>, the tokenizer that OpenAI used up to GPT-5.
           </p>
           <p>
-            The program that cuts text into tokens is called a tokenizer, and some companies publish
-            theirs. We downloaded two, ran each text through them and counted the pieces: OpenAI's{" "}
-            <code>o200k_base</code>, used up to GPT-5, and the one of Mistral Large 4. OpenAI has
-            not said which tokenizer its newer models use, and Anthropic does not publish one for
-            Claude.
+            Amharic needs {Number(amharic.ratio.openai.toFixed(1))} times as many tokens as English.
+            Companies that sell a model by use charge per token, so the same text costs that many
+            times as much. The result depends on the tokenizer: with the one of Mistral Large 4 it
+            is {amharic.ratio.mistral.toFixed(1)} times. A study of 22 languages reached the same
+            conclusion with other texts:{" "}
+            <a href="https://arxiv.org/abs/2305.13707">Do All Languages Cost the Same?</a>
           </p>
           <p>
-            The result depends on the tokenizer. For the whole Declaration in Amharic, OpenAI's
-            tokenizer needs {Number(amharic.ratio.openai.toFixed(1))} times as many tokens as in
-            English, and Mistral's {amharic.ratio.mistral.toFixed(1)} times.
-          </p>
-          <p>
-            Translations differ in length too, so not all of the gap comes from the tokenizer. A
-            study of 22 languages reached the same conclusion with other texts:{" "}
-            <a href="https://arxiv.org/abs/2305.13707">Do All Languages Cost the Same?</a> People on
-            a monthly plan do not pay per token. A longer count can still use up their limits
-            sooner.
+            People on a monthly plan do not pay per token, but a longer count can use up their
+            limits sooner. OpenAI has not said which tokenizer its newer models use, and Anthropic
+            does not publish one for Claude.
           </p>
           <p>
             The Amharic file separates words with an old sign (፡). We replaced it with the spaces
