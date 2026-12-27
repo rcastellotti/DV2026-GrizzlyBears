@@ -32,17 +32,11 @@ export function UniversityComputers({ class: className = "", detailed = false })
       details={
         <>
           <p>
-            Chips of different kinds are converted into the number of Nvidia H100 chips with the
-            same computing power. Alps has 10,752 Nvidia Grace Hopper chips, as its operator{" "}
-            <a href="https://www.cscs.ch/computers/alps">CSCS</a> reports. CSCS belongs to ETH
-            Zurich and serves researchers from all over Switzerland. Isambard-AI is run by the
-            University of Bristol for the whole United Kingdom. Both are paid for with public money.
+            Different chips are converted into the number of Nvidia H100 chips with the same
+            computing power.
           </p>
           <p>
-            The figure for Colossus 2 is Epoch's estimate from satellite images, permits and company
-            statements. The university figures come from another Epoch list, whose newest entry is
-            from July 2025, so later university computers are missing. Italian researchers can also
-            ask for time on Leonardo, the supercomputer that the CINECA consortium runs in Bologna.
+            The figure for Colossus 2 is Epoch AI's estimate, from satellite images and permits.
           </p>
         </>
       }

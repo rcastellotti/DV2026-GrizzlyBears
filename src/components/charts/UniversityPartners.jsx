@@ -2,7 +2,6 @@ import { CcBy } from "@/components/DataSource";
 import { Chart } from "@/components/Chart";
 import dataset from "@/data/universities.json";
 import { neutrals, regionColors, regionKey } from "./companies";
-import { Toggle, useChoices } from "./Filters";
 import { SimpleBars } from "./SimpleBars";
 import { Key } from "./Waffle";
 
@@ -85,62 +84,26 @@ const simpleRows = [
   },
 ];
 
-function FullPlot() {
-  const chosen = useChoices(places.map(({ id }) => id));
-  const shown = joint.ranked.filter(({ name }) => chosen.has(placeOf(name)));
-  return (
-    <>
-      <div class="flex flex-wrap gap-1.5 pb-2 text-xs">
-        {places.map(({ id, label, color }) => (
-          <Toggle key={id} on={chosen.has(id)} onToggle={() => chosen.toggle(id)}>
-            <span class="size-2.5 rounded-[2px]" style={{ backgroundColor: color }} />
-            {label}
-          </Toggle>
-        ))}
-      </div>
-      {shown.length > 0 ? (
-        <SimpleBars rows={shown.map(bar)} />
-      ) : (
-        <p class="py-6 text-center text-sm">Add a region to see its universities.</p>
-      )}
-    </>
-  );
-}
-
 export function UniversityPartners({ class: className = "", detailed = false }) {
   return (
     <Chart
       detailed={detailed}
       id="university-partners"
       class={className}
-      title={
-        detailed
-          ? "The 30 universities closest to industry"
-          : "Famous universities work with companies the most"
-      }
+      title="Famous universities work with companies the most"
       description={`AI models that each university made together with a company since 2020. The number before the name is its place among ${joint.universities} universities.`}
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
-      caption={!detailed && <Key items={regionKey(["china", "us", "eu"])} />}
+      caption={<Key items={regionKey(["china", "us", "eu"])} />}
       details={
         <>
+          <p>We count a model when both a university and a company signed it, since 2020.</p>
           <p>
-            Of the {joint.models} models made by a university and a company together,{" "}
-            {joint.topTenModels} involve at least one of the first ten universities. {joint.once}{" "}
-            universities appear only once. The Italian one is DiffSBDD (2022), a model for designing
-            medicines, with the University of Rome among eight partners.
+            The Italian one is <a href="https://arxiv.org/abs/2210.13695">DiffSBDD</a>, a model for
+            designing medicines, made with La Sapienza in Rome.
           </p>
           <p>
-            We count models that both a university and a company signed. Donations, shared
-            laboratories, professors with a second job in a company and start-ups founded by
-            students do not show up here, so this measures one kind of tie. OpenAI's{" "}
-            <a href="https://openai.com/index/introducing-nextgenai/">NextGenAI</a> program, worth
-            50 million dollars, started in 2025 with Harvard, MIT, Oxford and Caltech among its
-            members, next to less famous ones such as the University of Mississippi.
-          </p>
-          <p>
-            Epoch's list is large and does not contain every model. It may miss more of those
-            published outside the United States and China. Harvard includes Harvard Medical School.
-            Research institutes that are not universities, such as Mila in Montreal, are left out.
+            Donations, shared laboratories and professors who also work for a company are not
+            counted.
           </p>
         </>
       }
@@ -158,7 +121,7 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimpleBars rows={simpleRows} />}
+      <SimpleBars rows={simpleRows} />
     </Chart>
   );
 }
