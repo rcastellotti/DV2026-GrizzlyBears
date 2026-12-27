@@ -1,4 +1,5 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
+import { useContext, useEffect, useId, useLayoutEffect, useRef, useState } from "preact/hooks";
+import { OpenChart } from "@/openChart";
 
 // Round dots with wide gaps. The browser's own dotted underline is too tight to tell
 // from a plain one, and CSS cannot space it, so the dots are a background.
@@ -10,10 +11,12 @@ const closeDelay = 180;
 
 // A link to a source that also shows the answer in a small note, for words that make
 // the reader ask "which one?". Dotted, so that it differs from a plain link.
+// With `chart` instead of `href`, the link enlarges the chart with that id.
 // With a mouse the note opens on hover and a click follows the link. On a touch screen
 // the first tap opens the note and the second follows the link. Focus works like hover.
-export function QuickAnswer({ href, answer, children }) {
+export function QuickAnswer({ href, chart, answer, children }) {
   const id = useId();
+  const openChart = useContext(OpenChart);
   const link = useRef(null);
   const note = useRef(null);
   const timer = useRef(null);
@@ -63,7 +66,7 @@ export function QuickAnswer({ href, answer, children }) {
     >
       <a
         ref={link}
-        href={href}
+        href={chart ? `#${chart}` : href}
         aria-describedby={id}
         class={dotted}
         onPointerDown={(event) => {
@@ -71,11 +74,16 @@ export function QuickAnswer({ href, answer, children }) {
           pointerY.current = event.clientY;
         }}
         onClick={(event) => {
-          if (!firstTap.current) return;
-          firstTap.current = false;
-          event.preventDefault();
-          event.stopPropagation(); // the router follows links on its own
-          set(true);
+          if (firstTap.current) {
+            firstTap.current = false;
+            event.preventDefault();
+            event.stopPropagation(); // the router follows links on its own
+            set(true);
+          } else if (chart) {
+            event.preventDefault();
+            set(false);
+            openChart(chart);
+          }
         }}
         onFocus={() => {
           if (firstTap.current || !link.current.matches(":focus-visible")) return;
@@ -95,7 +103,7 @@ export function QuickAnswer({ href, answer, children }) {
         <span class="block border border-ink bg-paper px-2.5 py-1.5 text-left text-xs leading-snug font-normal text-ink shadow-[3px_3px_0_rgb(0_0_0/0.12)]">
           {answer}
           <span class="mt-1 hidden text-ink-soft pointer-coarse:block">
-            Tap the words again to open the source.
+            Tap the words again to open the {chart ? "chart" : "source"}.
           </span>
         </span>
       </span>

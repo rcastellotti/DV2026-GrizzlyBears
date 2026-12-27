@@ -1,3 +1,5 @@
+import { useContext } from "preact/hooks";
+import { OpenChart } from "@/openChart";
 import { AccessGates } from "@/components/charts/AccessGates";
 import { FrontierAccess } from "@/components/charts/FrontierAccess";
 import { InvitationHeadStart } from "@/components/charts/InvitationHeadStart";
@@ -41,6 +43,12 @@ function BigNumber({ value, children }) {
 }
 
 export function Access() {
+  const openChart = useContext(OpenChart);
+  const showRegionLag = (event) => {
+    event.preventDefault();
+    openChart("region-lag");
+  };
+
   return (
     <Chapter
       number={4}
@@ -111,8 +119,8 @@ export function Access() {
           </p>
           <p>
             China also develops its own models, which are{" "}
-            <a href={`${basePath}charts/region-lag/`}>
-              <strong>five to eight months</strong> behind
+            <a href="#region-lag" onClick={showRegionLag}>
+              five to eight months behind
             </a>{" "}
             the American ones.
             <br />
@@ -416,12 +424,8 @@ export function Access() {
             </QuickAnswer>
             , has{" "}
             <QuickAnswer
-              href={`${basePath}charts/university-computers/`}
-              answer={
-                <>
-                  <strong>Colossus 2</strong>, owned by SpaceXAI, Elon Musk's company
-                </>
-              }
+              chart="university-computers"
+              answer="Colossus 2, owned by SpaceXAI, Elon Musk's company"
             >
               less than 1% of the chips
             </QuickAnswer>{" "}
@@ -430,18 +434,15 @@ export function Access() {
           <p>
             Some work with a company instead, but{" "}
             <QuickAnswer
-              href={`${basePath}charts/university-partners/`}
+              chart="university-partners"
               answer={
                 <>
-                  <strong>
-                    Tsinghua, MIT, Stanford, Washington, Berkeley, Peking, Carnegie Mellon, New
-                    York, Cambridge
-                  </strong>{" "}
-                  and the <strong>Chinese University of Hong Kong</strong>
+                  Tsinghua, MIT, Stanford, Washington, Berkeley, Peking, Carnegie Mellon, New York,
+                  Cambridge and the Chinese University of Hong Kong
                 </>
               }
             >
-              <strong>ten universities out of 167</strong>
+              ten universities out of 167
             </QuickAnswer>{" "}
             took part in <strong>half of all the models</strong> made this way.
           </p>
