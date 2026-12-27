@@ -5,6 +5,7 @@ import { Chart } from "@/components/Chart";
 import dataset from "@/data/weights-vs-hardware.json";
 import { formatDay, usePlotWidth } from "./access";
 import { CompanyMark, companyOf, drawMarks } from "./companies";
+import { AbilityScore } from "./AbilityScore";
 import { CompanyFilter, useCompanies } from "./Filters";
 import { pointTooltip } from "./pointTooltip";
 import { Waffle } from "./Waffle";
@@ -251,12 +252,20 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The ability score is the{" "}
-            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>, which combines
-            many benchmarks into one number. The best paid model scores{" "}
-            {Math.round(dataset.bestPublic.eci)}. Scores have a margin of error of about 2 to 3
-            points, so models close to the line at {powerfulFrom} could fall on either side: three
-            of the four powerful and efficient ones are within one point of it.
+            The weights of a model are the numbers it learned in training. To run a model on your
+            own computer, its weights have to fit in the memory of the graphics card.
+          </p>
+          <AbilityScore />
+          <p>
+            The plot shows the free models of 2026 by the memory they need and by their score. The
+            vertical line is at {largestCard} GB, the most graphics memory in Valve's survey of the
+            PCs of Steam users. The horizontal line is at {powerfulFrom}, the score of GPT-5.
+          </p>
+          <p>
+            Only {countIn(quadrants[0], models)} of {models.length} models are both powerful and
+            efficient. Scores have a margin of error of about 2 to 3 points, and three of the four
+            are within one point of the line, so they could fall on either side of it. The best paid
+            model scores {Math.round(dataset.bestPublic.eci)}.
           </p>
           <p>
             Memory is the number of parameters times half a byte. Storing each parameter in 4 bits
@@ -302,9 +311,9 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
       }}
       sourceNote={
         <>
-          Extracted from <code>data/access</code> by <code>extractors/access.py</code>.
-          Compressed re-releases of a model already shown are left out. Inkling 2 Mini and Qwen 3.8
-          27B would overlap, so they are drawn side by side.
+          Extracted from <code>data/access</code> by <code>extractors/access.py</code>. Compressed
+          re-releases of a model already shown are left out. Inkling 2 Mini and Qwen 3.8 27B would
+          overlap, so they are drawn side by side.
         </>
       }
     >
