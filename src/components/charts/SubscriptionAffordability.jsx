@@ -62,29 +62,21 @@ export function SubscriptionAffordability({ class: className = "", detailed = fa
       detailed={detailed}
       id="subscription-affordability"
       class={className}
-      title={
-        detailed
-          ? `${overAWeek} people in 100 live where an AI plan costs more than a week of money`
-          : "In Nigeria, one AI plan takes most of a month's money"
-      }
+      title="In Nigeria, one AI plan takes most of a month's money"
       description={
-        detailed
-          ? "Each tile is a country, and the bigger the tile, the more people live there. The color is how many days the median person would have to save all their money to pay for the $20 plan."
-          : 'Each rectangle is a $20 note. A pile is the median income per person for a month: half the country has more, half has less. "Spending" marks countries where the survey asks what people spend, not what they earn. The ten most populous countries and Italy.'
+        'Each rectangle is a $20 note. A pile is the median income per person for a month: half the country has more, half has less. "Spending" marks countries where the survey asks what people spend, not what they earn. The ten most populous countries and Italy.'
       }
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
       caption={
-        !detailed && (
-          <Key
-            items={[
-              {
-                color: regionColors.us,
-                label: "The AI subscription (Claude or ChatGPT, both American)",
-              },
-              { color: neutrals.light, label: "Everything else" },
-            ]}
-          />
-        )
+        <Key
+          items={[
+            {
+              color: regionColors.us,
+              label: "The AI subscription (Claude or ChatGPT, both American)",
+            },
+            { color: neutrals.light, label: "Everything else" },
+          ]}
+        />
       }
       details={
         <>
@@ -94,10 +86,13 @@ export function SubscriptionAffordability({ class: className = "", detailed = fa
             it because the average is pulled up by a few very rich people.
           </p>
           <p>
-            The plot shows how long the median person of each country would have to save all their
-            money to pay for one month of the $20 plan. A day of money is the monthly median divided
-            by 30. In Italy that is about $45, so the plan costs 11 hours of it. In Nigeria it is 86
-            cents, so the plan costs 23 days.
+            The plot shows the median money of a month as a pile of $20 notes, in the ten most
+            populous countries and Italy. The blue note is the AI plan.
+          </p>
+          <p>
+            Another way to see it is in days of money, which are the monthly median divided by 30.
+            In Italy a day is about $45, so the plan costs 11 hours of it. In Nigeria it is 86
+            cents, so the plan costs 23 days. The map at the end shows the days of every country.
           </p>
           <p>
             {overAWeek} people in 100 live in a country where the plan costs more than a week of
@@ -144,7 +139,7 @@ export function SubscriptionAffordability({ class: className = "", detailed = fa
             90% below the official price.
           </p>
           <p>
-            The chart has {economies.length} economies with 89% of the world's people. Territories
+            The map has {economies.length} economies with 89% of the world's people. Territories
             follow the country they belong to. The other {dataset.withoutIncome.length} have no
             survey since 2015, no recent price data, or an official exchange rate that gives
             impossible results. The largest are the Democratic Republic of the Congo, Iran and
@@ -152,6 +147,12 @@ export function SubscriptionAffordability({ class: className = "", detailed = fa
           </p>
         </>
       }
+      more={{
+        title: `${overAWeek} people in 100 live where an AI plan costs more than a week of money`,
+        description:
+          "Each tile is a country, and the bigger the tile, the more people live there. The color is how many days the median person would have to save all their money to pay for the $20 plan.",
+        chart: <PlanDays />,
+      }}
       source={{
         items: [
           { name: "World Bank, household surveys", href: "https://pip.worldbank.org" },
@@ -189,7 +190,7 @@ export function SubscriptionAffordability({ class: className = "", detailed = fa
         </>
       }
     >
-      {detailed ? <PlanDays /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }

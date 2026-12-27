@@ -113,14 +113,10 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
       detailed={detailed}
       id="university-partners"
       class={className}
-      title={
-        detailed
-          ? "The 30 universities closest to industry"
-          : "Famous universities work with companies the most"
-      }
+      title="Famous universities work with companies the most"
       description={`AI models that each university made together with a company since 2020. The number before the name is its place among ${joint.universities} universities.`}
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
-      caption={!detailed && <Key items={regionKey(["china", "us", "eu"])} />}
+      caption={<Key items={regionKey(["china", "us", "eu"])} />}
       details={
         <>
           <p>
@@ -128,8 +124,9 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
             university and a company signed it.
           </p>
           <p>
-            The plot shows how many of these models each university has made since 2020, for the
-            first 30 of {joint.universities} universities.
+            The plot shows how many of these models seven famous universities have made since 2020,
+            and how many all the Italian ones together. The list at the end has the first 30 of{" "}
+            {joint.universities} universities.
           </p>
           <p>
             Ten universities took part in half of this work. Of the {joint.models} models,{" "}
@@ -151,6 +148,7 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
           </p>
         </>
       }
+      more={{ title: "The 30 universities closest to industry", chart: <FullPlot /> }}
       source={{
         items: [{ name: "Epoch AI, all AI models", href: "https://epoch.ai/data/ai-models" }],
         terms: (
@@ -165,7 +163,7 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimpleBars rows={simpleRows} />}
+      <SimpleBars rows={simpleRows} />
     </Chart>
   );
 }

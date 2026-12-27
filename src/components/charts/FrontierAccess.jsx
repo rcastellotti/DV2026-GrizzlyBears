@@ -127,12 +127,8 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="frontier-access"
       class={className}
-      title={detailed ? "Paid and free AI, large and small" : "Free AI is months behind paid AI"}
-      description={
-        detailed
-          ? "Each line follows the best model so far, and each mark has the color of the company that made it. Small paid models are the cheaper versions that companies sell next to their main ones. Small free models can run on a good laptop."
-          : "Each line follows the best model so far, and steps up when a better one comes out. Each mark has the color of the company that made it. The dotted lines show how many months free AI needed to reach a score that paid AI already had."
-      }
+      title="Free AI is months behind paid AI"
+      description="Each line follows the best model so far, and steps up when a better one comes out. Each mark has the color of the company that made it. The dotted lines show how many months free AI needed to reach a score that paid AI already had."
       details={
         <>
           <AbilityScore />
@@ -141,9 +137,10 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
             downloaded.
           </p>
           <p>
-            The plot shows the best score reached so far by four groups of models. A line steps up
-            when a better model comes out, and each mark is that model. The table says when each
-            group first reached a round score. The axis starts at 110.
+            The plot shows the best score reached so far by paid and by free models. A line steps up
+            when a better model comes out, and each mark is that model. The dotted lines measure how
+            many months free AI needed to reach a score that paid AI already had. The axis starts at
+            110.
           </p>
           <p>
             Free AI follows paid AI by several months. Epoch measured{" "}
@@ -151,7 +148,10 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
             January and May 2026, because it counts a free model as caught up when the difference is
             not statistically significant. With a strict rule like ours, it measured six.
           </p>
-          <p>Small models are chosen in two ways:</p>
+          <p>
+            The chart at the end adds small models, with a table of when each group first reached a
+            round score. We chose the small ones in two ways:
+          </p>
           <ul class="list-disc space-y-1 pl-5">
             <li>
               free ones have fewer than 40 billion parameters,{" "}
@@ -185,6 +185,12 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
           </p>
         </>
       }
+      more={{
+        title: "Paid and free AI, large and small",
+        description:
+          "Each line follows the best model so far, and each mark has the color of the company that made it. Small paid models are the cheaper versions that companies sell next to their main ones. Small free models can run on a good laptop.",
+        chart: <Plot detailed />,
+      }}
       source={{
         items: [
           { name: "Epoch AI, Epoch Capabilities Index", href: "https://epoch.ai/benchmarks/eci" },
@@ -203,7 +209,7 @@ export function FrontierAccess({ class: className = "", detailed = false }) {
         </>
       }
     >
-      <Plot detailed={detailed} />
+      <Plot />
     </Chart>
   );
 }

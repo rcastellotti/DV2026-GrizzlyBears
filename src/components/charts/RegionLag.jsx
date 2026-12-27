@@ -77,27 +77,20 @@ export function RegionLag({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="region-lag"
       class={className}
-      title={
-        detailed
-          ? "The best model of each region"
-          : "Europe is catching up, but still months behind"
-      }
-      description={
-        detailed
-          ? "Each step is a new best model from that region, among those anyone can buy or download. Each mark has the color of the company that made it."
-          : "Each line follows the best model so far from that place, among those anyone can buy or download. Each mark has the color of the company that made it. The dotted lines show how many months Europe and China needed to reach a score that America already had."
-      }
+      title="Europe is catching up, but still months behind"
+      description="Each line follows the best model so far from that place, among those anyone can buy or download. Each mark has the color of the company that made it. The dotted lines show how many months Europe and China needed to reach a score that America already had."
       details={
         <>
           <AbilityScore />
           <p>
-            The plot shows the best score reached so far by the companies of each region, among the
-            models that anyone can buy or download. A line steps up when a better model comes out,
-            and each mark is that model.
+            The plot compares Europe and China with America. Each line is the best score reached so
+            far by the companies of that region, among the models that anyone can buy or download. A
+            line steps up when a better model comes out, and each mark is that model. The chart at
+            the end puts the three regions together.
           </p>
           <p>
-            Europe and China follow America. The chart in the chapter measures how far behind they
-            are at four round scores:
+            Europe and China follow America. The dotted lines measure how far behind they are at
+            four round scores:
           </p>
           <ul class="list-disc space-y-1 pl-5">
             <li>
@@ -130,6 +123,12 @@ export function RegionLag({ class: className = "", detailed = false }) {
           </p>
         </>
       }
+      more={{
+        title: "The best model of each region",
+        description:
+          "Each step is a new best model from that region, among those anyone can buy or download. Each mark has the color of the company that made it.",
+        chart: <Plot detailed />,
+      }}
       source={{
         items: [{ name: "Epoch AI, AI models", href: "https://epoch.ai/data/ai-models" }],
         terms: (
@@ -144,7 +143,7 @@ export function RegionLag({ class: className = "", detailed = false }) {
         </>
       }
     >
-      <Plot detailed={detailed} />
+      <Plot />
     </Chart>
   );
 }

@@ -265,9 +265,9 @@ function SearchableMaps() {
 
   return (
     <div class="space-y-4">
+      <Maps found={found} />
       <SearchBox query={query} onQuery={setQuery} />
       <CountryTable rows={rows} columns={columns} label="AI use in every country" />
-      <Maps found={found} />
     </div>
   );
 }

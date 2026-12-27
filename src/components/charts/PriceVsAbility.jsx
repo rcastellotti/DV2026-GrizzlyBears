@@ -207,16 +207,8 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="price-vs-ability"
       class={className}
-      title={
-        detailed
-          ? `What one dollar buys from ${models.length} AI models`
-          : "Free AI has caught up on cheap models, not on powerful ones"
-      }
-      description={
-        detailed
-          ? "Each mark is a model released in 2026, sold by the company that made it. The higher the mark, the better the model. The further right, the cheaper."
-          : "The ability score, and the pages of English text that each AI writes for $1 when its maker runs it. The bars of the two groups have different scales. December 2026."
-      }
+      title="Free AI has caught up on cheap models, not on powerful ones"
+      description="The ability score, and the pages of English text that each AI writes for $1 when its maker runs it. The bars of the two groups have different scales. December 2026."
       details={
         <>
           <p>
@@ -229,11 +221,11 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
           </p>
           <AbilityScore />
           <p>
-            The plot shows how many pages each model writes for one dollar, and its score. The
-            horizontal axis is{" "}
+            The plot shows the score of three cheap models and three powerful ones, and how many
+            pages each writes for one dollar. The chart at the end has all the {models.length}{" "}
+            models of 2026 with at least 150 points, the score of GPT-5. Its horizontal axis is{" "}
             <a href="https://en.wikipedia.org/wiki/Logarithmic_scale">logarithmic</a>: each mark is
-            ten times the one before. Only models of 2026 with at least 150 points, the score of
-            GPT-5, are shown.
+            ten times the one before.
           </p>
           <p>
             Among the cheap models, free ones score about the same as Claude Haiku 5.5. Among the
@@ -266,6 +258,12 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
           </ul>
         </>
       }
+      more={{
+        title: `What one dollar buys from ${models.length} AI models`,
+        description:
+          "Each mark is a model released in 2026, sold by the company that made it. The higher the mark, the better the model. The further right, the cheaper.",
+        chart: <FullPlot />,
+      }}
       source={{
         items: [
           {
@@ -296,7 +294,7 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }

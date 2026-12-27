@@ -67,16 +67,8 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="language-tokens"
       class={className}
-      title={
-        detailed
-          ? "The same text in 22 languages, in tokens"
-          : "The same sentences cost almost six times as much in Amharic as in English"
-      }
-      description={
-        detailed
-          ? "How many tokens OpenAI's GPT-5 has to read for the whole Universal Declaration of Human Rights."
-          : "Article 1 of the Universal Declaration of Human Rights. Each block is one token that OpenAI's GPT-5 has to read."
-      }
+      title="The same sentences cost almost six times as much in Amharic as in English"
+      description="Article 1 of the Universal Declaration of Human Rights. Each block is one token that OpenAI's GPT-5 has to read."
       details={
         <>
           <p>
@@ -94,15 +86,16 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
             <li>the translation itself is longer</li>
           </ul>
           <p>
-            The plot shows how many tokens the whole Universal Declaration of Human Rights takes in
-            22 languages with <code>o200k_base</code>, the tokenizer that OpenAI used up to GPT-5.
+            The plot shows how many tokens Article 1 of the Universal Declaration of Human Rights
+            takes in five languages with <code>o200k_base</code>, the tokenizer that OpenAI used up
+            to GPT-5. The bars at the end do the same for the whole Declaration in 22 languages.
           </p>
           <p>
-            Amharic needs {Number(amharic.ratio.openai.toFixed(1))} times as many tokens as English.
-            Companies that sell a model by use charge per token, so the same text costs that many
-            times as much. The result depends on the tokenizer: with the one of Mistral Large 4 it
-            is {amharic.ratio.mistral.toFixed(1)} times. A study of 22 languages reached the same
-            conclusion with other texts:{" "}
+            For the whole Declaration, Amharic needs {Number(amharic.ratio.openai.toFixed(1))} times
+            as many tokens as English. Companies that sell a model by use charge per token, so the
+            same text costs that many times as much. The result depends on the tokenizer: with the
+            one of Mistral Large 4 it is {amharic.ratio.mistral.toFixed(1)} times. A study of 22
+            languages reached the same conclusion with other texts:{" "}
             <a href="https://arxiv.org/abs/2305.13707">Do All Languages Cost the Same?</a>
           </p>
           <p>
@@ -117,6 +110,12 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
           </p>
         </>
       }
+      more={{
+        title: "The same text in 22 languages, in tokens",
+        description:
+          "How many tokens OpenAI's GPT-5 has to read for the whole Universal Declaration of Human Rights.",
+        chart: <FullPlot />,
+      }}
       source={{
         items: [
           {
@@ -145,7 +144,7 @@ export function LanguageTokens({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }

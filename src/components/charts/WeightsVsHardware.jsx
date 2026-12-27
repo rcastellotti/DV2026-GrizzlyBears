@@ -239,16 +239,8 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="weights-vs-hardware"
       class={className}
-      title={
-        detailed
-          ? `Only ${countIn(quadrants[0], models)} of ${models.length} free models are powerful and efficient`
-          : "Few gaming PCs can run the best free AI"
-      }
-      description={
-        detailed
-          ? `Each mark is a free model released in 2026, in the color of the company that made it. Efficient means that it fits in ${largestCard} GB, the most graphics memory in a survey of gaming PCs. Powerful means that it scores at least ${powerfulFrom}, like GPT-5 in August 2025.`
-          : "Each square is one gaming PC out of 100. Colored squares have enough graphics memory for the model. November 2026."
-      }
+      title="Few gaming PCs can run the best free AI"
+      description="Each square is one gaming PC out of 100. Colored squares have enough graphics memory for the model. November 2026."
       details={
         <>
           <p>
@@ -257,9 +249,14 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
           </p>
           <AbilityScore />
           <p>
-            The plot shows the free models of 2026 by the memory they need and by their score. The
-            vertical line is at {largestCard} GB, the most graphics memory in Valve's survey of the
-            PCs of Steam users. The horizontal line is at {powerfulFrom}, the score of GPT-5.
+            The plot shows how many gaming PCs out of 100 have enough graphics memory for two
+            models: the best of the small free ones, and the best free one. The PCs are those in
+            Valve's survey of Steam users.
+          </p>
+          <p>
+            The chart at the end has all the free models of 2026, by the memory they need and by
+            their score. The vertical line is at {largestCard} GB, the most graphics memory in the
+            survey. The horizontal line is at {powerfulFrom}, the score of GPT-5.
           </p>
           <p>
             Only {countIn(quadrants[0], models)} of {models.length} models are both powerful and
@@ -285,6 +282,11 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
           </p>
         </>
       }
+      more={{
+        title: `Only ${countIn(quadrants[0], models)} of ${models.length} free models are powerful and efficient`,
+        description: `Each mark is a free model released in 2026, in the color of the company that made it. Efficient means that it fits in ${largestCard} GB, the most graphics memory in a survey of gaming PCs. Powerful means that it scores at least ${powerfulFrom}, like GPT-5 in August 2025.`,
+        chart: <FullPlot />,
+      }}
       source={{
         items: [
           {
@@ -317,7 +319,7 @@ export function WeightsVsHardware({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }

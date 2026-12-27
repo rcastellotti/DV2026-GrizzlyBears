@@ -73,6 +73,21 @@ export function AiResearchShare({ class: className = "", detailed = false }) {
           </p>
         </>
       }
+      more={{
+        title: "Tasks where AI does most of the work, by type, October 2026",
+        description:
+          "From a second Anthropic dataset that covers more work, so these numbers do not add up to the ones above.",
+        chart: (
+          <SimpleBars
+            color={measures[0].color}
+            rows={dataset.tasks.map(({ task, percent }) => ({
+              label: tasks[task],
+              value: percent,
+              text: `${percent} in 100`,
+            }))}
+          />
+        ),
+      }}
       source={{
         items: [
           {
@@ -102,25 +117,6 @@ export function AiResearchShare({ class: className = "", detailed = false }) {
           </div>
         ))}
       </div>
-      {detailed && (
-        <div class="mt-4 border-t border-ink/25 pt-4">
-          <h4 class="text-sm font-bold">
-            Tasks where AI does most of the work, by type, October 2026
-          </h4>
-          <p class="mt-1 text-xs text-ink-soft">
-            From a second Anthropic dataset that covers more work, so these numbers do not add up to
-            the ones above.
-          </p>
-          <SimpleBars
-            color={measures[0].color}
-            rows={dataset.tasks.map(({ task, percent }) => ({
-              label: tasks[task],
-              value: percent,
-              text: `${percent} in 100`,
-            }))}
-          />
-        </div>
-      )}
     </Chart>
   );
 }

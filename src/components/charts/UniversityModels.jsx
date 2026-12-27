@@ -114,18 +114,10 @@ export function UniversityModels({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="university-models"
       class={className}
-      title={
-        detailed
-          ? "AI models by who made them"
-          : "Universities make a smaller share of AI models, important or small"
-      }
-      description={
-        detailed
-          ? "Number of AI models made each year, as listed by Epoch AI. The bars have the same scale within each table."
-          : "Each square is 1 out of every 100 AI models of that year, as listed by Epoch AI. Small ones can run on a good laptop."
-      }
+      title="Universities make a smaller share of AI models, important or small"
+      description="Each square is 1 out of every 100 AI models of that year, as listed by Epoch AI. Small ones can run on a good laptop."
       captionClass="flex flex-wrap justify-center gap-x-4 gap-y-1"
-      caption={!detailed && <Key items={kinds} />}
+      caption={<Key items={kinds} />}
       details={
         <>
           <p>
@@ -135,9 +127,9 @@ export function UniversityModels({ class: className = "", detailed = false }) {
             models that run on a laptop.
           </p>
           <p>
-            The plot shows how many models of each kind came out every year, by who made them. "With
-            others" means that a university worked with a company, a public body or another kind of
-            organization.
+            The plot shows who made every 100 models of 2016 and of 2025. "With others" means that a
+            university worked with a company, a public body or another kind of organization. The
+            tables at the end have the number of models of every year.
           </p>
           <p>
             Universities still do research on AI, but they no longer make the large models. They
@@ -163,9 +155,8 @@ export function UniversityModels({ class: className = "", detailed = false }) {
             </li>
             <li>
               Epoch adds less known models months later. It has listed only 35 small ones for 2026
-              so far, so the squares in the chapter stop at 2025. Some of 2025 may be missing too.
-              The fall started earlier: universities took part in 53 in 100 small models of 2022 and
-              42 of 2023
+              so far, so the squares stop at 2025. Some of 2025 may be missing too. The fall started
+              earlier: universities took part in 53 in 100 small models of 2022 and 42 of 2023
             </li>
             <li>
               Epoch picks the models it lists, so these are not all the small models in the world
@@ -173,6 +164,12 @@ export function UniversityModels({ class: className = "", detailed = false }) {
           </ul>
         </>
       }
+      more={{
+        title: "AI models by who made them",
+        description:
+          "Number of AI models made each year, as listed by Epoch AI. The bars have the same scale within each table.",
+        chart: <FullPlot />,
+      }}
       source={{
         items: [{ name: "Epoch AI, AI models", href: "https://epoch.ai/data/ai-models" }],
         terms: (
@@ -187,7 +184,7 @@ export function UniversityModels({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }
