@@ -24,7 +24,6 @@ import { ClaudeProgress } from "@/components/charts/ClaudeProgress";
 import { WeightsVsHardware } from "@/components/charts/WeightsVsHardware";
 import { PriceVsAbility } from "@/components/charts/PriceVsAbility";
 import { SubscriptionAffordability } from "@/components/charts/SubscriptionAffordability";
-import { AccessGates } from "@/components/charts/AccessGates";
 import { LanguageTokens } from "@/components/charts/LanguageTokens";
 import { AiUseMap } from "@/components/charts/AiUseMap";
 import { EuCloudMarket } from "@/components/charts/EuCloudMarket";
@@ -60,7 +59,6 @@ const charts = new Map([
   ["weights-vs-hardware", WeightsVsHardware],
   ["price-vs-ability", PriceVsAbility],
   ["subscription-affordability", SubscriptionAffordability],
-  ["access-gates", AccessGates],
   ["language-tokens", LanguageTokens],
   ["ai-use-map", AiUseMap],
   ["eu-cloud-market", EuCloudMarket],
