@@ -1,5 +1,6 @@
 import { CcBy } from "@/components/DataSource";
 import { Chart } from "@/components/Chart";
+import { AbilityScore } from "./AbilityScore";
 import { BestLines, bestSoFar, drawnModels, gapsBetween, models } from "./BestLines";
 import { companyOf, regionColors } from "./companies";
 import { CompanyFilter, Toggle, ToggleRow, useChoices, useCompanies } from "./Filters";
@@ -88,23 +89,31 @@ export function RegionLag({ class: className = "", detailed = false }) {
       }
       details={
         <>
+          <AbilityScore />
           <p>
-            The score is the <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>,
-            which combines many tests into one number. The chart in the chapter measures the gap at
-            four round scores:{" "}
-            {gaps
-              .map(
-                ({ score, first, second, months }) =>
-                  `${score} (${first.model}, then ${second.model} ${months} months later)`,
-              )
-              .join(", ")}
-            . China needed{" "}
-            {chinaGaps.map(({ score, months }) => `${months} months for ${score}`).join(", ")}.
+            The plot shows the best score reached so far by the companies of each region, among the
+            models that anyone can buy or download. A line steps up when a better model comes out,
+            and each mark is that model.
           </p>
           <p>
-            When you remove a company, the lines are worked out again without its models, so they
-            show the best of the companies that are left.
+            Europe and China follow America. The chart in the chapter measures how far behind they
+            are at four round scores:
           </p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>
+              Europe:{" "}
+              {gaps
+                .map(
+                  ({ score, first, second, months }) =>
+                    `${score} (${first.model}, then ${second.model} ${months} months later)`,
+                )
+                .join(", ")}
+            </li>
+            <li>
+              China:{" "}
+              {chinaGaps.map(({ score, months }) => `${months} months for ${score}`).join(", ")}
+            </li>
+          </ul>
           <p>
             Scores have a margin of error of about 2 to 3 points, so the difference between the best
             models of Europe and China is too small to be sure of. The gap at 140 is the most
@@ -114,6 +123,10 @@ export function RegionLag({ class: className = "", detailed = false }) {
           <p>
             Mistral is the only EU company with models on the index. We count Mistral 5 as European,
             and Epoch lists it as joint work by Mistral AI and Nvidia, an American company.
+          </p>
+          <p>
+            When you remove a company, the lines are worked out again without its models, so they
+            show the best of the companies that are left.
           </p>
         </>
       }
