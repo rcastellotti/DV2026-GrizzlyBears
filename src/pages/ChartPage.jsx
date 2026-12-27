@@ -26,7 +26,6 @@ import { PriceVsAbility } from "@/components/charts/PriceVsAbility";
 import { SubscriptionAffordability } from "@/components/charts/SubscriptionAffordability";
 import { AccessGates } from "@/components/charts/AccessGates";
 import { LanguageTokens } from "@/components/charts/LanguageTokens";
-import { AiUseItaly } from "@/components/charts/AiUseItaly";
 import { AiUseMap } from "@/components/charts/AiUseMap";
 import { EuCloudMarket } from "@/components/charts/EuCloudMarket";
 import { RegionLag } from "@/components/charts/RegionLag";
@@ -64,7 +63,6 @@ const charts = new Map([
   ["access-gates", AccessGates],
   ["language-tokens", LanguageTokens],
   ["ai-use-map", AiUseMap],
-  ["ai-use-italy", AiUseItaly],
   ["eu-cloud-market", EuCloudMarket],
   ["region-lag", RegionLag],
   ["university-models", UniversityModels],

@@ -8,7 +8,6 @@ import { PriceVsAbility } from "@/components/charts/PriceVsAbility";
 import { SubscriptionAffordability } from "@/components/charts/SubscriptionAffordability";
 import { WeightsVsHardware } from "@/components/charts/WeightsVsHardware";
 import { LanguageTokens } from "@/components/charts/LanguageTokens";
-import { AiUseItaly } from "@/components/charts/AiUseItaly";
 import { AiUseMap } from "@/components/charts/AiUseMap";
 import { EuCloudMarket } from "@/components/charts/EuCloudMarket";
 import { RegionLag } from "@/components/charts/RegionLag";
@@ -230,13 +229,6 @@ export function Access() {
           </p>
         </Text>
         <AiUseMap class="w-full" />
-        <Text>
-          <p>
-            In Italy, adults with a degree are <strong>five times as likely</strong> to use AI as
-            those who stopped at middle school.
-          </p>
-        </Text>
-        <AiUseItaly class="w-full" />
       </Topic>
 
       <Topic title="Can Europe do it alone?">
