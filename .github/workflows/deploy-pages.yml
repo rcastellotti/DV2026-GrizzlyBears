@@ -43,18 +43,7 @@ jobs:
 
       - name: Create HTML entry points for client routes (i love client side routers)
         run: |
-          for route in introduction supply-chain real-world access conclusion about \
-            charts/ai-training-compute charts/electricity-carbon-intensity \
-            charts/electricity-carbon-map charts/cds-spreads charts/capital-spending \
-            charts/critical-minerals charts/electricity-generation-mix \
-            charts/electricity-generation-totals charts/wafer-lithography charts/mineral-prices \
-            charts/bond-issuance charts/sox-index charts/openrouter-tokens \
-            charts/datacenter-development charts/cves-by-year charts/consumer-prices \
-            charts/frontier-access charts/invitation-head-start charts/weights-vs-hardware charts/price-vs-ability \
-            charts/subscription-affordability charts/access-gates charts/language-tokens \
-            charts/ai-use-map charts/ai-use-italy charts/eu-cloud-market charts/region-lag charts/university-models \
-            charts/university-computers charts/university-partners charts/internal-models \
-            charts/ai-research-share charts/claude-progress; do
+          for route in introduction supply-chain real-world access conclusion about; do
             mkdir -p "dist/$route"
             cp dist/index.html "dist/$route/index.html"
           done
