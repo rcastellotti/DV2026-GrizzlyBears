@@ -10,7 +10,6 @@ import { pointTooltip } from "./pointTooltip";
 const parseDate = utcParse("%Y-%m-%d");
 const formatDate = utcFormat("%-d %b %Y");
 const { models, before, after } = dataset;
-const outside = dataset.public;
 const toPoint = ({ date, eci }) => ({ date: parseDate(date), eci });
 const [first, bend, last] = dataset.line.map(toPoint);
 const oldPace = dataset.oldPace.map(toPoint);
@@ -154,33 +153,11 @@ export function ClaudeProgress({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The score is Anthropic's version of the{" "}
-            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>, which combines
-            many tests into one number. We read the points off the figure in Anthropic's report of
-            10 December 2026. Models 1 and 8 are not in that figure. Two of the empty circles are
-            early versions, of Mythos Preview and of Model 2. The newest scores are the least
-            certain: the 95% range of Model 7 goes from about 179 to 206.
-          </p>
-          <p>
-            We fitted a line that may bend once, in October 2025 (
-            <a href="https://en.wikipedia.org/wiki/Segmented_regression">segmented regression</a>,
-            by <a href="https://en.wikipedia.org/wiki/Least_squares">least squares</a>), through the
-            models that beat all the earlier ones. It rises {before} points a year before the bend
-            and {after} after it. Anthropic reports 15 and 32.6, or 2.2 times as fast (95% interval
-            1.7 to 2.7). METR measured 1.9 times (1.5 to 2.8) in October.
-          </p>
-          <p>
-            Anthropic made this index and measured these scores itself. As an outside check, we
-            repeated the fit on Epoch's own scores, which cover only the models on sale. The pace
-            goes from {outside.before} to {outside.after} points a year, {outside.ratio} times as
-            fast (95%{" "}
-            <a href="https://en.wikipedia.org/wiki/Bootstrapping_(statistics)">bootstrap</a>{" "}
-            interval {outside.low} to {outside.high}). The two scales cannot be mixed.
-          </p>
-          <p>
-            METR guesses that about 80% of the current acceleration comes from using AI, "with
-            substantial uncertainty", and that other causes played a large part in late 2025. It
-            ruled out one: the computing power used for training did not start growing faster.
+            The score is Anthropic's own version of the{" "}
+            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>, so it can't be
+            compared with the other charts. We calculated the lines ourselves (
+            <a href="https://en.wikipedia.org/wiki/Segmented_regression">segmented regression</a>):{" "}
+            {before} points a year before October 2025, and {after} after.
           </p>
         </>
       }
