@@ -4,7 +4,6 @@ import {
   axisLeft,
   curveStepAfter,
   line,
-  pointer,
   scaleLinear,
   scaleUtc,
   select,
@@ -94,8 +93,8 @@ const describe = ({ model, organization, time, eci }) => [
 // Best score so far of each line. A line is `{ id, name, color, dashed, group, best }`:
 // `group` has all its models, `best` the records. `every` also draws the models that
 // set no record. `gap` joins the day that the `leader` reached a score with the day
-// that the `follower` did. `cursor` adds a line that reads all the values of a day.
-export function BestLines({ lines, every = false, gap, margin, cursor = false }) {
+// that the `follower` did.
+export function BestLines({ lines, every = false, gap, margin }) {
   const [plot, width] = usePlotWidth();
   const viewport = useRef(null);
   const shown = lines.filter(({ best }) => best.length > 0);
@@ -155,11 +154,8 @@ export function BestLines({ lines, every = false, gap, margin, cursor = false })
       at: ({ time, eci }) => [x(time), y(eci)],
       describe,
       tooltip,
-      focusable: cursor,
     };
 
-    // The area of the cursor is under the marks, so that both can be pointed at.
-    if (cursor) drawCursor();
     drawMarks(svg, drawn.others, { ...marks, r: wide ? 3.5 : 3 }).attr("opacity", 0.55);
 
     shown.forEach(({ color, dashed, best }) =>
@@ -251,60 +247,6 @@ export function BestLines({ lines, every = false, gap, margin, cursor = false })
           .on("pointerenter focus", () => tooltip.show((from + to) / 2, level, text))
           .on("pointerleave blur", () => tooltip.hide());
       });
-    }
-
-    function drawCursor() {
-      const bestOn = ({ best }, date) => best.findLast(({ time }) => time <= date);
-      const rule = svg
-        .append("line")
-        .attr("display", "none")
-        .attr("pointer-events", "none")
-        .attr("y1", top)
-        .attr("y2", baseline)
-        .attr("stroke", "var(--color-graphite)");
-      let selected = end;
-      const hide = () => {
-        rule.attr("display", "none");
-        tooltip.hide();
-      };
-      const show = (date) => {
-        selected = new Date(Math.min(end, Math.max(start, date)));
-        rule.attr("display", null).attr("x1", x(selected)).attr("x2", x(selected));
-        const text = [
-          formatDate(selected),
-          ...shown.map((group) => {
-            const model = bestOn(group, selected);
-            return `${group.name}: ${model ? `${model.model}, ${model.eci.toFixed(1)}` : "nothing yet"}`;
-          }),
-        ];
-        tooltip.show(x(selected), y(130), wide ? text : text.map((row) => row.split(": ").at(-1)));
-        area
-          .attr("aria-valuenow", utcMonth.count(start, selected))
-          .attr("aria-valuetext", text.join(". "));
-      };
-      const area = svg
-        .append("rect")
-        .attr("x", left)
-        .attr("y", top)
-        .attr("width", right - left)
-        .attr("height", baseline - top)
-        .attr("fill", "transparent")
-        .attr("tabindex", 0)
-        .attr("role", "slider")
-        .attr("aria-label", "Best model of each line. Use the arrow keys to move by month.")
-        .attr("aria-valuemin", 0)
-        .attr("aria-valuemax", utcMonth.count(start, end))
-        .attr("aria-valuenow", utcMonth.count(start, end))
-        .on("pointermove", (event) => show(x.invert(pointer(event, svg.node())[0])))
-        .on("pointerleave", hide)
-        .on("focus", () => show(selected))
-        .on("blur", hide)
-        .on("keydown", (event) => {
-          const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
-          if (!step) return;
-          event.preventDefault();
-          show(utcMonth.offset(selected, step));
-        });
     }
 
     return () => svg.selectAll("*").remove();

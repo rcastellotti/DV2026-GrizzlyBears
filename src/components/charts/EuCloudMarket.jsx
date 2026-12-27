@@ -67,34 +67,13 @@ export function EuCloudMarket({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The largest European providers, SAP and Deutsche Telekom, have about 2% of the market
-            each. The figures come from Synergy Research Group, a market research company, as quoted
-            by the European Commission in the study behind its{" "}
-            <a href="https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada">
-              proposal for a Cloud and AI Development Act
-            </a>
-            .
+            Cloud computing means renting someone else's computers, and many AI services run on
+            them.
           </p>
           <p>
-            "Other providers" is what remains, by our subtraction. The yearly values were read off
-            the chart that Synergy published in July 2025, so they can be wrong by a few hundred
-            million euros or half a percentage point. What European companies are paid is their
-            share times the size of the market. It more than tripled from 2017 to 2024 while the
-            market became more than six times as large, so their share fell from 29% to 15%.
-          </p>
-          <p>
-            We found no published total for all American companies. Synergy says that the "others"
-            are smaller American and Asian providers, so the American part is larger than the three
-            companies alone. In earlier releases it gave the three of them{" "}
-            <a href="https://www.srgresearch.com/articles/european-cloud-providers-double-in-size-but-lose-market-share">
-              69% in spring 2021
-            </a>{" "}
-            and{" "}
-            <a href="https://www.srgresearch.com/articles/european-cloud-providers-continue-to-grow-but-still-lose-market-share">
-              72% in spring 2022
-            </a>
-            . Those numbers cover one quarter each, and Synergy has since revised the series, so
-            they are not in the bars.
+            "Other providers" also include smaller US companies, so the real US share is higher than
+            70. We read the yearly figures off a chart by Synergy Research Group, so they are
+            approximations.
           </p>
         </>
       }

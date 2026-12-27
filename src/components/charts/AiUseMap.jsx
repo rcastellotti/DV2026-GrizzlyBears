@@ -4,7 +4,6 @@ import dataset from "@/data/ai-use-world.json";
 import europeBorders from "@/data/europe-countries.geo.json";
 import worldBorders from "@/data/world-countries.geo.json";
 import { Chart, ChartHint } from "@/components/Chart";
-import { CountryTable, findCountries, SearchBox } from "./CountrySearch";
 
 // Both maps are drawn in frames of this size, with the same data and colors.
 const width = 720;
@@ -15,8 +14,6 @@ const gradient = ["#ece8e0", "#8f8474", "#25201a"];
 const color = scaleLinear([0, top / 2, top], gradient).clamp(true);
 const byIso3 = new Map(dataset.countries.map((country) => [country.iso3, country]));
 const percent = (iso3) => Math.round(byIso3.get(iso3).percent);
-const aboveTop = dataset.countries.filter((country) => country.percent > top);
-const italyRank = dataset.countries.findIndex(({ iso3 }) => iso3 === "ITA") + 1;
 
 function drawMap(projection, borders, labels) {
   const path = geoPath(projection);
@@ -91,8 +88,7 @@ const world = drawMap(
   ],
 );
 
-// `found` is the set of countries that match the search. The others fade.
-function MapPanel({ title, map, outline, label, found }) {
+function MapPanel({ title, map, outline, label }) {
   const frame = useRef(null);
   const [hover, setHover] = useState(null);
   const show = (event, shape) => {
@@ -118,21 +114,14 @@ function MapPanel({ title, map, outline, label, found }) {
               key={shape.name}
               d={shape.d}
               fill={shape.record ? color(shape.record.percent) : "white"}
-              stroke={
-                found?.has(shape.iso3)
-                  ? "var(--color-ink)"
-                  : shape.record
-                    ? "var(--color-paper)"
-                    : "var(--color-machine)"
-              }
-              opacity={!found || found.has(shape.iso3) ? 1 : 0.2}
+              stroke={shape.record ? "var(--color-paper)" : "var(--color-machine)"}
               stroke-width="0.8"
               stroke-linejoin="round"
               onPointerEnter={(event) => show(event, shape)}
               onPointerMove={(event) => show(event, shape)}
             />
           ))}
-          {outlined && !found && (
+          {outlined && (
             <path
               d={outlined.d}
               fill="none"
@@ -159,7 +148,6 @@ function MapPanel({ title, map, outline, label, found }) {
               stroke-linejoin="round"
               paint-order="stroke"
               pointer-events="none"
-              opacity={!found || found.has(iso3) ? 1 : 0}
             >
               {percent(iso3)}
             </text>
@@ -219,23 +207,7 @@ function Legend() {
   );
 }
 
-const columns = [
-  { label: "Country", cell: ({ name }) => name },
-  {
-    label: "People who use AI",
-    cell: ({ percent: value }) => `${Math.round(value)} in 100`,
-    number: true,
-    strong: true,
-  },
-  {
-    label: `Place out of ${dataset.countries.length}`,
-    cell: ({ percent: value }) =>
-      dataset.countries.filter((country) => country.percent > value).length + 1,
-    number: true,
-  },
-];
-
-function Maps({ found }) {
+function Maps() {
   return (
     <>
       <div class="grid gap-6 lg:grid-cols-2">
@@ -243,32 +215,16 @@ function Maps({ found }) {
           title="In Europe"
           map={europe}
           outline="ITA"
-          found={found}
           label={`Map of Europe and its neighbors. France ${percent("FRA")}, Italy ${percent("ITA")}, Romania ${percent("ROU")}, Tunisia ${percent("TUN")} in 100.`}
         />
         <MapPanel
           title="In the world"
           map={world}
-          found={found}
           label={`World map. United States ${percent("USA")}, China ${percent("CHN")}, India ${percent("IND")}, Nigeria ${percent("NGA")} in 100. World average ${Math.round(dataset.world)}.`}
         />
       </div>
       <Legend />
     </>
-  );
-}
-
-function SearchableMaps() {
-  const [query, setQuery] = useState("");
-  const rows = findCountries(dataset.countries, query);
-  const found = query.trim() && rows.length ? new Set(rows.map(({ iso3 }) => iso3)) : null;
-
-  return (
-    <div class="space-y-4">
-      <SearchBox query={query} onQuery={setQuery} />
-      <CountryTable rows={rows} columns={columns} label="AI use in every country" />
-      <Maps found={found} />
-    </div>
   );
 }
 
@@ -283,36 +239,16 @@ export function AiUseMap({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            These are estimates by Microsoft. It sees which AI sites and apps are opened on Windows
-            computers that share data with it, then scales that up to the whole population aged 15
-            to 64, phones included. One visit in the period is enough to count as a user.
+            Microsoft estimates this from the AI sites and apps opened on Windows computers between
+            January and March 2026. The darker the country, the more people use AI (
+            <a href="https://en.wikipedia.org/wiki/Choropleth_map">choropleth map</a>).
           </p>
           <p>
-            Where Microsoft has too little data, it gives a country the average of its region.
-            Twelve countries in West Africa have the same number, {byIso3.get("NGA").percent}, for
-            this reason. Surveys that ask people directly usually find more users: Eurostat's gives{" "}
+            It's interesting to note that surveys that ask people directly find more users:{" "}
             <a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table">
-              48 in 100 for the European Union
+              Eurostat's
             </a>{" "}
-            and ranks some countries differently, but it does not cover the rest of the world. There
-            France is at 55, above the average but 16th out of 27.
-          </p>
-          <p>
-            Italy is number {italyRank} of {dataset.countries.length} economies. The color scale
-            stops at {top} so that the differences among the others stay visible. Only the{" "}
-            {aboveTop
-              .map(({ name, percent: value }) => `${name} (${Math.round(value)})`)
-              .join(" and ")}{" "}
-            are above it, and Singapore is too small to see on this map.
-          </p>
-          <p>
-            Both are <a href="https://en.wikipedia.org/wiki/Choropleth_map">choropleth maps</a>,
-            where the color of a country stands for its value. The projections,{" "}
-            <a href="https://en.wikipedia.org/wiki/Lambert_azimuthal_equal-area_projection">
-              Lambert azimuthal equal-area
-            </a>{" "}
-            and <a href="https://en.wikipedia.org/wiki/Equal_Earth_projection">Equal Earth</a>, keep
-            the areas of countries in proportion.
+            says 48 in 100 in the European Union.
           </p>
         </>
       }
@@ -336,7 +272,7 @@ export function AiUseMap({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <SearchableMaps /> : <Maps />}
+      <Maps />
       <ChartHint>Hover over or touch a country to read its value.</ChartHint>
     </Chart>
   );
