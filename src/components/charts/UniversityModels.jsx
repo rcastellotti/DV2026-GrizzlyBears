@@ -129,35 +129,48 @@ export function UniversityModels({ class: className = "", detailed = false }) {
       details={
         <>
           <p>
-            The important models are those that Epoch AI calls notable, because they set a record,
-            were widely cited or used, or cost a lot to train. Research papers need time to collect
-            citations, so some university models of 2025 and 2026 may still be added. The fall
-            started before that: 18 models by universities alone in 2023, 3 in 2024.
+            Epoch AI keeps a list of AI models and calls some of them notable, because they set a
+            record, were widely cited or used, or cost a lot to train. Here they are the important
+            models. A small model has fewer than 40 billion parameters, the size that Epoch uses for
+            models that run on a laptop.
           </p>
           <p>
-            "With others" means that a university worked with a company, a public body or another
-            kind of organization. Three models with no information about their makers are left out.
-            There were 49 important models in 2016, 110 in 2025 and 119 in 2026.
+            The plot shows how many models of each kind came out every year, by who made them. "With
+            others" means that a university worked with a company, a public body or another kind of
+            organization.
           </p>
           <p>
-            A small model has fewer than 40 billion parameters, the size that Epoch uses for models
-            that run on a laptop. Only models with a published size can be counted: 47 small ones in
-            2016 and 263 in 2025. In 2016 every model with a published size was small, and 30 of the
-            47 are important models as well, so the two groups of that year are mostly the same.
-          </p>
-          <p>
-            The small models of 2026 are not in the squares, because Epoch adds less known models
-            months later and has listed only 35 so far. Some of 2025 may be missing for the same
-            reason. The fall started earlier: universities took part in 53 in 100 small models of
-            2022 and 42 of 2023. Epoch picks the models it lists, so these are not all the small
-            models in the world.
-          </p>
-          <p>
-            Universities still do research on AI, but they no longer make the large models. In 2024,
-            a group of American researchers{" "}
+            Universities still do research on AI, but they no longer make the large models. They
+            made 18 important ones on their own in 2023 and 3 in 2024. In 2024, a group of American
+            researchers{" "}
             <a href="https://arxiv.org/abs/2410.23261">asked academics what computers they had</a>{" "}
             and measured how long they would need to train a model with them.
           </p>
+          <p>To read the numbers:</p>
+          <ul class="list-disc space-y-1 pl-5">
+            <li>
+              there were 49 important models in 2016, 110 in 2025 and 119 in 2026. Three with no
+              information about their makers are left out
+            </li>
+            <li>
+              research papers need time to collect citations, so some university models of 2025 and
+              2026 may still be added
+            </li>
+            <li>
+              only models with a published size can be counted as small: 47 in 2016 and 263 in 2025.
+              In 2016 every model with a published size was small, and 30 of the 47 are important
+              models as well, so the two groups of that year are mostly the same
+            </li>
+            <li>
+              Epoch adds less known models months later. It has listed only 35 small ones for 2026
+              so far, so the squares in the chapter stop at 2025. Some of 2025 may be missing too.
+              The fall started earlier: universities took part in 53 in 100 small models of 2022 and
+              42 of 2023
+            </li>
+            <li>
+              Epoch picks the models it lists, so these are not all the small models in the world
+            </li>
+          </ul>
         </>
       }
       source={{

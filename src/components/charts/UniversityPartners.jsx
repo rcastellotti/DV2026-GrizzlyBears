@@ -124,15 +124,22 @@ export function UniversityPartners({ class: className = "", detailed = false }) 
       details={
         <>
           <p>
-            Of the {joint.models} models made by a university and a company together,{" "}
-            {joint.topTenModels} involve at least one of the first ten universities. {joint.once}{" "}
+            Some universities build AI models together with a company. We count a model when both a
+            university and a company signed it.
+          </p>
+          <p>
+            The plot shows how many of these models each university has made since 2020, for the
+            first 30 of {joint.universities} universities.
+          </p>
+          <p>
+            Ten universities took part in half of this work. Of the {joint.models} models,{" "}
+            {joint.topTenModels} involve at least one of the first ten, and {joint.once}{" "}
             universities appear only once. The Italian one is DiffSBDD (2022), a model for designing
             medicines, with the University of Rome among eight partners.
           </p>
           <p>
-            We count models that both a university and a company signed. Donations, shared
-            laboratories, professors with a second job in a company and start-ups founded by
-            students do not show up here, so this measures one kind of tie. OpenAI's{" "}
+            This measures one kind of tie. Donations, shared laboratories, professors with a second
+            job in a company and start-ups founded by students do not show up here. OpenAI's{" "}
             <a href="https://openai.com/index/introducing-nextgenai/">NextGenAI</a> program, worth
             50 million dollars, started in 2025 with Harvard, MIT, Oxford and Caltech among its
             members, next to less famous ones such as the University of Mississippi.
