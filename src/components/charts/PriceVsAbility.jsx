@@ -1,14 +1,8 @@
-import { useEffect, useRef } from "preact/hooks";
-import { axisBottom, axisLeft, scaleLinear, scaleLog, select } from "d3";
 import { CcBy } from "@/components/DataSource";
 import { Chart } from "@/components/Chart";
 import models from "@/data/price-vs-ability.json";
-import { formatDay, usePlotWidth } from "./access";
-import { CompanyMark, companyOf, drawMarks } from "./companies";
-import { CompanyFilter, useCompanies } from "./Filters";
-import { pointTooltip } from "./pointTooltip";
+import { CompanyMark, companyOf } from "./companies";
 
-const height = 500;
 const shortName = (name) => name.replace(/ (Preview|1017)$/, "");
 const formatPages = (pages) => `${pages.toLocaleString("en-US")} pages`;
 
@@ -28,122 +22,6 @@ const groups = [
   ...group,
   models: names.map((name) => models.find(({ model }) => model === name)),
 }));
-
-const describe = ({ model, organization, date, eci, input, output, pages }) => [
-  shortName(model),
-  `${companyOf(organization).name}, ${formatDay(date)}`,
-  `Ability score ${Math.round(eci)}`,
-  `${formatPages(pages)} for $1`,
-  `$${output} per million tokens written, $${input} read`,
-];
-
-const labels = new Map([
-  ["Claude Opus 5.6", { dx: 10, dy: 1, anchor: "start", always: true }],
-  ["GPT-6.3 Astra", { dx: -10, dy: 1, anchor: "end" }],
-  ["Gemini 4 Neon", { dx: 10, dy: 2, anchor: "start" }],
-  ["GPT-6.1 Terra", { dx: 10, dy: 4, anchor: "start" }],
-  ["Kimi K3.1 Pro", { dx: 0, dy: -11, anchor: "middle" }],
-  ["Mistral 5 Flash Preview", { dx: -11, dy: 2, anchor: "end" }],
-  ["Claude Haiku 5.5", { dx: 0, dy: -12, anchor: "end", always: true }],
-  ["DeepSeek V4.1 Flash 1017", { dx: -11, dy: 6, anchor: "end" }],
-  ["GPT-5.4 Pro", { dx: 10, dy: 4, anchor: "start", always: true }],
-]);
-
-function ScatterPlot({ shown }) {
-  const [plot, width] = usePlotWidth();
-  const viewport = useRef(null);
-
-  useEffect(() => {
-    if (width <= 80) return;
-
-    const svg = select(plot.current);
-    const wide = width >= 620;
-    const left = 36;
-    const right = width - 12;
-    const top = 30;
-    const bottom = height - 46;
-    // The models go from 8 pages to 5,000, so each mark is ten times the one before.
-    const x = scaleLog([6, 7000], [left, right]);
-    const y = scaleLinear([149, 177], [bottom, top]);
-    svg.attr("viewBox", `0 0 ${width} ${height}`);
-
-    svg
-      .append("g")
-      .attr("transform", `translate(${left},0)`)
-      .call(
-        axisLeft(y)
-          .tickValues([150, 160, 170])
-          .tickSize(left - right)
-          .tickPadding(6),
-      )
-      .call((axis) => axis.select(".domain").remove())
-      .call((axis) => axis.selectAll(".tick line").attr("stroke-opacity", 0.15));
-    svg
-      .append("g")
-      .attr("transform", `translate(0,${bottom})`)
-      .call(
-        axisBottom(x)
-          .tickValues([10, 100, 1000])
-          .tickFormat((pages) => formatPages(pages))
-          .tickSizeOuter(0),
-      );
-    const note = (text, atX, atY, anchor = "start") =>
-      svg
-        .append("text")
-        .attr("x", atX)
-        .attr("y", atY)
-        .attr("text-anchor", anchor)
-        .attr("fill", "currentColor")
-        .attr("font-size", 12)
-        .text(text);
-    note("Ability score (many benchmarks combined)", left, 14);
-    note(
-      wide
-        ? "Pages written for one dollar (each mark is 10 times the one before)"
-        : "Pages for $1 (each mark is 10 times more)",
-      (left + right) / 2,
-      height - 6,
-      "middle",
-    );
-
-    const tooltip = pointTooltip(svg, viewport.current, height);
-    const dots = drawMarks(svg, shown, {
-      at: ({ pages, eci }) => [x(pages), y(eci)],
-      r: wide ? 6 : 5,
-      describe,
-      tooltip,
-      focusable: true,
-    });
-    dots
-      .filter(({ model }) => labels.has(model) && (wide || labels.get(model).always))
-      .append("text")
-      .attr("x", ({ model }) => labels.get(model).dx)
-      .attr("y", ({ model }) => labels.get(model).dy)
-      .attr("text-anchor", ({ model }) => labels.get(model).anchor)
-      .attr("fill", "currentColor")
-      .attr("font-size", 11)
-      .text(({ model }) => shortName(model));
-
-    return () => svg.selectAll("*").remove();
-  }, [width, shown]);
-
-  return (
-    <div ref={viewport} class="min-w-0">
-      <svg ref={plot} class="block w-full" height={height} />
-    </div>
-  );
-}
-
-function FullPlot() {
-  const companies = useCompanies(models);
-  const shown = models.filter(companies.isOn);
-  return (
-    <>
-      <ScatterPlot shown={shown} />
-      <CompanyFilter companies={companies} drawn={shown} />
-    </>
-  );
-}
 
 function Group({ title, note, models: shown }) {
   const largest = Math.max(...shown.map(({ pages }) => pages));
@@ -206,45 +84,24 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
       detailed={detailed}
       id="price-vs-ability"
       class={className}
-      title={
-        detailed
-          ? `What one dollar buys from ${models.length} AI models`
-          : "Free AI has caught up on cheap models, not on powerful ones"
-      }
-      description={
-        detailed
-          ? "Each mark is a model released in 2026, sold by the company that made it. The higher the mark, the better the model. The further right, the cheaper."
-          : "The ability score, and the pages of English text that each AI writes for $1 when its maker runs it. The bars of the two groups have different scales. December 2026."
-      }
+      title="Free AI has caught up on cheap models, not on powerful ones"
+      description="The ability score, and the pages of English text that each AI writes for $1 when its maker runs it. The bars of the two groups have different scales. December 2026."
       details={
         <>
           <p>
-            Companies sell AI to developers per <strong>token</strong>, a small piece of text. We
-            turned the price into pages with OpenAI's rule of thumb that{" "}
+            We count{" "}
             <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">
-              100 tokens are about 75 English words
+              100 tokens as 75 English words
             </a>
-            , and counted 500 words per page. Each company cuts text into tokens in its own way, so
-            the pages are approximate.
+            , and 500 words per page.
           </p>
           <p>
-            Two costs are left out: the text that the model reads, and the hidden notes that many
-            models write while they reason, which are billed like the answer. In practice a dollar
-            buys fewer pages than the chart shows.
+            Scores have a margin of error of 2 to 5 points, so the three cheap models are equally
+            good.
           </p>
           <p>
-            The price is the standard one of the company that made the model, without temporary
-            discounts and without the faster or slower versions. DeepSeek charges twice as much at
-            busy hours, and its price is for a slightly newer version than the one with the score.
-            Models that their own maker does not sell on OpenRouter are missing. Anyone can offer an
-            open-weight model, so some of these cost less elsewhere.
-          </p>
-          <p>
-            The ability score is the{" "}
-            <a href="https://epoch.ai/benchmarks/eci">Epoch Capabilities Index</a>. Scores have a
-            margin of error of about 2 to 5 points, so models near 160 are equally good as far as
-            this index can tell. Only models with at least 150 points, the score of GPT-5, are
-            shown.
+            In practice you get fewer pages: the text that the model reads and its hidden reasoning
+            are billed too.
           </p>
         </>
       }
@@ -278,7 +135,7 @@ export function PriceVsAbility({ class: className = "", detailed = false }) {
         </>
       }
     >
-      {detailed ? <FullPlot /> : <SimplePlot />}
+      <SimplePlot />
     </Chart>
   );
 }
