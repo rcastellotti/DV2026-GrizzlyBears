@@ -99,16 +99,6 @@ export function CompanyMark({ organization, hollow }) {
   return <Mark region={region} color={color} hollow={hollow} />;
 }
 
-// What the symbols and the colors mean, for the top of the chapter.
-export function RegionMarks() {
-  return Object.entries(regionNames).map(([region, name]) => (
-    <span key={region} class="inline-flex items-center gap-1">
-      <Mark region={region} color={regionColors[region]} />
-      {name}
-    </span>
-  ));
-}
-
 export const regionKey = (regions, names = regionNames) =>
   regions.map((region) => ({ color: regionColors[region], label: names[region] }));
 

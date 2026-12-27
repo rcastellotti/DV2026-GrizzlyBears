@@ -14,9 +14,8 @@ import { EuCloudMarket } from "@/components/charts/EuCloudMarket";
 import { RegionLag } from "@/components/charts/RegionLag";
 import { UniversityModels } from "@/components/charts/UniversityModels";
 import { UniversityPartners } from "@/components/charts/UniversityPartners";
-import { RegionMarks } from "@/components/charts/companies";
 import { Chapter, Topic } from "@/components/Chapter";
-import { dotted, QuickAnswer } from "@/components/QuickAnswer";
+import { QuickAnswer } from "@/components/QuickAnswer";
 
 const basePath = import.meta.env.BASE_URL;
 
@@ -57,15 +56,6 @@ export function Access() {
         </>
       }
     >
-      <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 border border-ink/25 px-4 py-3 text-xs text-ink-soft">
-        <span class="font-bold text-ink">Colors in this chapter</span>
-        <RegionMarks />
-        <span>Each AI company has its own shade.</span>
-        <span>
-          <span class={dotted}>Dotted words</span> have a quick answer.
-        </span>
-      </div>
-
       <Topic title="Can you afford it?">
         <Text>
           <p>
