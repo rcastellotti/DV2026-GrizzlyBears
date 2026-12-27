@@ -17,7 +17,6 @@ Reads the snapshots in ``data/access`` (retrieved 2026-12-23) and writes:
 - ``ai-use-world.json``: generative AI use by country (Microsoft's estimates,
   as republished by Our World in Data).
 - ``europe-countries.geo.json``: detailed borders for the zoom on Europe.
-- ``ai-use-italy.json``: generative AI use by education and age (Eurostat).
 - ``eu-cloud-market.json``: who sells cloud computing in Europe, and the size of
   the market by year. The yearly values were read off Synergy's chart.
 - ``internal-models.json``: Anthropic's numbered internal models, and which of
@@ -388,22 +387,6 @@ EUROPE = {
 }  # fmt: skip
 
 
-def ai_use_italy():
-    table = {
-        (row["geo"], row["group"]): float(row["percent"])
-        for row in read("eurostat-ai-use.csv")
-        if row["year"] == "2026"
-    }
-    groups = ("Y25_64HI", "Y25_64ME", "Y25_64LO", "Y16_24", "Y65_74")
-    return {
-        "year": 2026,
-        "groups": {
-            group: {"italy": table["IT", group], "eu": table["EU27_2020", group]}
-            for group in groups
-        },
-    }
-
-
 def ai_use_world():
     period = "2026-03-31"
     rows = [row for row in read("microsoft-ai-use.csv") if row["period_end"] == period]
@@ -732,7 +715,6 @@ def main():
     write("weights-vs-hardware.json", weights_vs_hardware(models))
     write("subscription-affordability.json", subscription_affordability())
     write("language-tokens.json", language_tokens())
-    write("ai-use-italy.json", ai_use_italy())
     write("ai-use-world.json", ai_use_world())
     write("eu-cloud-market.json", eu_cloud_market())
     write("internal-models.json", internal_models())
