@@ -19,8 +19,6 @@ Reads the snapshots in ``data/access`` (retrieved 2026-12-23) and writes:
 - ``europe-countries.geo.json``: detailed borders for the zoom on Europe.
 - ``eu-cloud-market.json``: who sells cloud computing in Europe, and the size of
   the market by year. The yearly values were read off Synergy's chart.
-- ``internal-models.json``: Anthropic's numbered internal models, and which of
-  them became public.
 - ``ai-research-share.json``: how much of Anthropic's research work AI leads.
 - ``claude-progress.json``: scores of Claude models, internal ones included, with
   a two-slope line fitted by least squares and the old slope carried on.
@@ -572,17 +570,6 @@ def eu_cloud_market():
     }
 
 
-def internal_models():
-    return [
-        {
-            "number": int(r["number"]),
-            "releasedAs": r["released_as"] or None,
-            "releasedOn": r["released_on"] or None,
-        }
-        for r in read("anthropic-internal-models.csv")
-    ]
-
-
 def ai_research_share():
     rows = read("anthropic-automation.csv")
 
@@ -717,7 +704,6 @@ def main():
     write("language-tokens.json", language_tokens())
     write("ai-use-world.json", ai_use_world())
     write("eu-cloud-market.json", eu_cloud_market())
-    write("internal-models.json", internal_models())
     write("ai-research-share.json", ai_research_share())
     write("claude-progress.json", claude_progress(models))
     write("price-vs-ability.json", price_vs_ability(models))

@@ -1,6 +1,5 @@
 import { FrontierAccess } from "@/components/charts/FrontierAccess";
 import { InvitationHeadStart } from "@/components/charts/InvitationHeadStart";
-import { InternalModels } from "@/components/charts/InternalModels";
 import { AiResearchShare } from "@/components/charts/AiResearchShare";
 import { ClaudeProgress } from "@/components/charts/ClaudeProgress";
 import { PriceVsAbility } from "@/components/charts/PriceVsAbility";
@@ -535,7 +534,6 @@ export function Access() {
             release number 7.
           </p>
         </Text>
-        <InternalModels class="w-full" />
         <Text>
           <p>Inside the company, these models help build the next ones.</p>
           <p>
