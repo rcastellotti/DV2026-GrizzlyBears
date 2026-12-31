@@ -31,6 +31,14 @@ import { RegionLag } from "@/components/charts/RegionLag";
 import { UniversityModels } from "@/components/charts/UniversityModels";
 import { UniversityComputers } from "@/components/charts/UniversityComputers";
 import { UniversityPartners } from "@/components/charts/UniversityPartners";
+import { AiEraDemandJump } from "@/components/charts/AiEraDemandJump";
+import { DataCentreElectricity } from "@/components/charts/DataCentreElectricity";
+import { DataCentreScale } from "@/components/charts/DataCentreScale";
+import { HyperscalerAirPollution } from "@/components/charts/HyperscalerAirPollution";
+import { LargestNetTraders } from "@/components/charts/LargestNetTraders";
+import { ProductionDemandScatter } from "@/components/charts/ProductionDemandScatter";
+import { WhereElectricityIsProduced } from "@/components/charts/WhereElectricityIsProduced";
+import { PowerTooltipHost } from "@/components/PowerProvider";
 
 const charts = new Map([
   ["ai-training-compute", TrainingComputeRidgeline],
@@ -65,6 +73,13 @@ const charts = new Map([
   ["university-models", UniversityModels],
   ["university-computers", UniversityComputers],
   ["university-partners", UniversityPartners],
+  ["data-centre-scale", DataCentreScale],
+  ["data-centres-and-ai", DataCentreElectricity],
+  ["hyperscaler-air-pollution", HyperscalerAirPollution],
+  ["where-electricity-is-produced", WhereElectricityIsProduced],
+  ["production-vs-demand", ProductionDemandScatter],
+  ["largest-net-traders", LargestNetTraders],
+  ["ai-era-demand-jump", AiEraDemandJump],
 ]);
 
 // Shows a chart larger, with its additional information, over the blurred page.
@@ -89,6 +104,7 @@ export function ChartDialog({ slug, onClose }) {
       class="m-auto max-h-[calc(100dvh-3rem)] w-[calc(100%-3rem)] max-w-[1140px] overflow-y-auto overscroll-contain bg-paper text-ink backdrop:bg-ink/25 backdrop:backdrop-blur-sm max-[620px]:w-[calc(100%-1.5rem)]"
     >
       <SelectedChart class="w-full" detailed />
+      <PowerTooltipHost />
     </dialog>
   );
 }
