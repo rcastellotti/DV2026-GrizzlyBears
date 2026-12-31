@@ -341,7 +341,7 @@ export function DataCentreElectricity({ class: className = "", detailed = false 
     <Chart
       id="data-centres-and-ai"
       detailed={detailed}
-      class={`border-amber-dark/60! ${className}`}
+      class={className}
       title="Data centres & AI: electricity demand"
       description="IEA says that the electricity demand in 2024 was about 415 TWh. While in 2030 forecast are going to be 945 TWh."
       details={

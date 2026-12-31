@@ -351,7 +351,7 @@ export function AiEraDemandJump({ class: className = "", detailed = false }) {
     <Chart
       id="ai-era-demand-jump"
       detailed={detailed}
-      class={`jump-card border-amber-dark/60! ${className}`}
+      class={`jump-card ${className}`}
       title={title}
       description={`Year-over-year change in electricity demand for ${scope}, ${JUMP_MIN_YEAR}–${Y_MAX}. Bars show percentage change; the shaded AI boom era covers ${AI_ERA_START}–${Y_MAX}, the years after ChatGPT launched in November 2022.`}
       details={
