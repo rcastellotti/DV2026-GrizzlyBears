@@ -29,6 +29,7 @@ export function Chart({
   source,
   sourceNote,
   draft = false,
+  headerExtra,
   class: className = "",
   children,
 }) {
@@ -40,18 +41,21 @@ export function Chart({
       class={`flex min-w-0 flex-col ${detailed ? "" : "overflow-hidden"} border border-ink bg-paper p-0 shadow-[4px_4px_0_rgba(24,24,24,0.12)] ${className}`}
     >
       <header
-        class={`flex min-h-[34px] items-center justify-between gap-2 border-b border-graphite px-2.5 py-1 ${detailed ? "sticky top-0 z-30" : ""} ${draft ? "bg-red-600 text-white" : "bg-ink text-paper"}`}
+        class={`flex min-h-[34px] flex-wrap items-center justify-between gap-x-2 gap-y-1 border-b border-graphite px-2.5 py-1 ${detailed ? "sticky top-0 z-30" : ""} ${draft ? "bg-red-600 text-white" : "bg-ink text-paper"}`}
       >
         <h3 class="min-w-0 text-base font-bold">{draft ? `Draft: ${title}` : title}</h3>
-        {detailed ? (
-          <form method="dialog" class="contents">
-            <button class={headerButton}>close</button>
-          </form>
-        ) : (
-          <button type="button" class={headerButton} onClick={() => openChart(id)}>
-            more info
-          </button>
-        )}
+        <div class="ml-auto flex min-w-0 flex-wrap items-center justify-end gap-x-2 gap-y-1">
+          {headerExtra}
+          {detailed ? (
+            <form method="dialog" class="contents">
+              <button class={headerButton}>close</button>
+            </form>
+          ) : (
+            <button type="button" class={headerButton} onClick={() => openChart(id)}>
+              more info
+            </button>
+          )}
+        </div>
       </header>
       {description && <p class="px-4 pt-4 pb-1 text-xs text-ink-soft">{description}</p>}
       <figure class={`flex min-h-0 flex-1 flex-col px-4 pt-3 pb-4 ${figureClass}`}>

@@ -14,13 +14,19 @@
   --color-olive: #89986a;
   --color-phosphor: #63ab88;
   --color-blue: #6a95ad;
+  --color-blue-dark: #416d86;
   --color-amber: #cda959;
+  --color-amber-dark: #8a6522;
+  --color-amber-light: #f2d58a;
   --color-oxide: #ba746b;
   --color-paper: #f8f7f3;
   --color-desk: #f4f3ef;
   --color-ink: #181818;
   --color-ink-soft: #292927;
   --color-ink-faint: #363633;
+  --color-surplus: #2f6b4f;
+  --color-deficit: #9a5049;
+  --color-deficit-dark: #8a4740;
 }
 
 @layer base {
@@ -65,5 +71,25 @@
 
   main a:hover {
     color: var(--color-ink);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }
