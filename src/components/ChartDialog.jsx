@@ -3,18 +3,22 @@ import { CapexBarchart } from "@/components/charts/CapexBarchart";
 import { CdsSpreads } from "@/components/charts/CdsSpreads";
 import { CarbonIntensityMap } from "@/components/charts/CarbonIntensityMap";
 import { CarbonIntensityDistribution } from "@/components/charts/CarbonIntensityDistribution";
+import { ChipDeployment } from "@/components/charts/ChipDeployment";
+import { ChipManufacturing } from "@/components/charts/ChipManufacturing";
 import { TrainingComputeRidgeline } from "@/components/charts/TrainingComputeRidgeline";
 import { CriticalMineralsHeatmap } from "@/components/charts/CriticalMineralsHeatmap";
 import { ElectricityGenerationMix } from "@/components/charts/ElectricityGenerationMix";
 import { ElectricityGenerationTotals } from "@/components/charts/ElectricityGenerationTotals";
 import { WaffleLitography } from "@/components/charts/WaffleLitography";
 import { MineralPrices } from "@/components/charts/MineralPrices";
+import { MiningRefining } from "@/components/charts/MiningRefining";
 import { BondIssuance } from "@/components/charts/BondIssuance";
 import { SoxIndex } from "@/components/charts/SoxIndex";
 import { OpenRouterTokens } from "@/components/charts/OpenRouterTokens";
 import { OpenRouterWeeklyTokens } from "@/components/charts/OpenRouterWeeklyTokens";
 import { OpenRouterPricePerToken } from "@/components/charts/OpenRouterPricePerToken";
 import { DatacenterDevelopment } from "@/components/charts/DatacenterDevelopment";
+import { EquipmentDesign } from "@/components/charts/EquipmentDesign";
 import { CvesByYear } from "@/components/charts/CvesByYear";
 import { ConsumerPrices } from "@/components/charts/ConsumerPrices";
 import { FrontierAccess } from "@/components/charts/FrontierAccess";
@@ -38,11 +42,15 @@ const charts = new Map([
   ["electricity-carbon-map", CarbonIntensityMap],
   ["cds-spreads", CdsSpreads],
   ["capital-spending", CapexBarchart],
+  ["chip-deployment", ChipDeployment],
   ["critical-minerals", CriticalMineralsHeatmap],
+  ["chip-manufacturing", ChipManufacturing],
   ["electricity-generation-mix", ElectricityGenerationMix],
   ["electricity-generation-totals", ElectricityGenerationTotals],
+  ["equipment-design", EquipmentDesign],
   ["wafer-lithography", WaffleLitography],
   ["mineral-prices", MineralPrices],
+  ["mining-refining", MiningRefining],
   ["bond-issuance", BondIssuance],
   ["sox-index", SoxIndex],
   ["openrouter-tokens", OpenRouterTokens],

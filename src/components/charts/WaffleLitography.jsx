@@ -49,6 +49,10 @@ export function WaffleLitography({ class: className = "", detailed = false }) {
             ASML’s lead comes from sustained innovation and close cooperation with a global network of suppliers, research centers and chipmakers.
             Japan can buy EUV machines, but Nikon and Canon have not managed to produce them commercially.
           </p>
+          <p>
+            SMEE is also worth mentioning as part of China’s effort to build lithography machines domestically,
+            although it is not included in the chart because comparable sales data are not available.
+          </p>
         </>
       }
       source={
